@@ -339,7 +339,7 @@ export default function RaceCatalog({ races }: { races: RaceFrontmatter[] }) {
         onClose={() => setMobileFilterOpen(false)}
         visibleCount={filtered.length}
         countries={new Set()}
-        setCountries={() => {}}
+        setCountries={() => { }}
         countryOptions={[]}
         distances={distances}
         setDistances={setDistances}

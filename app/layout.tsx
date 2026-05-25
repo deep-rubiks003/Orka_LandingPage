@@ -51,6 +51,7 @@ const organizationJsonLd = {
   logo: `${SITE_URL}/og/logo.png`,
 };
 
+
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
@@ -69,6 +70,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
+
     <html lang="en" className={figtree.variable}>
       <body className="antialiased">
         <div className="bg-layer" />
