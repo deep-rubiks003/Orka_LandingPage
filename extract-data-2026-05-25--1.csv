@@ -1,829 +1,883 @@
-Sno.,race_name,,race_date,,location,,race_types_distances
-1,Bluffs Trail Runs,,"May 1, 2027",,"Eminence, MO",,"26.2M, 13.1M, 15K, 10K, 5K trail run, 26.2M, 13.1M relay, kids run"
-2,Farm Park Challenge,,"May 1, 2027",,"Derwood, MD",,"10H, 6H, 26.2M, 3H, 25K trail run"
-3,Great Allegheny Ohiopyle Marathon Race Festival,,"May 1, 2027",,"Ohiopyle, PA",,"26.2M, 13.1M, 10K, 5K run"
-4,IronHorse Races,,"May 1, 2027",,"Riceville, IA",,"26.2M, 13.1M, 10K, 5K run"
-5,La Crosse Marathon,,"May 1, 2027",,"La Crosse, WI",,"26.2M, 13.1M, 5K run"
-6,Shiprock Marathon,,"May 1, 2027",,"Shiprock, NM",,"26.2M, 13.1M run"
-7,Sunshine Double,,"May 1, 2027",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-8,Brainerd Jaycees Run for the Lakes,,"May 2, 2026",,"Nisswa, MN",,"26.2M, 13.1M, 10K run, 26.2M relay"
-9,Colorado Marathon,,"May 2, 2027",,"Fort Collins, CO",,"26.2M, 13.1M, 10K, 5K run"
-10,Eau Claire Marathon,,"May 2, 2027",,"Eau Claire, WI",,"26.2M, 13.1M run, 26.2M relay"
-11,Flying Pig Marathon,,"May 2, 2027",,"Cincinnati, OH",,"26.2M, 13.1M run, 26.2M relay"
-12,Garmin Marathon Durham,,"May 2, 2026",,"Durham, NC",,"26.2M, 13.1M, 10K, 5K run"
-13,Hacienda Hills Run,,"May 2, 2026",,"San Jose, CA",,"50K, 26.2M, 13.1M, 9M, 10K, 5K trail run"
-14,Lincoln Marathon,,"May 2, 2027",,"Lincoln, NE",,"26.2M, 13.1M run"
-15,Maine Coast Marathon,,"May 2, 2027",,"Wells, ME",,"26.2M, 5K run"
-16,OC Marathon Running Festival,,"May 2, 2027",,"Costa Mesa, CA",,"26.2M, 13.1M run"
-17,Potomac River Run Marathon,,"May 2, 2026",,"Washington, DC",,"26.2M, 13.1M run"
-18,River to River Marathon,,"May 2, 2026",,"Rockport, IL",,26.2M run
-19,Rock The Ridge,,"May 2, 2026",,"New Paltz, NY",,"50M, 26.2M trail run, 50M relay"
-20,Sunshine Double,,"May 2, 2027",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-21,Tacoma City Marathon,,"May 2, 2027",,"Tacoma, WA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-22,Texas Switchback Trail Race,,"May 2, 2026",,"Johnson City, TX",,"26.2M, 13.1M, 10K, 5K trail run"
-23,The Next Loop Endurance Series - Tyler,,"May 2, 2026",,"Tyler, TX",,"50M, 40M, 50K, 26.2M, 40K, 35K, 30K, 25K, 13.1M, 20K, 15K, 10K, 5K trail run"
-24,Wild Wild West Marathon,,"May 2, 2026",,"Lone Pine, CA",,"50M, 50K, 26.2M, 10M trail run"
-25,Woodstock CT Marathon,,"May 2, 2026",,"Woodstock, CT",,26.2M relay
-26,York Marathon,,"May 2, 2027",,"York, PA",,"26.2M, 13.1M run"
-27,Avenue of the Giants Marathon,,"May 3, 2026",,"Arcata, CA",,"26.2M, 13.1M, 10K run"
-28,Breakneck Point Trail Runs,,"May 3, 2026",,"Beacon, NY",,"26.2M, 13.1M trail run"
-29,Charles River Marathon,,"May 3, 2026",,"Boston, MA",,26.2M run
-30,"Chicagoland Spring Marathon, Half Marathon, & 10K",,"May 3, 2026",,"Schaumburg, IL",,"26.2M, 13.1M, 10K run"
-31,Hudson Valley Marathon at the Walkway Over the Hudson,,"May 3, 2026",,"Highland, NY",,"26.2M, 13.1M, 10K, 5K, 1M run"
-32,Long Island Marathon Festival of Events,,"May 3, 2026",,"Long Island, NY",,"26.2M, 13.1M run"
-33,Pittsburgh Marathon Weekend,,"May 3, 2026",,"Pittsburgh, PA",,"26.2M, 13.1M run, 26.2M relay"
-34,Providence Rhode Races,,"May 3, 2026",,"East Providence, RI",,"26.2M, 13.1M, 5K run, kids run"
-35,Queens Marathon,,"May 3, 2026",,"Queens, NY",,"26.2M, 13.1M run"
-36,Sombrero Marathon,,"May 3, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run"
-37,Walter Childs Memorial Race of Champions Marathon,,"May 3, 2026",,"Holyoke, MA",,"26.2M, 13.1M run"
-38,F^3 Cap Sauers Trail Marathon and 10 Mile,,"May 8, 2027",,"Palos Hills, IL",,"26.2M, 10M trail run"
-39,Lake Wobegon Trail Marathon,,"May 8, 2027",,"Holdingford, MN",,26.2M trail run
-40,Maple Leaf Marathon,,"May 8, 2026",,"Fairlee, VT",,"26.2M, 13.1M run"
-41,Prairie Series Day 1 - OK,,"May 8, 2026",,"Miami, OK",,"26.2M, 13.1M, 10K, 5K run"
-42,Valkyrie Trail Race,,"May 8, 2027",,"Colorado Springs, CO",,"50K, 26.2M, 30K, 13.1M, 8M, 4M trail run"
-43,Granite State Marathon,,"May 9, 2026",,"Nashua, NH",,"26.2M, 13.1M run"
-44,Grizzly Peak Trail Run,,"May 9, 2026",,"Berkeley, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run, kids run"
-45,P.A.C.E. Marathon,,"May 9, 2026",,"Smiths Grove, KY",,"26.2M, 13.1M, 5K run"
-46,Prairie Series Day 2 - MO,,"May 9, 2026",,"Saint Joseph, MO",,"26.2M, 13.1M, 10K, 5K run"
-47,Scenic City Trail Marathon,,"May 9, 2026",,"Chattanooga, TN",,"26.2M, 13.1M trail run"
-48,Starved Rock Country Marathon,,"May 9, 2026",,"Ottawa, IL",,"26.2M, 13.1M, 5K run"
-49,"The Next Loop Endurance Series - Pinnacle Mountain, AR",,"May 9, 2026",,"Roland, AR",,"50K, 26.2M, 13.1M, 10K, 5K run"
-50,Trail Run at Sly Park,,"May 9, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 18M, 13.1M, 8.5M, 10K, 5K trail run"
-51,3 Days at the Fair,,"May 10, 2027",,"Augusta, NJ",,"144H, 50K, 26.2M run"
-52,Garland Marathon,,"May 10, 2026",,"Garland, TX",,"26.2M, 13.1M run"
-53,Pine Tree Marathon,,"May 10, 2026",,"Portland, ME",,"26.2M, 13.1M run"
-54,Prairie Series Day 3 - KS,,"May 10, 2026",,"Hiawatha, KS",,"26.2M, 13.1M, 10K, 5K run"
-55,Wildflower Trail Runs,,"May 10, 2026",,"Bastrop, TX",,"50K, 26.2M, 13.1M, 5M, 5K, 1M trail run"
-56,Prairie Series Day 4 - NE,,"May 11, 2026",,"South Sioux City, NE",,"26.2M, 13.1M, 10K, 5K run"
-57,Prairie Series Day 5 - IA,,"May 12, 2026",,"Sioux City, IA",,"26.2M, 13.1M, 10K, 5K run"
-58,3 Days at the Fair,,"May 13, 2027",,"Augusta, NJ",,"72H, 50K, 26.2M run"
-59,Prairie Series Day 6 - SD,,"May 13, 2026",,"Baltic, SD",,"26.2M, 13.1M, 10K, 5K run"
-60,3 Days at the Fair,,"May 14, 2027",,"Augusta, NJ",,"48H, 50K, 26.2M run"
-61,Prairie Series Day 7 - MN,,"May 14, 2026",,"Breckenridge, MN",,"26.2M, 13.1M, 10K, 5K run"
-62,3 Days at the Fair,,"May 15, 2027",,"Augusta, NJ",,"24H, 12H, 6H, 50K, 26.2M run"
-63,Beach To Bay Relay Marathon,,"May 15, 2027",,"Corpus Christi, TX",,"26.2M run, 26.2M relay"
-64,Famous Idaho Potato Marathon,,"May 15, 2027",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run"
-65,In It For The Long Run,,"May 15, 2027",,"Huntsville, AL",,"24H, 12H, 6H, 26.2M run"
-66,Prairie Series Day 8 - ND,,"May 15, 2026",,"Wahpeton, ND",,"26.2M, 13.1M, 10K, 5K run"
-67,Timp Trail Marathon,,"May 15, 2027",,"Orem, UT",,"26.2M, 13.1M trail run"
-68,Berryman Trail Races,,"May 16, 2026",,"Potosi, MO",,"50M, 26.2M trail run"
-69,Capital City Marathon,,"May 16, 2026",,"Olympia, WA",,"26.2M, 13.1M, 5M run, kids run"
-70,Cleveland Marathon,,"May 16, 2027",,"Cleveland, OH",,"26.2M, 13.1M run"
-71,Dances With Dirt - Gnaw Bone,,"May 16, 2026",,"Nashville, IN",,"50M, 50K, 26.2M, 13.1M, 10K, 5K trail run, 100K relay"
-72,Denver Colfax Marathon,,"May 16, 2027",,"Denver, CO",,"26.2M, 13.1M, 10M run, 26.2M relay"
-73,Flower Moon,,"May 16, 2026",,"Bartlesville, OK",,"50M, 26.2M, 13.1M, 4M trail run"
-74,Madeline Island Marathon and Half Marathon,,"May 16, 2026",,"La Pointe, WI",,"26.2M, 13.1M run"
-75,New River Marathon,,"May 16, 2026",,"Todd, NC",,"26.2M, 13.1M run"
-76,Ogden Marathon,,"May 16, 2026",,"Ogden, UT",,"26.2M, 13.1M, 12K, 5K run, 26.2M relay, kids run"
-77,Thom B Trail Runs,,"May 16, 2026",,"Dryden, NY",,"26.2M, 17M, 8.5M trail run"
-78,Whitefish Marathon,,"May 16, 2026",,"Whitefish, MT",,"26.2M, 13.1M, 5K run"
-79,Armed Services Marathon,,"May 17, 2026",,"Grand Haven, MI",,"26.2M, 13.1M, 10K, 5K run"
-80,Capital City Marathon,,"May 17, 2026",,"Olympia, WA",,"26.2M, 13.1M, 5M run, kids run"
-81,EPIC Marathon and Running Festival,,"May 17, 2026",,"Green Bay, WI",,"26.2M, 13.1M, 5K run, 26.2M, 13.1M relay, kids run"
-82,Girls on the Run Rockies Colfax SoleMates,,"May 17, 2026",,"Denver, CO",,"26.2M, 13.1M run, 26.2M relay"
-83,Med City Marathon,,"May 17, 2026",,"Rochester, MN",,"26.2M, 20M, 13.1M run, 26.2M relay"
-84,Nassau Suffolk Trail Marathon and 15 Miler,,"May 17, 2026",,"Farmingdale, NY",,"26.2M, 15M trail run"
-85,Steel Rail Races,,"May 17, 2026",,"Adams, MA",,"26.2M, 13.1M, 8K run"
-86,Sugarloaf Marathon & 15K,,"May 17, 2026",,"Carrabassett Valley, ME",,"26.2M, 15K run"
-87,Windermere Marathon,,"May 17, 2026",,"Spokane, WA",,"26.2M, 13.1M, 10K, 5K run, kids run"
-88,Austin's Backyard Marathon,,"May 23, 2026",,"Marble Falls, TX",,"26.2M, 13.1M, 8M, 4M trail run, last man standing"
-89,Bayshore Marathon,,"May 23, 2026",,"Traverse City, MI",,"26.2M, 13.1M, 10K run"
-90,Beaverhead Marathon,,"May 23, 2026",,"Dillon, MT",,"26.2M, 13.1M run"
-91,Fools Trail Race,,"May 23, 2026",,"Peninsula, OH",,"8H, 26.2M, 13.1M, 10K trail run"
-92,Frank Newman Marathon,,"May 23, 2026",,"Bozeman, MT",,"26.2M, 13.1M run, 26.2M relay"
-93,Prince of Wales Island Marathon,,"May 23, 2026",,"Craig, AK",,"26.2M, 13.1M run, 26.2M relay"
-94,Texas Triple,,"May 23, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-95,"The Next Loop Endurance Series - Lake Carl Blackwell, OK",,"May 23, 2026",,"Stillwater, OK",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-96,Buffalo Marathon,,"May 24, 2026",,"Buffalo, NY",,"26.2M, 13.1M run"
-97,Coeur d'Alene Marathon,,"May 24, 2026",,"Coeur d'Alene, ID",,"26.2M, 13.1M, 10K, 5K run, kids run"
-98,Northwoods Escape Marathon,,"May 24, 2026",,"Minocqua, WI",,"26.2M, 13.1M, 5K run"
-99,Spirit Trail Run,,"May 24, 2026",,"Buena Vista, CO",,"26.2M, 13.1M, 9K trail run"
-100,Texas Triple,,"May 24, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-101,Vermont City Marathon,,"May 24, 2026",,"Burlington, VT",,"26.2M run, 26.2M relay"
-102,Wyoming Marathon Races,,"May 24, 2026",,"Laramie, WY",,"50K, 26.2M, 13.1M, 5K trail run"
-103,Texas Triple,,"May 25, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-104,Old Colony Marathon,,"May 29, 2026",,"Westfield, MA",,"26.2M, 13.1M run"
-105,Calero Trail Run,,"May 30, 2026",,"San Jose, CA",,"50K, 26.2M, 25K, 13.1M, 15K, 10K, 5K trail run"
-106,Cinderella Trail Run,,"May 30, 2026",,"Oakland, CA",,"50K, 26.2M, 30K, 13.1M, 8K trail run, kids run"
-107,Conquer the Canal,,"May 30, 2026",,"Delaware City, DE",,"26.2M, 5K run"
-108,Fargo Marathon Weekend,,"May 30, 2026",,"Fargo, ND",,"26.2M, 13.1M, 10K run, 26.2M relay"
-109,Infinitus Races,,"May 30, 2026",,"Ripton, VT",,"88K, 26.2M, 9M trail run"
-110,"Mohican 100 Mile, 50 Mile and Marathon Runs",,"May 30, 2026",,"Loudonville, OH",,"100M, 50M, 26.2M run"
-111,Mud Mountain Dam Half Marathon,,"May 30, 2026",,"Buckley, WA",,"26.2M, 13.1M run"
-112,Nutmeg State Marathon,,"May 30, 2026",,"Hartford, CT",,"26.2M, 13.1M run"
-113,Sonoma Coast Trail Runs,,"May 30, 2026",,"Duncans Mills, CA",,"50K, 26.2M, 30K, 13.1M trail run"
-114,Carmel Marathon,,"May 31, 2026",,"Carmel, IN",,"26.2M, 13.1M, 10K, 5K run"
-115,Conquer the Cove 25K and Marathon,,"May 31, 2026",,"Roanoke, VA",,"26.2M, 25K trail run"
-116,Newport Marathon,,"May 31, 2026",,"Newport, OR",,"26.2M, 13.1M run"
-117,Red Island State Marathon,,"May 31, 2026",,"Warwick, RI",,"26.2M, 13.1M run"
-118,Rock 'n' Roll San Diego,,"May 31, 2026",,"San Diego, CA",,"26.2M, 13.1M run, 13.1M relay"
-119,Spartan Trail - Monterey,,"May 31, 2026",,"Salinas, CA",,"26.2M, 13.1M, 10K trail run"
-120,Teanaway Trail Run,,"May 31, 2026",,"Cle Elum, WA",,"26.2M, 13.1M, 10K, 5K trail run"
-121,Griffith Park Trail Marathon Relay & 8K,,"Jun 7, 2026",,"Los Angeles, CA",,"8K trail run, 26.2M relay"
-122,Independence Series - Day 1 - DE,,"Jun 3, 2026",,"Bear, DE",,"26.2M, 13.1M run"
-123,Bear Lake Trifecta - Wyoming,,"Jun 4, 2026",,"Cokeville, WY",,"26.2M, 13.1M run"
-124,Independence Series - Day 2 - MD,,"Jun 4, 2026",,"Elkton, MD",,"26.2M, 13.1M run"
-125,Bear Lake Trifecta - Idaho,,"Jun 5, 2026",,"Saint Charles, ID",,"26.2M, 13.1M run"
-126,Independence Series - Day 3 - PA,,"Jun 5, 2026",,"Birdsboro, PA",,"26.2M, 13.1M run"
-127,Bear Lake Trifecta - Utah,,"Jun 6, 2026",,"Garden City, UT",,"26.2M, 13.1M, 5K run"
-128,Bear Paw Marathon,,"Jun 6, 2026",,"Havre, MT",,"26.2M, 13.1M, 5K run"
-129,God's Country Marathon,,"Jun 6, 2026",,"Coudersport, PA",,"26.2M, 13.1M run"
-130,"Green River Marathon, Relay, Half Marathon and 50K",,"Jun 6, 2026",,"Kent, WA",,"50K, 26.2M, 13.1M run, 26.2M relay"
-131,Half Sauer Half Kraut Marathon,,"Jun 6, 2026",,"Philadelphia, PA",,"26.2M, 13.1M run"
-132,Independence Series - Day 4 - NJ,,"Jun 6, 2026",,"Sussex, NJ",,"26.2M, 13.1M run"
-133,MISH Waterfront Marathon | Half | 10K,,"Jun 6, 2026",,"Gladstone, MI",,"26.2M, 13.1M, 10K run"
-134,Race The Lake,,"Jun 6, 2026",,"Cooperstown, NY",,"26.2M, 13.1M, 10K, 5K run"
-135,Sandhills Marathon,,"Jun 6, 2026",,"Valentine, NE",,"26.2M, 13.1M run"
-136,Sevier Valley Marathon,,"Jun 6, 2026",,"Richfield, UT",,26.2M run
-137,Summits Trail Runs,,"Jun 6, 2026",,"Granby, CO",,"14H, 50K, 26.2M, 13.1M, 6M trail run"
-138,Teton Dam Marathon,,"Jun 6, 2026",,"Rexburg, ID",,"26.2M, 13.1M, 10K, 5K run, kids run"
-139,Texoma Challenge,,"Jun 6, 2026",,"Denison, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run, 50K relay"
-140,Timberline Marathon and Half Marathon,,"Jun 6, 2026",,"Mount Hood, OR",,"26.2M, 13.1M run"
-141,Towpath 'Train'ing Run,,"Jun 6, 2026",,"New Brunswick, NJ",,"34.6M, 26.2M, 20.5M, 17.4M, 13.9M, 9.7M, 6M, 2.8M trail run"
-142,Utah Valley Marathon,,"Jun 6, 2026",,"Provo, UT",,"26.2M, 13.1M, 10K run, kids run"
-143,Williston Marathon,,"Jun 6, 2026",,"Williston, ND",,"26.2M, 13.1M, 10K, 5K run"
-144,Zip Code 07662 Marathon,,"Jun 6, 2026",,"Rochelle Park, NJ",,"26.2M, 13.1M run"
-145,Bangor Marathon Running Festival,,"Jun 7, 2026",,"Bangor, ME",,"26.2M, 13.1M, 10K, 5K run"
-146,Casper Marathon,,"Jun 7, 2026",,"Casper, WY",,"26.2M, 13.1M, 10K run, 26.2M relay"
-147,Cedar Rapids Marathon Weekend,,"Jun 7, 2026",,"Cedar Rapids, IA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run"
-148,Deadwood Mickelson Trail Marathon,,"Jun 7, 2026",,"Deadwood, SD",,"26.2M, 13.1M run"
-149,HFM Maritime Marathon,,"Jun 7, 2026",,"Manitowoc, WI",,"26.2M, 13.1M, 5.8M run, 26.2M relay"
-150,Independence Series - Day 5 - NY,,"Jun 7, 2026",,"Montgomery, NY",,"26.2M, 13.1M run"
-151,Light at the End of the Tunnel Marathon & Half,,"Jun 7, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run"
-152,North Olympic Discovery Marathon,,"Jun 7, 2026",,"Port Angeles, WA",,"26.2M, 13.1M run, 26.2M relay"
-153,Seaside Marathon,,"Jun 7, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run"
-154,Steamboat Marathon,,"Jun 7, 2026",,"Steamboat Springs, CO",,"26.2M, 13.1M, 10K run, kids run"
-155,XCelsior Marathon,,"Jun 7, 2026",,"Valley Cottage, NY",,"26.2M, 13.1M run"
-156,New England Series,,"Jun 8, 2026",,"Simsbury, CT",,"26.2M, 13.1M run"
-157,New England Series,,"Jun 9, 2026",,"Woonsocket, RI",,"26.2M, 13.1M run"
-158,New England Series,,"Jun 10, 2026",,"Holyoke, MA",,"26.2M, 13.1M run"
-159,New England Series,,"Jun 11, 2026",,"Springfield, VT",,"26.2M, 13.1M run"
-160,New England Series,,"Jun 12, 2026",,"Claremont, NH",,"26.2M, 13.1M run"
-161,Hatfield McCoy Marathon,,"Jun 13, 2026",,"South Williamson, KY",,"26.2M, 13.1M, 5K run"
-162,Jackson River Scenic Trail Marathon,,"Jun 13, 2026",,"Covington, VA",,"26.2M, 13.1M, 10K, 5K trail run"
-163,Moosehead Marathon and Half Marathon,,"Jun 13, 2027",,"Greenville, ME",,"26.2M, 13.1M run"
-164,New England Series,,"Jun 13, 2026",,"Sanford, ME",,"26.2M, 13.1M run"
-165,Night Owl Trail Marathon,,"Jun 13, 2026",,"Waynesville, OH",,"26.2M, 13.1M, 10K trail run"
-166,Skagway Marathon,,"Jun 13, 2026",,"Skagway, AK",,"26.2M, 13.1M run"
-167,Super HYAK Marathon & Half Marathon,,"Jun 13, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run"
-168,Top of Zion National Parks Relay,,"Jun 13, 2026",,"Torrey, UT",,"195M, 100M, 26.2M relay"
-169,Wicked Fast Marathon San Diego,,"Jun 13, 2026",,"El Cajon, CA",,"26.2M, 13.1M run"
-170,Bound for Boston Marathon & Half Marathon - Seattle,,"Jun 14, 2026",,"Olympia, WA",,"26.2M, 13.1M run"
-171,Lake Placid Marathon,,"Jun 14, 2026",,"Lake Placid, NY",,"26.2M, 13.1M, 10K run"
-172,Sri Chinmoy 12 & 24-Hour Race and Midnight Marathon,,"Jun 14, 2026",,"Rockland Lake State Park, NY",,26.2M run
-173,Anchorage Mayor's Marathon,,"Jun 20, 2026",,"Anchorage, AK",,"26.2M, 13.1M, 4.7M run, 26.2M relay, kids run"
-174,Boise Marathon,,"Jun 20, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run"
-175,Charlevoix Marathon,,"Jun 20, 2026",,"Charlevoix, MI",,"26.2M, 13.1M, 10K, 5K run"
-176,Grandma's Marathon,,"Jun 20, 2026",,"Duluth, MN",,26.2M run
-177,Jasper Mountain Trail Fest,,"Jun 20, 2026",,"Dayton, WA",,"26.2M, 13.1M trail run, 39.3M relay"
-178,Logan Peak,,"Jun 20, 2026",,"Logan, UT",,26.2M trail run
-179,Orange Curtain,,"Jun 20, 2026",,"Cerritos, CA",,"12H, 6H, 50K, 26.2M, 30K, 10K run"
-180,Two Hearted Trail Run,,"Jun 20, 2026",,"Paradise, MI",,"50K, 26.2M, 13.1M trail run"
-181,Ward Mountain Trail Run,,"Jun 20, 2026",,"Ely, NV",,"26.2M, 13.1M, 8M, 5M, 2M trail run"
-182,Wild Woman Marathon,,"Jun 20, 2026",,"Trout Lake, WA",,"50K, 26.2M run, 26.2M relay"
-183,Bay of Fundy International Marathon,,"Jun 21, 2026",,"Lubec, ME",,"26.2M, 13.1M run"
-184,Estes Park Marathon,,"Jun 21, 2026",,"Estes Park, CO",,"26.2M, 13.1M run"
-185,Foy's to Blacktail Trail Marathon,,"Jun 21, 2026",,"Kalispell, MT",,26.2M trail run
-186,Race the Wolf,,"Jun 21, 2026",,"Sandpoint, ID",,"26.2M, 13.1M trail run"
-187,Fluted Rock Marathon,,"Jun 27, 2026",,"Kinlichee, AZ",,"26.2M, 13.1M run"
-188,Independence Double,,"Jun 27, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-189,Leadville Trail Marathon & Heavy Half,,"Jun 27, 2026",,"Leadville, CO",,"26.2M, 15M trail run"
-190,Morgan Valley Marathon,,"Jun 27, 2026",,"Morgan, UT",,"26.2M, 13.1M, 5K run"
-191,Running with the Devil,,"Jun 27, 2026",,"Las Vegas, NV",,"50K, 26.2M, 13.1M, 10K, 5K run"
-192,SRC Beer Run 26.2/13.1/6.2/3.1,,"Jun 27, 2026",,"Stephenville, TX",,"26.2M, 13.1M, 10K, 5K run"
-193,"That Dam Race 13K, 13.1, 26.2",,"Jun 27, 2026",,"San Jose, CA",,"26.2M, 13.1M, 13K trail run"
-194,Independence Double,,"Jun 28, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-195,Missoula Marathon,,"Jun 28, 2026",,"Missoula, MT",,"26.2M, 13.1M run"
-196,Popsicle Marathon,,"Jul 3, 2026",,"Bothell, WA",,"50K, 26.2M, 13.1M run"
-197,Foot Traffic Flat Marathon,,"Jul 4, 2026",,"Portland, OR",,"26.2M, 13.1M, 10K, 5K run"
-198,Liberty Station Relay and 5K,,"Jul 4, 2026",,"San Diego, CA",,"13.1M, 5K run, 26.2M, 13.1M relay"
-199,Rancho Hills Trail Run,,"Jul 4, 2026",,"Morgan Hill, CA",,"50K, 26.2M, 30K, 13.1M, 10M, 8M, 10K, 5K trail run"
-200,Hellz Bellz,,"Jul 5, 2026",,"Yacolt, WA",,"50M, 26.2M trail run"
-201,Hotter Than Hell Marathon for RaceMD,,"Jul 5, 2026",,"New Orleans, LA",,26.2M run
-202,Akron Trail Marathon,,"Jul 11, 2026",,"Akron, OH",,"26.2M, 13.1M, 10K trail run"
-203,Dances With Dirt - Devil's Lake,,"Jul 11, 2026",,"Baraboo, WI",,"50M, 50K, 26.2M, 13.1M, 10K trail run"
-204,Eugene Curnow Trail Marathon,,"Jul 11, 2026",,"Duluth, MN",,26.2M trail run
-205,Heartland Series - Day 1 - OH,,"Jul 11, 2026",,"Hicksville, OH",,"26.2M, 13.1M run"
-206,Madison Marathon,,"Jul 11, 2026",,"Ennis, MT",,"26.2M, 13.1M run, 26.2M relay"
-207,San Lorenzo River Trail Run,,"Jul 11, 2026",,"Santa Cruz, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run, kids run"
-208,Waugoshance Trail Run,,"Jul 11, 2026",,"Mackinaw City, MI",,"50K, 26.2M, 13.1M trail run"
-209,Yellowstone Trail Marathon and Trail Races,,"Jul 11, 2026",,"West Yellowstone, MT",,"50K, 26.2M, 25K, 13.1M, 10K, 5K trail run"
-210,Augusta Marathon & Half,,"Jul 12, 2026",,"Augusta, ME",,"26.2M, 13.1M, 10K, 5K run"
-211,Big Sky Marathon,,"Jul 12, 2026",,"Ennis, MT",,"26.2M, 13.1M run"
-212,Heartland Series - Day 2 - MI,,"Jul 12, 2026",,"Niles, MI",,"26.2M, 13.1M run"
-213,Mad Marathon,,"Jul 12, 2026",,"Waitsfield, VT",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-214,Shoreline Marathon,,"Jul 12, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run"
-215,Heartland Series - Day 3 - IN,,"Jul 13, 2026",,"Portage, IN",,"26.2M, 13.1M run"
-216,Heartland Series - Day 4 - IL,,"Jul 14, 2026",,"Fulton, IL",,"26.2M, 13.1M run"
-217,Heartland Series - Day 5 - IA,,"Jul 15, 2026",,"Clinton, IA",,"26.2M, 13.1M run"
-218,Heartland Series - Day 6 - WI,,"Jul 16, 2026",,"Sparta, WI",,"26.2M, 13.1M run"
-219,Heartland Series - Day 7 - MN,,"Jul 17, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 5K run"
-220,Alaska Salmon Runs,,"Jul 18, 2026",,"Cordova, AK",,"26.2M, 13.1M, 10K, 5K, 1M run"
-221,Bob Marshall Trail Race,,"Jul 18, 2026",,"Seeley Lake, MT",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-222,Carolina Reaper Challenge,,"Jul 18, 2026",,"Greenville, SC",,"50K, 13.1M, 5M run, 26.2M relay"
-223,Mesa Falls Marathon,,"Jul 18, 2026",,"Ashton, ID",,"26.2M, 13.1M run"
-224,North Country Trail Races,,"Jul 18, 2026",,"Solon Springs, WI",,"26.2M, 13.1M, 5K trail run"
-225,Silverton Alpine Marathon & 50K,,"Jul 18, 2026",,"Silverton, CO",,"50K, 26.2M, 8M run"
-226,Summer Camp Series - Day 1,,"Jul 18, 2026",,"Rice, MN",,"26.2M, 13.1M, 10K, 5K run"
-227,Survive the Night Relays,,"Jul 18, 2026",,"Lexington, KY",,"12H, 26.2M run, 12H, 52.4M, 26.2M relay"
-228,"Powderhorn Mountain Ultra, Vertical Challenge and relay",,"Jul 19, 2025",,"Mesa, CO",,"50K, 26.2M, 13.1M trail run"
-229,Summer Camp Series - Day 2,,"Jul 19, 2026",,"Sauk Rapids, MN",,"26.2M, 13.1M, 10K, 5K run"
-230,Summer Camp Series - Day 3,,"Jul 20, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 10K, 5K run"
-231,Summer Camp Series - Day 4,,"Jul 21, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 10K, 5K run"
-232,Summer Camp Series - Day 5,,"Jul 22, 2026",,"Waite Park, MN",,"26.2M, 13.1M, 10K, 5K run"
-233,Deseret News Marathon,,"Jul 24, 2026",,"Salt Lake City, UT",,"26.2M, 13.1M, 10K, 5K run, kids run"
-234,Aspen Valley Marathon,,"Jul 25, 2026",,"Aspen, CO",,"26.2M, 13.1M, 5K run"
-235,Austin Solstice Circuit,,"Jul 25, 2026",,"Spicewood, TX",,"52.7M, 50K, 26.2M, 25K run"
-236,Burning River 100 Mile Endurance Run,,"Jul 25, 2026",,"Cuyahoga Falls, OH",,"100M, 50M, 26.2M run, 100M relay"
-237,Conquer the Canyon Marathon Race Festival,,"Jul 25, 2026",,"Wellsboro, PA",,"26.2M, 13.1M, 10K, 5K run"
-238,Enchanted Forest Trail Races,,"Jul 25, 2026",,"Red River, NM",,"26.2M, 13.1M trail run"
-239,Grand Island Trail Run,,"Jul 25, 2026",,"Munising, MI",,"50K, 26.2M, 13.1M trail run"
-240,Halfway To The Holidays Marathon,,"Jul 25, 2026",,"Johnstown, OH",,"26.2M, 13.1M, 6.6M, 5K run, kids run"
-241,Hawaii Kai Ultra Run - XTreme,,"Jul 25, 2026",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run"
-242,Idaho Falls Marathon,,"Jul 25, 2026",,"Idaho Falls, ID",,"26.2M, 13.1M, 5K run"
-243,Jack & Jill's Downhill Marathon,,"Jul 25, 2026",,"North Bend, WA",,"26.2M, 13.1M run"
-244,Juneau Marathon,,"Jul 25, 2026",,"Juneau, AK",,"26.2M, 13.1M run"
-245,Maah Daah Hey Trail Run,,"Jul 25, 2026",,"Medora, ND",,"56M, 26.2M, 13.1M, 10K, 5K trail run"
-246,Run The Pier Running Festival,,"Jul 25, 2026",,"Manistee, MI",,"26.2M, 13.1M, 10K, 5K run"
-247,Xenia Avenue Marathon,,"Jul 25, 2026",,"Champlin, MN",,"26.2M, 13.1M run"
-248,Calero Trail Hills Fest,,"Jul 26, 2025",,"San Jose, CA",,"26.2M, 30K, 13.1M, 10M, 5M trail run"
-249,Hawaii Kai Ultra Run - XTreme,,"Jul 26, 2026",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run"
-250,Jack & Jill's Downhill Marathon,,"Jul 26, 2026",,"North Bend, WA",,"26.2M, 13.1M run"
-251,Rapid City Marathon,,"Jul 26, 2026",,"Rapid City, SD",,"26.2M, 13.1M run"
-252,Run for the Elk Marathon Race Festival,,"Jul 26, 2026",,"Emporium, PA",,"26.2M, 13.1M, 10K, 5K run"
-253,San Francisco Marathon,,"Jul 26, 2026",,"San Francisco, CA",,"52.4M, 26.2M, 13.1M, 5K run, 52.4M relay"
-254,Emerald Mountain Epic,,"Aug 9, 2026",,"Steamboat Springs, CO",,"26.2M, 13.1M trail run"
-255,Aspen Backcountry Marathon,,"Aug 1, 2026",,"Aspen, CO",,"50K, 26.2M, 14.6M trail run"
-256,Crooked Marathon,,"Aug 1, 2026",,"Winter Park, CO",,26.2M run
-257,ET Full Moon,,"Aug 1, 2026",,"Rachel, NV",,"51K, 26.2M, 13.1M, 10K, 5K run"
-258,Moorehead Park Trail Mazathon,,"Aug 1, 2026",,"Ida Grove, IA",,"26.2M, 17.6M, 8.8M trail run"
-259,Point Mariah Trail Marathon,,"Aug 1, 2026",,"Soda Springs, CA",,"26.2M trail run, 26.2M relay"
-260,Tushars Mountain Runs,,"Aug 1, 2026",,"Beaver, UT",,"100K, 70K, 26.2M, 13.1M trail run"
-261,Valentine Marathon,,"Aug 1, 2026",,"Valentine, NE",,"52K, 26.2M, 13.1M, 10K, 5K, 1M run"
-262,Warrior Rush,,"Aug 1, 2026",,"Shorewood, WI",,"26.2M, 13.1M, 10K, 5K run"
-263,Badger Trail Races,,"Aug 2, 2026",,"Belleville, WI",,"50M, 50K, 26.2M, 13.1M trail run"
-264,Camarillo Marathon,,"Aug 2, 2026",,"Camarillo, CA",,"26.2M, 13.1M, 10K, 5K run"
-265,I'm Bound for Boston Marathon & Half Marathon - Denver,,"Aug 2, 2026",,"Denver, CO",,"26.2M, 13.1M run"
-266,Alaska Series,,"Aug 4, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run"
-267,Alaska Series,,"Aug 5, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run"
-268,Alaska Series,,"Aug 6, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run"
-269,Alaska Series,,"Aug 7, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run"
-270,Baby Backyard 5K - 50K ULTRA,,"Aug 8, 2026",,"Maple Grove, MN",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-271,Butterfield Canyon Marathon,,"Aug 8, 2026",,"Herriman, UT",,"26.2M, 13.1M trail run"
-272,Cougar Mountain Trail Run Series #4,,"Aug 8, 2026",,"Newcastle, WA",,"26.2M, 14.5M, 5K trail run"
-273,Crystal Lake Team Marathon,,"Aug 8, 2026",,"Beulah, MI",,"26.2M run, 26.2M relay"
-274,Elkhorn Crest 50,,"Aug 8, 2026",,"Sumpter, OR",,"53M, 26.2M trail run"
-275,Haulin' Aspen,,"Aug 8, 2026",,"Bend, OR",,"26.2M, 13.1M, 6.5M trail run"
-276,Skyline Mountain Marathon,,"Aug 8, 2026",,"Eden, UT",,"55K, 26.2M, 30K, 13.1M trail run"
-277,Bearfest Marathon,,"Aug 9, 2026",,"Wrangell, AK",,"26.2M, 13.1M, 5K run, kids run"
-278,Humboldt Bay Marathon,,"Aug 9, 2026",,"Eureka, CA",,"26.2M, 13.1M run"
-279,Paavo Nurmi Marathon and Relay,,"Aug 9, 2026",,"Hurley, WI",,"26.2M, 13.1M run, 26.2M relay"
-280,Tunnel Vision Marathon & Half,,"Aug 9, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run"
-281,Almaden Hills Trail Run,,"Aug 15, 2026",,"San Jose, CA",,"50K, 26.2M, 30K, 13.1M, 8M, 10K, 5K trail run"
-282,Boulder Rez Marathon,,"Aug 15, 2026",,"Boulder, CO",,"26.2M, 19.7M, 13.1M, 10K run, 26.2M relay"
-283,Drake Well Marathon,,"Aug 15, 2026",,"Titusville, PA",,"26.2M, 13.1M, 10K run"
-284,Med Bow Rail Marathon & Half Marathon,,"Aug 15, 2026",,"Laramie, WY",,"26.2M, 13.1M run"
-285,Next Loop Endurance Series - Busse Woods,,"Aug 15, 2026",,"Elk Grove Village, IL",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-286,Redwood (Summer) Trail Run,,"Aug 15, 2026",,"Oakland, CA",,"50K, 26.2M, 30K, 13.1M, 5M trail run, kids run"
-287,Run With the Horses Marathon,,"Aug 15, 2026",,"Green River, WY",,"26.2M, 13.1M, 10K, 5K run"
-288,Underdown Trail Races,,"Aug 15, 2026",,"Merrill, WI",,"60K, 26.2M, 13.1M trail run"
-289,Wicked Fast Marathon & Half Marathon,,"Aug 15, 2026",,"Livingston, MT",,"26.2M, 13.1M run"
-290,Anchorage RunFest,,"Aug 16, 2026",,"Anchorage, AK",,"49K, 26.2M, 13.1M, 5K run"
-291,I'm Bound for Boston Marathon - Minneapolis,,"Aug 16, 2026",,"Maple Grove, MN",,"26.2M, 13.1M run"
-292,Nitty Gritty Off Road Race,,"Aug 16, 2026",,"Red Lodge, MT",,"26.2M, 13.1M run, 26.2M relay"
-293,Dark Horse Trail Run,,"Aug 22, 2026",,"Mill Spring, NC",,"26.2M, 13.1M, 10K trail run"
-294,Habanero Hundred,,"Aug 22, 2026",,"Cat Spring, TX",,"100M, 100K, 26.2M, 13.1M, 10K trail run, 100M, 100K relay"
-295,Pechanga Trail Run,,"Aug 22, 2026",,"Spicewood, TX",,"26.2M, 13.1M, 10K, 5K, 1M trail run"
-296,Rockaway Beach End Of Summer Marathon,,"Aug 22, 2026",,"Rockaway Beach, NY",,"26.2M, 13.1M, 5K run"
-297,Staunton Rocks! Marathon & Half,,"Aug 22, 2026",,"Pine, CO",,"26.2M, 13.1M trail run"
-298,Trail Run at Sly Park Lake,,"Aug 22, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 17M, 13.1M, 8M, 10K, 5K trail run"
-299,I'm Bound for Boston Marathon & Half Marathon - Milwaukee,,"Aug 23, 2026",,"Menomonee Falls, WI",,"26.2M, 13.1M run"
-300,Leading Ladies & Dakota Spirit Marathon,,"Aug 23, 2026",,"Spearfish, SD",,"26.2M, 13.1M, 10K run, 26.2M relay"
-301,New England Green River Marathon,,"Aug 23, 2026",,"Greenfield, MA",,26.2M run
-302,Nocterra Quitter's Run,,"Aug 23, 2026",,"Powell, OH",,"6H, 26.2M, 13.1M, 10K, 5K run"
-303,Not Your Grandma's Marathon,,"Aug 23, 2025",,"Provo, UT",,"26.2M, 13.1M, 10K trail run"
-304,Santa Rosa Marathon,,"Aug 23, 2026",,"Santa Rosa, CA",,"26.2M, 13.1M run"
-305,Thacher Park Trail Running Festival,,"Aug 23, 2026",,"Voorheesville, NY",,"50K, 26.2M, 13.1M, 10K trail run"
-306,Wausau Marathon,,"Aug 23, 2026",,"Wausau, WI",,"26.2M, 13.1M, 5K run, 26.2M relay"
-307,Cape Blossom Marathon and Half Marathon,,"Aug 24, 2025",,"Kotzebue, AK",,"26.2M, 13.1M trail run"
-308,Sri Chinmoy Marathon,,"Aug 24, 2026",,"Congers, NY",,26.2M run
-309,Bluegrass Reaper Challenge,,"Aug 29, 2026",,"Berea, KY",,"50K, 26.2M, 13.1M, 10K run, 50K relay"
-310,East Canyon Marathon,,"Aug 29, 2026",,"Morgan, UT",,"26.2M, 13.1M, 10K, 5K run"
-311,Mindy Creek Trail Races,,"Aug 29, 2026",,"Saint Croix Falls, WI",,"26.2M, 13.1M, 10K trail run"
-312,Moonlight on the Falls Marathon,,"Aug 29, 2026",,"Davis, WV",,"9H, 26.2M, 13.1M, 6M run"
-313,Nebraska State Fair Marathon,,"Aug 29, 2026",,"Grand Island, NE",,"26.2M, 13.1M, 5K, 1M run, 26.2M relay"
-314,North Country Trail Run,,"Aug 29, 2026",,"Manistee, MI",,"50M, 26.2M, 13.1M trail run"
-315,Runtastic NEBO,,"Aug 29, 2026",,"Payson, UT",,"26.2M, 13.1M, 10K, 5K run"
-316,SPASM Crystal Springs Trail Run,,"Aug 29, 2026",,"Woodside, CA",,"50K, 26.2M, 35K, 13.1M, 8K trail run, kids run"
-317,AppleTree Marathon,,"Aug 30, 2026",,"Vancouver, WA",,"26.2M, 13.1M run"
-318,Millennium Meadows Marathon,,"Aug 30, 2026",,"Grand Rapids, MI",,"26.2M, 13.1M, 10K run, 26.2M relay"
-319,Two Hollows Monster Marathon and Half Marathon,,"Aug 30, 2026",,"Ithaca, NY",,"26.2M, 13.1M trail run"
-320,Sackets Harbor Marathon & Half Marathon,,"Sep 6, 2026",,"Sackets Harbor, NY",,"26.2M, 13.1M run"
-321,Bull Of The Woods Trail Race,,"Sep 5, 2026",,"Taos Ski Valley, NM",,"26.2M, 13.1M, 10K trail run"
-322,Cadillac YMCA Festival of Races,,"Sep 5, 2026",,"Cadillac, MI",,"26.2M, 13.1M, 10K, 5K run, 7M relay, kids run"
-323,Hill Country Triple Trail Run,,"Sep 5, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run"
-324,International Peace Marathon,,"Sep 5, 2026",,"Washington, DC",,"26.2M, 13.1M run"
-325,Jump off Joe Marathon,,"Sep 5, 2026",,"Kennewick, WA",,"26.2M, 13.1M, 10K trail run"
-326,Labor Day Trail Challenge,,"Sep 5, 2026",,"Cedar Creek, TX",,"26.2M, 13.1M, 10K, 1H, 5K run"
-327,Labor Day Triple,,"Sep 5, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-328,Marquette Marathon,,"Sep 5, 2026",,"Marquette, MI",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-329,"Medal Madness 5K, 10K, 13.1M & 26.2M",,"Sep 5, 2026",,"Everett, WA",,"26.2M, 13.1M, 10K, 5K run"
-330,Nebraska Marathon,,"Sep 5, 2026",,"Papillion, NE",,"26.2M, 13.1M, 10K, 5K run"
-331,Pocatello Marathon,,"Sep 5, 2026",,"Pocatello, ID",,"26.2M, 13.1M, 10K, 5K, 1.5M run, kids run"
-332,Salmon Marathon & Half Marathon,,"Sep 5, 2026",,"Salmon, ID",,"26.2M, 13.1M run"
-333,Six-O Trail Run,,"Sep 5, 2026",,"Cleburne, TX",,"50K, 26.2M, 13.1M, 10K trail run"
-334,AIDSPIRIT USA Marathon,,"Sep 6, 2026",,"Harlowton, MT",,"26.2M, 13.1M, 10K, 5K run"
-335,Beantown Marathon,,"Sep 6, 2026",,"Hingham, MA",,26.2M run
-336,Bootleg Marathon,,"Sep 6, 2026",,"Oak Ridge, TN",,"26.2M, 13.1M run"
-337,Diablo Trail Run,,"Sep 6, 2026",,"Clayton, CA",,"50K, 26.2M, 13.1M, 10M, 4M trail run, kids run"
-338,Hill Country Triple Trail Run,,"Sep 6, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run"
-339,I'm Bound for Boston Marathon & Half Marathon - Atlanta,,"Sep 6, 2026",,"Johns Creek, GA",,"26.2M, 13.1M run"
-340,Kauai Marathon and Half Marathon,,"Sep 6, 2026",,"Koloa, HI",,"26.2M, 13.1M run"
-341,Labor Day Triple,,"Sep 6, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-342,Last Chance BQ.2 Marathon,,"Sep 6, 2026",,"Geneva, IL",,26.2M run
-343,Minocqua 'No Frills' Marathon,,"Sep 6, 2026",,"Minocqua, WI",,"26.2M, 13.1M, 5K run"
-344,Surfers Point Marathon,,"Sep 6, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run"
-345,Tupelo Marathon and 14er,,"Sep 6, 2026",,"Tupelo, MS",,"26.2M, 14.2M run"
-346,Heart of America Marathon & Relay,,"Sep 7, 2026",,"Columbia, MO",,26.2M run
-347,Hill Country Triple Trail Run,,"Sep 7, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run"
-348,Labor Day Triple,,"Sep 7, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-349,Malad Valley Marathon,,"Sep 12, 2026",,"Malad City, ID",,"26.2M, 13.1M, 10K, 5K, 1M run, kids run"
-350,Apple Dumpling Day Races,,"Sep 12, 2026",,"Elroy, WI",,"26.2M, 13.1M, 5K run, kids run"
-351,Beat the Blerch,,"Sep 12, 2026",,"Carnation, WA",,"26.2M, 13.1M, 10K, 5K run"
-352,Cascade Express Marathon,,"Sep 12, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run"
-353,DoLittle Marathon,,"Sep 12, 2026",,"Waukesha, WI",,"26.2M, 13.1M, 10K, 5K run"
-354,FallApple,,"Sep 12, 2026",,"Maplewood, NJ",,"50M, 50K, 26.2M, 13.1M, 10K trail run"
-355,GOAT Run,,"Sep 12, 2026",,"Port Angeles, WA",,"50K, 26.2M, 13.1M trail run"
-356,Hawk Hundred,,"Sep 12, 2026",,"Lawrence, KS",,"100M, 50M, 26.2M trail run"
-357,Lock 2 Lock Marathon,,"Sep 12, 2026",,"Williamsport, MD",,"26.2M, 13.1M, 10K run"
-358,Mellow Trail Race,,"Sep 12, 2026",,"Spicewood, TX",,"26.2M, 13.1M, 10K, 5K trail run"
-359,Night Moves Trail Race,,"Sep 12, 2026",,"San Felipe, TX",,"26.2M, 13.1M, 10K, 5K trail run, kids run"
-360,Odyssey Trail Running Rampage,,"Sep 12, 2026",,"Millboro, VA",,"50K, 26.2M, 13.1M, 6M trail run"
-361,Old Forge Marathon Weekend,,"Sep 12, 2026",,"Old Forge, NY",,"50K, 26.2M, 13.1M, 10K, 5K run"
-362,Patriots Run,,"Sep 12, 2026",,"Overland Park, KS",,"9H, 26.2M, 13.1M, 5K run"
-363,Pine Creek Challenge,,"Sep 12, 2026",,"Wellsboro, PA",,"100M, 100K, 50M, 26.2M trail run, 100M relay"
-364,REVEL Big Cottonwood,,"Sep 12, 2026",,"Salt Lake City, UT",,"26.2M, 13.1M run"
-365,Run Woodstock,,"Sep 12, 2026",,"Gregory, MI",,"50M, 50K, 26.2M, 13.1M, 5M trail run"
-366,Snow Mountain Ranch Trail Festival,,"Sep 12, 2026",,"Granby, CO",,"50K, 33K, 13.1M, 10K, 5K trail run, 26.2M relay"
-367,Steele Trap Trail Run,,"Sep 12, 2026",,"Loma, CO",,26.2M trail run
-368,Sunbury Marathon,,"Sep 12, 2026",,"Sunbury, OH",,"26.2M, 13.1M, 10K, 1M run, kids run"
-369,Superior Trail Fall Races,,"Sep 12, 2026",,"Lutsen, MN",,"50M, 26.2M trail run"
-370,The Dirt Dash,,"Sep 12, 2026",,"Johns Island, SC",,"26.2M, 13.1M, 10K, 5K trail run"
-371,The SYTY Marathon,,"Sep 12, 2026",,"San Diego, CA",,"26.2M, 13.1M run"
-372,Three Sisters Marathon,,"Sep 12, 2026",,"Danville, VA",,"26.2M, 13.1M, 5K run"
-373,Trash Panda,,"Sep 12, 2026",,"Chattanooga, TN",,"50K, 26.2M, 26.2K, 13.1M, 10K, 5K run"
-374,Wabash Trace Running Festival,,"Sep 12, 2026",,"Shenandoah, IA",,"26.2M, 13.1M, 10K, 5K trail run, kids run"
-375,26 x 1M Marathon Relay,,"Sep 13, 2025",,"Philadelphia, PA",,26.2M relay
-376,Boring Marathon,,"Sep 13, 2026",,"Boring, OR",,"26.2M, 13.1M, 10K, 5K run"
-377,Boston or Bust Marathon,,"Sep 13, 2026",,"Huntsville, AL",,"26.2M, 13.1M run"
-378,Caprock Night Runs,,"Sep 13, 2025",,"Quitaque, TX",,"26.2M, 13.1M, 4M trail run"
-379,Elk River Rail Trail Marathon,,"Sep 13, 2026",,"Gassaway, WV",,"26.2M, 13.1M, 5K run"
-380,Erie Marathon at Presque Isle,,"Sep 13, 2026",,"Erie, PA",,26.2M run
-381,Gut Check,,"Sep 13, 2026",,"Gunnison, UT",,"26.2M, 13.1M, 5M run"
-382,Holland Haven Marathon,,"Sep 13, 2026",,"Holland, MI",,"26.2M, 13.1M, 8K run"
-383,Last Chance BQ GR,,"Sep 13, 2026",,"Grand Rapids, MI",,26.2M run
-384,Run Iron River,,"Sep 13, 2026",,"Iron River, WI",,"26.2M, 13.1M run"
-385,Skagit Flats Marathon,,"Sep 13, 2026",,"Burlington, WA",,"26.2M, 13.1M, 5K run"
-386,South Hills Single Track Trail Run,,"Sep 13, 2025",,"San Jose, CA",,"50K, 26.2M, 16M, 13.1M, 9M, 10K, 5K trail run"
-387,Sundance to Spearfish Marathon,,"Sep 13, 2026",,"Sundance, WY",,26.2M run
-388,Tunnel Light Marathon & Half,,"Sep 13, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run"
-389,Wicked Fast Marathon Poconos,,"Sep 13, 2026",,"Lehighton, PA",,"26.2M, 13.1M run"
-390,Highway 91 Kickin' Concrete for Cancer,,"Sep 14, 2025",,"Clarkson, NE",,26.2M relay
-391,Sloan's Lake Search Party (SLSP)! Marathon Hourly Loop Race,,"Sep 14, 2025",,"Denver, CO",,"26.2M, 13.1M run"
-392,Air Force Marathon,,"Sep 19, 2026",,"Dayton, OH",,"26.2M, 13.1M, 10K, 5K run, kids run"
-393,Best of the West Marathon,,"Sep 19, 2026",,"Ravenna, OH",,"26.2M, 13.1M trail run"
-394,Bismarck Marathon,,"Sep 19, 2026",,"Bismarck, ND",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-395,Black Hills Veteran March and Marathon,,"Sep 19, 2026",,"Deadwood, SD",,"26.2M, 16M run, 26.2M relay"
-396,Devil After Dark,,"Sep 19, 2026",,"Las Vegas, NV",,"26.2M, 13.1M, 10K, 5K run"
-397,Equinox Marathon and Relay,,"Sep 19, 2026",,"Fairbanks, AK",,"26.2M trail run, 26.2M relay"
-398,Huntsville Utah Marathon,,"Sep 19, 2026",,"Huntsville, UT",,"26.2M, 13.1M run"
-399,Jordan River Marathon,,"Sep 19, 2026",,"South Jordan, UT",,"26.2M, 13.1M run"
-400,Mud Mountain Dam Half Marathon,,"Sep 19, 2026",,"Buckley, WA",,"26.2M, 13.1M run"
-401,Northwest Series - Day 1 OR,,"Sep 19, 2026",,"Hermiston, OR",,"26.2M, 13.1M, 10K, 5K run"
-402,Pacific Northwest Marathon,,"Sep 19, 2026",,"Harrisburg, OR",,"26.2M, 13.1M, 10K, 5K run"
-403,Paris Texas Marathon,,"Sep 19, 2026",,"Paris, TX",,"100K, 50K, 26.2M, 13.1M, 5K trail run"
-404,Priest Lake Marathon and 50K,,"Sep 19, 2026",,"Priest Lake, ID",,"50K, 26.2M, 13.1M, 10K run"
-405,Ruidoso Marathon,,"Sep 19, 2026",,"Ruidoso, NM",,"26.2M, 13.1M run"
-406,Top of Utah Marathon,,"Sep 19, 2026",,"Logan, UT",,"26.2M, 13.1M, 10K, 5K run"
-407,Wild Goose,,"Sep 19, 2026",,"Hewitt, NJ",,"100M, 50M, 26.2M, 25K trail run"
-408,Adrenaline Races,,"Sep 20, 2026",,"West Bend, WI",,"26.2M, 13.1M, 10K, 5K run"
-409,Back Your Badge Marathon,,"Sep 20, 2026",,"Plainfield, IN",,"26.2M, 13.1M, 5K run"
-410,Bellingham Bay Marathon,,"Sep 20, 2026",,"Bellingham, WA",,"26.2M, 13.1M, 10K, 5K run"
-411,Cloud Cap,,"Sep 20, 2025",,"Mount Hood, OR",,"26.2M, 13.1M trail run"
-412,Fall Equinox Marathon,,"Sep 20, 2026",,"Fort Collins, CO",,"26.2M, 13.1M, 5M run"
-413,Fox Cities Marathon,,"Sep 20, 2026",,"Menasha, WI",,"26.2M, 13.1M run, 26.2M relay"
-414,Fox Valley Marathon Races,,"Sep 20, 2026",,"Saint Charles, IL",,"26.2M, 20M, 13.1M, 5K run"
-415,Garmin Marathon Toledo,,"Sep 20, 2026",,"Toledo, OH",,"26.2M, 13.1M, 10K, 5K run"
-416,Honest Abe Trail Run,,"Sep 20, 2026",,"Lincoln City, IN",,"26.2M, 14K, 5K trail run"
-417,I'm Bound for Boston Marathon - Oklahoma City,,"Sep 20, 2026",,"Yukon, OK",,"26.2M, 13.1M run"
-418,Lincoln Marathon,,"Sep 20, 2026",,"Lincoln, ME",,"26.2M, 13.1M, 10K, 5K run"
-419,Montana Marathon,,"Sep 20, 2026",,"Billings, MT",,"26.2M, 13.1M, 10K, 5K run"
-420,Northwest Series - Day 2 OR,,"Sep 20, 2026",,"Hermiston, OR",,"26.2M, 13.1M, 10K, 5K run"
-421,Pikes Peak Ascent and Marathon,,"Sep 20, 2026",,"Manitou Springs, CO",,26.2M trail run
-422,Sioux Falls Marathon,,"Sep 20, 2026",,"Sioux Falls, SD",,"26.2M, 13.1M, 5K run"
-423,Twisted Roots,,"Sep 20, 2026",,"Sherwood, WI",,"26.2M, 13.1M trail run"
-424,Wilderness Road Marathon,,"Sep 20, 2026",,"Stanford, KY",,"26.2M, 13.1M, 10K run"
-425,Yonkers Marathon,,"Sep 20, 2026",,"Yonkers, NY",,"26.2M, 13.1M, 5K run"
-426,Northwest Series - Day 3 WA,,"Sep 21, 2026",,"Clarkston, WA",,"26.2M, 13.1M, 10K, 5K run"
-427,Tromptown Marathon,,"Sep 21, 2025",,"DeRuyter, NY",,"26.2M, 13.1M run"
-428,Northwest Series - Day 4 WA,,"Sep 22, 2026",,"Clarkston, WA",,"26.2M, 13.1M, 10K, 5K run"
-429,Northwest Series - Day 5 ID,,"Sep 23, 2026",,"Lewiston, ID",,"26.2M, 13.1M, 10K, 5K run"
-430,Northwest Series - Day 6 ID,,"Sep 24, 2026",,"Lewiston, ID",,"26.2M, 13.1M, 10K, 5K run"
-431,Adirondack Marathon,,"Sep 26, 2026",,"Schroon Lake, NY",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run"
-432,Akron Marathon,,"Sep 26, 2026",,"Akron, OH",,"26.2M, 13.1M run, 26.2M relay"
-433,Belleville Main Street Marathon,,"Sep 26, 2026",,"Belleville, IL",,"26.2M, 13.1M run"
-434,Big Sur Trail Marathon,,"Sep 26, 2026",,"Big Sur, CA",,"26.2M, 13.1M, 5M trail run"
-435,Birke Trail Run,,"Sep 26, 2026",,"Cable, WI",,"26.2M, 13.1M, 5K trail run, 26.2M relay, kids run"
-436,Cat's Tail Marathon,,"Sep 26, 2026",,"Shandaken, NY",,26.2M trail run
-437,Dick Collins Firetrails,,"Sep 26, 2026",,"Castro Valley, CA",,"100K, 50M, 26.2M trail run"
-438,Fidalgo Trail Run,,"Sep 26, 2026",,"Anacortes, WA",,"26.2M, 13.1M, 5M trail run, kids run"
-439,Hiawatha Fall Trail Run,,"Sep 26, 2026",,"Taft, MT",,"26.2M, 13.1M, 10K trail run"
-440,Jackson Hole Marathon,,"Sep 26, 2026",,"Jackson Hole, WY",,"26.2M, 13.1M run, 26.2M relay"
-441,Mill Race Marathon,,"Sep 26, 2026",,"Columbus, IN",,"26.2M, 13.1M, 5K run, kids run"
-442,Monument Marathon,,"Sep 26, 2026",,"Gering, NE",,"26.2M, 13.1M, 5K run, 13.1M relay"
-443,New River Gorge Wilds Trail Run,,"Sep 26, 2026",,"Oak Hill, WV",,"26.2M, 13.1M, 5K trail run"
-444,Pacific Coast Running Festival,,"Sep 26, 2026",,"Long Beach, WA",,"26.2M, 5K run"
-445,Seiz Up: A Run for Epilepsy Awareness,,"Sep 26, 2026",,"Gulf Breeze, FL",,"26.2M, 13.1M, 5K run"
-446,"St. Joseph, Missouri Marathon",,"Sep 26, 2026",,"Saint Joseph, MO",,"26.2M, 13.1M, 10K, 5K run"
-447,Utah Marathon,,"Sep 26, 2026",,"Oakley, UT",,"26.2M, 19.7M, 13.1M, 10K, 5K run"
-448,Westmore Mountain Challenge,,"Sep 26, 2026",,"East Charleston, VT",,26.2M trail run
-449,Adirondack Marathon,,"Sep 27, 2026",,"Schroon Lake, NY",,"26.2M, 13.1M run, 26.2M relay"
-450,Boulderthon: Downtown Boulder Marathon,,"Sep 27, 2026",,"Boulder, CO",,"26.2M, 13.1M, 10K, 5K run, kids run"
-451,Clarence DeMar Marathon,,"Sep 27, 2026",,"Keene, NH",,"26.2M, 13.1M run"
-452,Jailbreak Marathon,,"Sep 27, 2025",,"Wautoma, WI",,"26.2M, 13.1M, 10K, 5K run"
-453,Kenai River Marathon,,"Sep 27, 2026",,"Kenai, AK",,"26.2M, 13.1M, 5K run, 26.2M relay"
-454,Omaha Marathon,,"Sep 27, 2026",,"Omaha, NE",,"26.2M, 13.1M, 5K run"
-455,Quad Cities Marathon,,"Sep 27, 2026",,"Moline, IL",,"26.2M, 13.1M, 5K run, 26.2M relay"
-456,Urban Adventure Race,,"Sep 27, 2025",,"Tulsa, OK",,"100M, 75M, 26.2M, 25M run"
-457,Center of the Nation Series - Day 1,,"Sep 28, 2026",,"Cheyenne, WY",,"26.2M, 13.1M run"
-458,Center of the Nation Series - Day 2,,"Sep 29, 2026",,"Sterling, CO",,"26.2M, 13.1M run"
-459,Center of the Nation Series - Day 3,,"Sep 30, 2026",,"Chadron, NE",,"26.2M, 13.1M run"
-460,Center of the Nation Series - Day 4,,"Oct 1, 2026",,"Belle Fourche, SD",,"26.2M, 13.1M run"
-461,Heart of Hill Country Marathon: Fall Challenge,,"Oct 1, 2025",,"Lago Vista, TX",,"100M, 100K, 26.2M, 13.1M, 10K trail run"
-462,NJ Trail Series One Day,,"Oct 1, 2026",,"Augusta, NJ",,"72H, 48H, 24H, 12H, 6H, 50K, 26.2M run"
-463,Center of the Nation Series - Day 5,,"Oct 2, 2026",,"Bowman, ND",,"26.2M, 13.1M run"
-464,NJ Trail Series One Day,,"Oct 2, 2026",,"Augusta, NJ",,"48H, 24H, 12H, 6H, 50K, 26.2M run"
-465,Arches Marathon,,"Oct 3, 2026",,"Moab, UT",,"50K, 26.2M, 13.1M, 15K trail run"
-466,Brookings Marathon,,"Oct 3, 2026",,"Brookings, SD",,"26.2M, 13.1M run, 26.2M relay"
-467,Center of the Nation Series - Day 6,,"Oct 3, 2026",,"Baker, MT",,"26.2M, 13.1M run"
-468,Chernisky Ghost Town Trail-a-thon,,"Oct 3, 2026",,"Ebensburg, PA",,"26.2M, 15M, 5K run"
-469,Colorado Springs Marathon,,"Oct 3, 2026",,"Colorado Springs, CO",,"26.2M, 13.1M, 5K run, kids run"
-470,Flagstaff Marathon,,"Oct 3, 2026",,"Flagstaff, AZ",,"26.2M, 13.1M, 10K trail run"
-471,Girdwood Marathon,,"Oct 3, 2026",,"Anchorage, AK",,"26.2M, 13.1M run, kids run"
-472,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Stillwater, OK",,"26.2M, 13.1M, 10K, 5K run"
-473,"Haunted 5K, 10K, 13.1 and 26.2",,"Oct 3, 2026",,"Everett, WA",,"26.2M, 13.1M, 10K, 5K run"
-474,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Beavercreek, OH",,"26.2M, 13.1M, 10K, 5K run"
-475,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Longview, TX",,"26.2M, 13.1M, 10K, 5K run"
-476,Kingdom Marathon,,"Oct 3, 2026",,"Coventry, VT",,"26.2M, 17M, 13.5M, 10K run"
-477,Leavenworth Marathon,,"Oct 3, 2026",,"Leavenworth, WA",,"26.2M, 13.1M run"
-478,NH Marathon,,"Oct 3, 2026",,"Bristol, NH",,"26.2M, 13.1M, 10K run, kids run"
-479,NJ Trail Series One Day,,"Oct 3, 2026",,"Augusta, NJ",,"24H, 12H, 6H, 50K, 26.2M run"
-480,Sleeping Bear Marathon,,"Oct 3, 2026",,"Empire, MI",,"26.2M, 13.1M, 5K run"
-481,St. George Marathon,,"Oct 3, 2026",,"Saint George, UT",,"26.2M, 13.1M, 5K run, kids run"
-482,Towpath Marathon,,"Oct 3, 2026",,"Cleveland, OH",,"26.2M, 13.1M, 10K run"
-483,West Elk Challenge Trail Marathon and 30K,,"Oct 3, 2026",,"Crawford, CO",,"26.2M, 30K trail run"
-484,Ann Arbor Marathon,,"Oct 4, 2026",,"Ann Arbor, MI",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run"
-485,BHM26.2,,"Oct 4, 2026",,"Hoover, AL",,"26.2M, 13.1M, 10K, 5K, 1M run, 26.2M relay"
-486,Greenbrier River Trail Marathon,,"Oct 4, 2026",,"Marlinton, WV",,"26.2M, 13.1M run"
-487,HUA Sports Marathon,,"Oct 4, 2026",,"Point of Rocks, MD",,"26.2M, 13.1M, 5K run"
-488,Maine Marathon,,"Oct 4, 2026",,"Portland, ME",,"26.2M, 13.1M run, 26.2M relay"
-489,Medtronic Twin Cities Marathon Weekend,,"Oct 4, 2026",,"Minneapolis, MN",,"26.2M, 13.1M, 10M run"
-490,Milwaukee Lakefront Marathon,,"Oct 4, 2026",,"Milwaukee, WI",,"26.2M, 13.1M run"
-491,Portland Marathon,,"Oct 4, 2026",,"Portland, OR",,"26.2M, 13.1M run"
-492,Run Crazy Horse,,"Oct 4, 2026",,"Crazy Horse, SD",,"26.2M, 13.1M run, 26.2M relay"
-493,Rusty Fish Marathon,,"Oct 4, 2025",,"Manistee, MI",,26.2M run
-494,The Barkcamp Race,,"Oct 4, 2025",,"Belmont, OH",,"13.1M, 10K, 5K run, 40M, 26.2M, 13.1M trail run"
-495,Waterville Marathon,,"Oct 4, 2026",,"Waterville, ME",,"26.2M, 13.1M, 10K, 5K run"
-496,Windsor Marathon,,"Oct 4, 2026",,"Windsor, CO",,"26.2M, 13.1M, 10K, 5K run, kids run"
-497,Wineglass Marathon Weekend,,"Oct 4, 2026",,"Corning, NY",,"26.2M, 13.1M run"
-498,Antelope Island Marathon,,"Oct 9, 2026",,"Syracuse, UT",,"26.2M, 13.1M, 10K, 5K run"
-499,Arkansas Marathon,,"Oct 10, 2026",,"Booneville, AR",,"26.2M, 13.1M, 10K, 5K run"
-500,Bemidji Blue Ox Marathon - Weekend,,"Oct 10, 2026",,"Bemidji, MN",,"26.2M, 26K, 13.1M run"
-501,Breckenridge Road Marathon,,"Oct 10, 2026",,"Breckenridge, CO",,"26.2M, 13.1M, 10K run, kids run"
-502,Caveman Challenge at Waterloo Lake,,"Oct 10, 2026",,"Denison, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-503,Chasing the Sun Endurance Run,,"Oct 10, 2026",,"Bradenton, FL",,"10H, 31.1M, 26.2M, 13.1M, 4.4M run, 10H relay"
-504,DeClue Loops Trail Race,,"Oct 10, 2026",,"Wildwood, MO",,"50K, 26.2M, 16M, 8M trail run"
-505,Des Plaines River Trail Races,,"Oct 10, 2026",,"Half Day Forest Preserve, IL",,"50M, 50K, 26.2M, 13.1M trail run"
-506,Escalante Canyons Marathon,,"Oct 10, 2026",,"Escalante, UT",,"26.2M, 13.1M, 5K run"
-507,Freedom's Run,,"Oct 10, 2026",,"Shepherdstown, WV",,"26.2M, 13.1M, 10K, 5K run, kids run"
-508,Gandy Dancer Marathon,,"Oct 10, 2026",,"Luck, WI",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-509,Hartford Marathon,,"Oct 10, 2026",,"Hartford, CT",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-510,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 10, 2026",,"Little Rock, AR",,"26.2M, 13.1M, 10K, 5K run"
-511,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 10, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 10K, 5K run"
-512,"Haunted 5K, 10K, 13.1M & 26.2M",,"Oct 10, 2026",,"Athens, GA",,"26.2M, 13.1M, 10K, 5K run"
-513,"Haunted 5K, 10K, 13.1M & 26.2M",,"Oct 10, 2026",,"Winston-Salem, NC",,"26.2M, 13.1M, 10K, 5K run"
-514,Hayden Lake Marathon,,"Oct 10, 2026",,"Hayden Lake, ID",,"26.2M, 13.1M, 6.6M, 5K run, kids run"
-515,Heartland,,"Oct 10, 2026",,"Cassoday, KS",,"100M, 100K, 50M, 26.2M, 13.1M trail run"
-516,Holloman Ace of Races Marathon,,"Oct 10, 2026",,"Alamogordo, NM",,"26.2M, 13.1M, 5K run, kids run"
-517,Long Hunter Trail Runs,,"Oct 10, 2026",,"Long Hunter State Park, TN",,"50K, 26.2M, 13.1M trail run"
-518,Long View Marathon,,"Oct 10, 2026",,"Fort Collins, CO",,"26.2M, 13.1M, 5K run"
-519,Mo Fall Marathon & Half Marathon,,"Oct 10, 2026",,"Mohican State Park, OH",,"26.2M, 13.1M, 15K trail run"
-520,Pocono Mountains Marathon Race Festival,,"Oct 10, 2026",,"Greentown, PA",,"26.2M, 13.1M, 10K, 5K run"
-521,Rogue Marathon,,"Oct 10, 2026",,"Medford, OR",,"26.2M, 13.1M, 10K, 1M run"
-522,Trailway Trail Race,,"Oct 10, 2026",,"Somerville, TX",,"26.2M, 13.1M, 10K, 5K trail run, kids run"
-523,Whiskey Row Marathon,,"Oct 10, 2026",,"Prescott, AZ",,"26.2M, 13.1M, 10K, 5K run"
-524,Whistlestop Marathon,,"Oct 10, 2026",,"Ashland, WI",,"26.2M, 13.1M, 10K, 5K trail run"
-525,Autumn Harvest Trail Run,,"Oct 11, 2026",,"Bastrop, TX",,"50K, 26.2M, 20M, 13.1M, 10M, 10K, 5M, 5K trail run, last man standing"
-526,Bizz Johnson,,"Oct 11, 2026",,"Susanville, CA",,"50K, 26.2M, 13.1M, 10K trail run"
-527,Cape Cod Marathon Weekend,,"Oct 11, 2026",,"Falmouth, MA",,"26.2M, 5K run, 26.2M relay"
-528,Chicago Marathon,,"Oct 11, 2026",,"Chicago, IL",,26.2M run
-529,City of Trees Marathon,,"Oct 11, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run"
-530,Durango Marathon,,"Oct 11, 2026",,"Durango, CO",,"26.2M, 13.1M, 5K run"
-531,Fall Prairie Fire Marathon,,"Oct 11, 2026",,"Wichita, KS",,"26.2M, 13.1M, 5K run"
-532,Free State Trail Run,,"Oct 11, 2026",,"Meriden, KS",,"40M, 26.2M, 13.1M, 6.5M trail run"
-533,Great Springs Trail Race,,"Oct 11, 2025",,"San Marcos, TX",,"26.2M, 13.1M, 10K trail run, kids run"
-534,Humboldt Redwoods Marathon,,"Oct 11, 2026",,"Weott, CA",,"26.2M, 13.1M, 5K run"
-535,Long Beach Marathon,,"Oct 11, 2026",,"Long Beach, CA",,"26.2M, 13.1M run"
-536,Look Good Feel Good Race,,"Oct 11, 2025",,"San Leandro, CA",,"26.2M, 13.1M, 10K, 5K run, kids run"
-537,Mill Towns Race Series,,"Oct 11, 2026",,"Dundas, MN",,"26.2M, 13.1M, 10K run"
-538,Mohawk Hudson River Marathon,,"Oct 11, 2026",,"Schenectady, NY",,"26.2M, 13.1M run"
-539,Mohawk Mountain Race,,"Oct 11, 2026",,"Cornwall, CT",,"26.2M, 13.1M, 10K, 5K trail run"
-540,Mt. Umunhum Trail Conquest,,"Oct 11, 2025",,"San Jose, CA",,"50K, 26.2M, 13.1M, 5K trail run"
-541,Newport Marathon,,"Oct 11, 2026",,"Newport, RI",,"26.2M, 13.1M run"
-542,Snohomish River Run,,"Oct 11, 2026",,"Snohomish, WA",,"26.2M, 13.1M, 10K, 5K run"
-543,Spokane Marathon,,"Oct 11, 2026",,"Spokane, WA",,"26.2M, 13.1M, 10K run, 26.2M relay"
-544,Steamtown Marathon,,"Oct 11, 2026",,"Scranton, PA",,26.2M run
-545,The Original Las Vegas Marathon,,"Oct 11, 2026",,"Las Vegas, NV",,"26.2M, 13.1M, 10K, 5K run"
-546,Lake Tahoe Marathon Weekend,,"Oct 16, 2026",,"South Lake Tahoe, CA",,"26.2M, 13.1M run"
-547,Baltimore Running Festival,,"Oct 17, 2026",,"Baltimore, MD",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-548,Blue Sky Trail Marathon,,"Oct 17, 2026",,"Fort Collins, CO",,26.2M trail run
-549,Cannonball Running Festival,,"Oct 17, 2026",,"Greensboro, NC",,"26.2M, 13.1M, 10K run, kids run"
-550,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 17, 2026",,"Bradenton, FL",,"26.2M, 13.1M, 10K, 5K run"
-551,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 17, 2026",,"Highland, UT",,"26.2M, 13.1M, 10K, 5K run"
-552,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 17, 2026",,"Bettendorf, IA",,"26.2M, 13.1M, 10K, 5K run"
-553,"Haunted 5K, 10K, 15K, 13.1 and 26.2M",,"Oct 17, 2026",,"Winston-Salem, NC",,"26.2M, 13.1M, 15K, 10K, 5K run"
-554,Home For Freedom Marathon,,"Oct 17, 2026",,"Wichita Falls, TX",,"26.2M, 13.1M, 5K run"
-555,Idaho Running Day,,"Oct 17, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run"
-556,Inks Lake Trail Run/Ruck,,"Oct 17, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run"
-557,Kansas City Marathon,,"Oct 17, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run"
-558,Lake Tahoe Marathon Weekend,,"Oct 17, 2026",,"South Lake Tahoe, CA",,"72M, 52.4M, 26.2M, 13.1M run, 72M relay"
-559,Mankato Marathon Weekend,,"Oct 17, 2026",,"Mankato, MN",,"26.2M, 13.1M, 10K run"
-560,Mathews Marathon,,"Oct 17, 2026",,"Mathews, VA",,"26.2M, 13.1M run"
-561,Potomac River Run Marathon,,"Oct 17, 2026",,"Washington, DC",,"26.2M, 13.1M run"
-562,Red Rocks of Sedona Trail Race,,"Oct 17, 2026",,"Sedona, AZ",,"26.2M, 20M, 10M trail run"
-563,Sadlers Creek Stumble,,"Oct 17, 2026",,"Anderson, SC",,"36H, 26.2M, 13.1M, 10K trail run"
-564,Savannah River Marathon,,"Oct 17, 2026",,"North Augusta, SC",,"26.2M, 13.1M, 10K run"
-565,Silver Falls Trail Runs,,"Oct 17, 2026",,"Silverton, OR",,"50K, 26.2M, 7M trail run"
-566,Sonoma Fall Classic,,"Oct 17, 2026",,"Lake Sonoma, CA",,"100M, 50M, 26.2M trail run, 100M, 50M relay"
-567,Tackle the Trail,,"Oct 17, 2026",,"Windham, CT",,"26.2M, 13.1M, 10K trail run, 26.2M relay"
-568,Tecumseh Trail Challenge,,"Oct 17, 2026",,"Nashville, IN",,"50K, 26.2M, 13.1M, 8M trail run, 50K relay"
-569,The Peak,,"Oct 17, 2026",,"Julian, CA",,"50K, 26.2M, 13.1M trail run"
-570,Von Trapp Mountain Marathon,,"Oct 17, 2026",,"Stowe, VT",,"26.2M, 13.1M trail run"
-571,Atlantic City Marathon,,"Oct 18, 2026",,"Atlantic City, NJ",,"26.2M, 13.1M run"
-572,Baystate Marathon,,"Oct 18, 2026",,"Lowell, MA",,"26.2M, 13.1M run, 13.1M relay"
-573,Buzz Sawyer Western Maryland Marathon,,"Oct 18, 2026",,"Hancock, MD",,"26.2M, 13.1M, 10K run"
-574,Cape Fear Marathon and Half,,"Oct 18, 2026",,"Bald Head Island, NC",,"26.2M, 13.1M run"
-575,Champlain Islands Marathon,,"Oct 18, 2026",,"South Hero, VT",,"26.2M, 13.1M run"
-576,Columbia Gorge Marathon and Half,,"Oct 18, 2026",,"Hood River, OR",,"26.2M, 13.1M run"
-577,Columbus Marathon,,"Oct 18, 2026",,"Columbus, OH",,"26.2M, 13.1M run"
-578,Detroit Free Press Marathon,,"Oct 18, 2026",,"Detroit, MI",,"26.2M, 13.1M run, 26.2M relay"
-579,Duke City Marathon,,"Oct 18, 2026",,"Albuquerque, NM",,"26.2M, 13.1M, 10K, 5K run"
-580,Grand Rapids Marathon,,"Oct 18, 2026",,"Grand Rapids, MI",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-581,Great New York State Marathon Weekend,,"Oct 18, 2026",,"Syracuse, NY",,"26.2M, 13.1M run"
-582,IMT Des Moines Marathon,,"Oct 18, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-583,Jeepers Creepers Marathon,,"Oct 18, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run"
-584,Lake Tahoe Marathon Weekend,,"Oct 18, 2026",,"South Lake Tahoe, CA",,"72M, 26.2M, 16.4M, 13.1M, 10K, 5K run, 26.2M relay, kids run"
-585,Micro: Breaking 4,,"Oct 18, 2026",,"Walker, MI",,26.2M run
-586,Mount Desert Island Marathon,,"Oct 18, 2026",,"Bar Harbor, ME",,"26.2M, 13.1M run, 26.2M relay, kids run"
-587,Muleskinner,,"Oct 18, 2025",,"Upper Black Eddy, PA",,"50M, 50K, 26.2M trail run"
-588,Mystery Mountain Marathon,,"Oct 18, 2026",,"Chatsworth, GA",,"26.2M, 12M trail run"
-589,Suffolk County Marathon,,"Oct 18, 2026",,"Bay Shore, NY",,"26.2M, 13.1M, 10K run"
-590,Wade Mountain Marathon,,"Oct 18, 2026",,"Huntsville, AL",,"26.2M, 13.1M, 10K trail run"
-591,Canyonlands Ultra,,"Oct 24, 2026",,"Moab, UT",,"100K, 50M, 50K, 26.2M, 13.1M, 15K trail run"
-592,Emerald Isle Marathon,,"Oct 24, 2026",,"Emerald Isle, NC",,"26.2M, 13.1M, 5K run"
-593,Fields of Gold,,"Oct 24, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 1H, 5K trail run"
-594,Grand Canyon Trail Marathon,,"Oct 24, 2026",,"Grand Canyon Village, AZ",,"26.2M, 13.1M, 5K trail run"
-595,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Charlotte, NC",,"26.2M, 13.1M, 10K, 5K run"
-596,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Colonial Heights, VA",,"26.2M, 13.1M, 10K, 5K run"
-597,"Haunted 5K, 10K, 13.1 and 26.2",,"Oct 24, 2026",,"Augusta, GA",,"26.2M, 13.1M, 10K, 5K run"
-598,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Boone, NC",,"26.2M, 13.1M, 10K, 5K run"
-599,"Haunted 5K, 10K, 13.1, and 26.2",,"Oct 24, 2026",,"Lansing, MI",,"26.2M, 13.1M, 10K, 5K run"
-600,Justice Run,,"Oct 24, 2026",,"Fort Worth, TX",,"26.2M, 13.1M, 10K, 5K run"
-601,Kansas Rails-to-Trails Extravaganza,,"Oct 24, 2026",,"Ottawa, KS",,"100M, 100K, 50M, 50K, 26.2M, 13.1M trail run"
-602,M2M - Marathon 2 Marathon,,"Oct 24, 2026",,"Marathon, TX",,"26.2M, 13.1M, 10K, 5K run"
-603,Napa Wine Country Marathon,,"Oct 24, 2026",,"Calistoga, CA",,"26.2M, 13.1M, 10K run"
-604,Sammamish Marathon,,"Oct 24, 2026",,"Sammamish, WA",,26.2M run
-605,Screaming Pumpkin,,"Oct 24, 2026",,"Peoria, IL",,"26.2M, 13.1M, 6.6M, 2M run, 26.2M relay"
-606,Show Me Your Free State Marathon and Ultra,,"Oct 24, 2026",,"Saint Joseph, MO",,"100M, 50M, 50K, 26.2M, 13.1M run"
-607,Spinx Run Fest,,"Oct 24, 2026",,"Greenville, SC",,"26.2M, 13.1M, 10K, 5K run, kids run"
-608,Trail Run at Sly Park,,"Oct 24, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 18M, 13.1M, 8.5M, 10K, 5K trail run"
-609,Triple Lakes Trail Race,,"Oct 24, 2026",,"Greensboro, NC",,"40M, 26.2M, 13.1M trail run, 40M, 26.2M relay"
-610,7 Bridges Marathon,,"Oct 25, 2026",,"Chattanooga, TN",,"26.2M, 13.1M, 5K, 1K run"
-611,Crown Point Half and Marathon Relay,,"Oct 25, 2026",,"San Diego, CA",,"26.2M, 13.1M, 8K, 5K run, 26.2M, 13.1M relay"
-612,Day of the Dead Series,,"Oct 25, 2025",,"Las Cruces, NM",,"50K, 26.2M, 13.1M, 10K, 5K run"
-613,Marine Corps Marathon,,"Oct 25, 2026",,"Arlington, VA",,"50K, 26.2M, 10K run, kids run"
-614,Ocean State Rhode Races,,"Oct 25, 2026",,"Narragansett, RI",,"26.2M, 13.1M, 5K run"
-615,overGRound marathon/relay,,"Oct 25, 2026",,"Grand Rapids, MI",,26.2M run
-616,Pinkathon Challenge for Breast Cancer,,"Oct 25, 2025",,"San Francisco, CA",,"50K, 26.2M, 13.1M, 10M, 10K, 5K run"
-617,RDC Marathon,,"Oct 25, 2026",,"Durham, NC",,"26.2M, 13.1M, 10K, 5K run"
-618,Run Inside the Wire 10K and Full Marathon,,"Oct 25, 2025",,"Grafton, OH",,"26.2M, 10K run"
-619,Run With Scissors,,"Oct 25, 2026",,"Hinckley, OH",,"52.4M, 26.2M, 13.1M trail run"
-620,Santa Cruz Marathon,,"Oct 25, 2026",,"Santa Cruz, CA",,"26.2M, 13.1M, 5K run"
-621,Silver Comet Races,,"Oct 25, 2025",,"Mableton, GA",,"26.2M, 13.1M, 10K run"
-622,The Haunted Forest Marathon,,"Oct 25, 2026",,"Canal Fulton, OH",,"26.2M, 13.1M, 5K run"
-623,Trail of Terror,,"Oct 25, 2025",,"Las Vegas, NV",,"6H, 50K, 26.2M, 4H, 13.1M, 10K, 5K trail run, kids run"
-624,Tri-Cities Marathon,,"Oct 25, 2026",,"Richland, WA",,"26.2M, 13.1M run, 26.2M relay"
-625,Day of the Dead Series,,"Oct 26, 2025",,"Las Cruces, NM",,"50K, 26.2M, 13.1M, 10K, 5K run"
-626,"Fall Freakin Fun Run (Marathon, Half Marathon & 50K)",,"Oct 26, 2025",,"Kirkland, WA",,"50K, 26.2M, 13.1M run"
-627,Historic Drawbridge Running Festival,,"Oct 31, 2026",,"Saint Michaels, MD",,"26.2M, 13.1M, 5K run"
-628,"Medal Madness 5K, 10K, 13.1M and 26.2M",,"Oct 31, 2026",,"Harrisburg, PA",,"26.2M, 13.1M, 10K, 5K run"
-629,"Medal Madness 5K, 10K, 13.1M and 26.2M",,"Oct 31, 2026",,"Bettendorf, IA",,"26.2M, 13.1M, 10K, 5K run"
-630,Other NYC Marathon Rockaway Ocean Marathon,,"Oct 31, 2026",,"Far Rockaway, NY",,26.2M run
-631,ZombieRunner Halloween,,"Oct 31, 2026",,"San Jose, CA",,"26.2M, 13.1M, 10K, 5K trail run, kids run"
-632,Albuquerque Running Fiesta,,"Nov 1, 2026",,"Albuquerque, NM",,"26.2M, 13.1M, 5K run"
-633,Almaden Hills Trail Run,,"Nov 1, 2025",,"San Jose, CA",,"50K, 26.2M, 30K, 13.1M, 8M, 10K, 5K trail run"
-634,Barbecue Bash Quarters,,"Nov 1, 2026",,"Spencerport, NY",,"26.2M, 19.7M, 13.1M, 6.6M run"
-635,Bass Pro Shops Conservation Marathon,,"Nov 1, 2026",,"Springfield, MO",,"26.2M, 13.1M, 5K run, 26.2M relay"
-636,bg26.2 & half marathon,,"Nov 1, 2026",,"Bowling Green, KY",,"26.2M, 13.1M, 6K run"
-637,City of Oaks Marathon,,"Nov 1, 2026",,"Raleigh, NC",,"26.2M, 13.1M, 10K, 5K run"
-638,Fall Back Blast,,"Nov 1, 2025",,"Eau Claire, WI",,"50K, 26.2M, 25K, 12.5K, 5K trail run, 50K relay"
-639,Griffith Park Trail Run - Fall Edition,,"Nov 1, 2025",,"Los Angeles, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run"
-640,In Unity We Run Marathon and Half Marathon,,"Nov 1, 2025",,"Kent, WA",,"26.2M, 13.1M run"
-641,Louisville Marathon,,"Nov 1, 2026",,"Louisville, KY",,"26.2M, 13.1M, 10K run"
-642,Marshall University Marathon,,"Nov 1, 2026",,"Huntington, WV",,"26.2M, 13.1M, 5K run"
-643,New York City Marathon,,"Nov 1, 2026",,"New York, NY",,26.2M run
-644,Rim Rock Marathon and Half Marathon,,"Nov 1, 2026",,"Fruita, CO",,"26.2M, 13.1M run"
-645,Sundown Rundown - Fifth Street Cross Edition,,"Nov 1, 2025",,"Emmaus, PA",,26.2M run
-646,Two Cities Marathon,,"Nov 1, 2026",,"Fresno, CA",,"26.2M, 13.1M, 10K, 5K run"
-647,Veterans Marathon,,"Nov 1, 2026",,"Blairsville, PA",,"26.2M, 13.1M run, 26.2M relay"
-648,We Got Your Six Marathon,,"Nov 1, 2026",,"White Plains, MD",,"26.2M, 13.1M run, 26.2M relay"
-649,Harvest Marathon Relay,,"Nov 2, 2025",,"Houston, TX",,26.2M relay
-650,Bears Ears Marathon and Half,,"Nov 7, 2026",,"Blanding, UT",,"26.2M, 13.1M run"
-651,Bobcat Trail Marathon,,"Nov 7, 2026",,"Glouster, OH",,"26.2M, 13.1M trail run"
-652,Chessie Trail Marathon,,"Nov 7, 2026",,"Lexington, VA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-653,"Gobbler 5K, 10K, 13,1M & 26.2M",,"Nov 7, 2026",,"Beavercreek, OH",,"26.2M, 13.1M, 10K, 5K run"
-654,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 7, 2026",,"Williamsburg, VA",,"26.2M, 13.1M, 10K, 5K run"
-655,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 7, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run"
-656,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 7, 2026",,"Naples, FL",,"26.2M, 13.1M, 10K, 5K run"
-657,Goblin Valley Trail Runs,,"Nov 7, 2026",,"Green River, UT",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run"
-658,Grand Ridge Trail Runs,,"Nov 7, 2026",,"Issaquah, WA",,"50K, 26.2M, 13.1M, 5M trail run, kids run"
-659,Griffith Park Trail Races,,????,,"Los Angeles, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run"
-660,Indianapolis Monumental Marathon,,"Nov 7, 2026",,"Indianapolis, IN",,"26.2M, 13.1M, 5K run, kids run"
-661,Lake Chabot,,"Nov 7, 2026",,"Castro Valley, CA",,"50K, 26.2M, 30K, 13.1M, 8K trail run, kids run"
-662,Mid-South Races for Hope,,"Nov 7, 2026",,"Wynne, AR",,"26.2M, 13.1M, 5K run"
-663,Moab Trail Marathon,,"Nov 7, 2026",,"Moab, UT",,"26.2M, 13.1M, 10K trail run, kids run"
-664,Natchez Trace Trail Run,,"Nov 7, 2026",,"Franklin, TN",,"50M, 26.2M, 13.1M trail run"
-665,"Next Loop Endurance Series - Pinnacle Mountain, AR November",,"Nov 7, 2026",,"Roland, AR",,"50K, 26.2M, 10K, 5K trail run"
-666,Pocantico Hills Races,,"Nov 7, 2026",,"Sleepy Hollow, NY",,"26.2M, 13.1M trail run"
-667,Ponderosa Polar Challenge,,"Nov 7, 2026",,"Orderville, UT",,"150M, 24H, 100M, 12H, 100K, 50M, 50K, 26.2M, 13.1M, 10K, 5K trail run"
-668,REVEL Big Bear,,"Nov 7, 2026",,"Big Bear Lake, CA",,"26.2M, 13.1M run"
-669,Saddleback Marathon,,"Nov 7, 2026",,"Silverado, CA",,"26.2M, 13.1M, 10K trail run"
-670,Salina Crossroads Marathon,,"Nov 7, 2026",,"Salina, KS",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run"
-671,Salmagundi Trail Race,,"Nov 7, 2026",,"Dripping Springs, TX",,"51K, 26.2M, 13.1M, 12K, 5K trail run"
-672,Springfield Marathon,,"Nov 7, 2026",,"New Berlin, IL",,"26.2M run, 26.2M relay"
-673,TARC Stone Cat Trail Festival,,"Nov 7, 2026",,"Ipswich, MA",,"100K, 50M, 26.2M, 13.1M, 10K trail run"
-674,Fort Worth Marathon,,"Nov 8, 2026",,"Fort Worth, TX",,"26.2M, 20M, 13.1M run"
-675,Garmin Marathon Tucson,,"Nov 8, 2026",,"Tucson, AZ",,"26.2M, 13.1M, 10K, 5K run"
-676,Harrisburg Marathon,,"Nov 8, 2026",,"Harrisburg, PA",,"26.2M, 13.1M run, 26.2M relay"
-677,Hill Country Trivium Road Race,,"Nov 8, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 5K run, kids run"
-678,Lithia Loop Trail Marathon,,"Nov 8, 2025",,"Ashland, OR",,"26.2M, 13.1M, 10K trail run"
-679,Manchester City Marathon,,"Nov 8, 2026",,"Manchester, NH",,"26.2M, 13.1M, 5K run, 26.2M relay"
-680,MO' Cowbell Marathon,,"Nov 8, 2026",,"Saint Charles, MO",,"26.2M, 13.1M, 10K, 5K run"
-681,Outer Banks Marathon,,"Nov 8, 2026",,"Manteo, NC",,"26.2M, 13.1M run"
-682,Phoenix 10K and Marathon,,"Nov 8, 2026",,"Phoenix, AZ",,"26.2M, 13.1M, 10K, 5K run"
-683,"Rock CF Thumb Coast Marathon, Half Marathon & 5K",,"Nov 8, 2026",,"Port Austin, MI",,"26.2M, 13.1M, 5K run"
-684,Roxbury Marathon,,"Nov 8, 2025",,"Roxbury, CT",,"50K, 26.2M, 13.1M run"
-685,Southwest Series - Day 1 - NM,,"Nov 8, 2026",,"Farmington, NM",,"26.2M, 13.1M, 5K run"
-686,Southwest Series - Day 2 - CO,,"Nov 9, 2026",,"Durango, CO",,"26.2M, 13.1M, 5K run"
-687,Southwest Series - Day 3 - UT,,"Nov 10, 2026",,"Bluff, UT",,"26.2M, 13.1M, 5K run"
-688,Southwest Series - Day 4 - AZ,,"Nov 11, 2026",,"Flagstaff, AZ",,"26.2M, 13.1M, 5K run"
-689,Southwest Series - Day 5 - NV,,"Nov 12, 2026",,"Laughlin, NV",,"26.2M, 13.1M, 5K run"
-690,Southwest Series - Day 6 - CA,,"Nov 13, 2026",,"Nipton, CA",,"26.2M, 13.1M, 5K run"
-691,Central Florida Legends Marathon,,"Nov 14, 2026",,"DeBary, FL",,"26.2M, 13.1M, 5K run"
-692,Charlotte Marathon,,"Nov 14, 2026",,"Charlotte, NC",,"26.2M, 13.1M, 5K run"
-693,Chickamauga Battlefield Marathon,,"Nov 14, 2026",,"Fort Oglethorpe, GA",,"26.2M, 13.1M, 5K run, kids run"
-694,"Gobbler 5K, 10K, 13.1M, and 26.2M",,"Nov 14, 2026",,"Fort Pierce, FL",,"26.2M, 13.1M, 10K, 5K run"
-695,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 14, 2026",,"Royal Palm Beach, FL",,"26.2M, 13.1M, 10K, 5K run"
-696,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Largo, FL",,"26.2M, 13.1M, 10K, 5K run"
-697,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Concord, NC",,"26.2M, 13.1M, 10K, 5K run"
-698,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Little Rock, AR",,"26.2M, 13.1M, 10K, 5K run"
-699,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 10K, 5K run"
-700,New Orleans Marathon,,"Nov 14, 2026",,"New Orleans, LA",,"26.2M, 13.1M, 5K run, 26.2M relay"
-701,Ocean City Running Festival,,"Nov 14, 2026",,"Ocean City, MD",,"26.2M, 13.1M, 8K, 5K run"
-702,Richmond Marathon,,"Nov 14, 2026",,"Richmond, VA",,"26.2M, 13.1M, 8K run"
-703,Rivers & Rails Marathon,,"Nov 14, 2026",,"Brunswick, MD",,"26.2M, 13.1M, 5K run"
-704,Roxbury Fall Classic,,"Nov 14, 2026",,"Roxbury, CT",,"50K, 26.2M, 13.1M run"
-705,RYR Endurance Race Weekend,,"Nov 14, 2026",,"Owensboro, KY",,"50K, 26.2M, 13.1M, 10K, 5K run"
-706,Veterans Marathon and Half Marathon,,"Nov 14, 2026",,"Columbia City, IN",,"26.2M, 13.1M run"
-707,Yeti Endurance Weekend,,"Nov 14, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run"
-708,ZombieRunner Quarry Lakes Run,,"Nov 14, 2026",,"Fremont, CA",,"26.2M, 30K, 13.1M, 10K, 5K trail run"
-709,Falcon Crest Winter Trail Challenge,,"Nov 15, 2025",,"El Dorado Hills, CA",,"26.2M, 30K, 13.1M, 15K, 10K, 5K trail run"
-710,Madison Marathon,,"Nov 15, 2026",,"Madison, WI",,"26.2M, 13.1M, 10K run"
-711,RYR Endurance Race Weekend,,"Nov 15, 2026",,"Owensboro, KY",,"50K, 26.2M, 13.1M, 10K, 5K run"
-712,Santa Clarita Marathon,,"Nov 15, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run"
-713,St. Luke's D&L RaceFest,,"Nov 15, 2026",,"Allentown, PA",,"26.2M, 13.1M run, 26.2M relay"
-714,Tarrywile Half Marathon,,"Nov 15, 2026",,"Danbury, CT",,"26.2M, 13.1M, 10K trail run"
-715,Yeti Endurance Weekend,,"Nov 15, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run"
-716,Laredo Marathon,,"Nov 16, 2025",,"Laredo, TX",,"26.2M, 13.1M run"
-717,Fire Fest Ultra,,"Nov 21, 2026",,"Logandale, NV",,"100M, 100K, 50M, 50K, 26.2M, 13.1M, 10K, 5K trail run"
-718,Honoring Our Heroes Marathon,,"Nov 21, 2026",,"Salem, MO",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay"
-719,Monument Valley Veterans Marathon,,"Nov 21, 2026",,"Monument Valley, UT",,"26.2M, 13.1M, 4M trail run"
-720,"Pie Gobbler 5K, 10K, 13.1, and 26.2",,"Nov 21, 2026",,"Williamsburg, VA",,"26.2M, 13.1M, 10K, 5K run"
-721,Shiner Beer Run,,"Nov 21, 2026",,"Shiner, TX",,"26.2M, 13.1M, 10K, 5K run"
-722,White River Marathon for Kenya,,"Nov 21, 2026",,"Cotter, AR",,"26.2M, 13.1M, 5K run"
-723,Fire Fest Ultra,,"Nov 22, 2026",,"Logandale, NV",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-724,Gobbler Grind,,"Nov 22, 2026",,"Overland Park, KS",,"26.2M, 13.1M, 10K, 5K run"
-725,Harpeth Hills Flying Monkey Marathon,,"Nov 22, 2026",,"Nashville, TN",,26.2M run
-726,"Log Jammer Marathon, Half Marathon & 5K",,"Nov 22, 2026",,"Shreveport, LA",,"26.2M, 13.1M, 5K run, 13.1M relay"
-727,Philadelphia Marathon Weekend,,"Nov 22, 2026",,"Philadelphia, PA",,26.2M run
-728,Space Coast Marathon,,"Nov 22, 2026",,"Cocoa, FL",,"26.2M, 13.1M run"
-729,St. Louis Track Club Marathon Relay,,"Nov 22, 2026",,"Saint Louis, MO",,"26.2M run, 26.2M relay"
-730,Williams Route 66 Marathon Weekend,,"Nov 22, 2026",,"Tulsa, OK",,"26.2M, 13.1M run, 26.2M relay"
-731,National Turkey Trot,,"Nov 26, 2026",,"Fort Lauderdale, FL",,"26.2M, 13.1M, 10K, 5K run"
-732,The Texas Quad,,"Nov 26, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-733,The Texas Quad,,"Nov 27, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-734,Wattle Waddle Marathon and Half Marathon,,"Nov 27, 2025",,"Kent, WA",,"26.2M, 13.1M run"
-735,Colorado River Run,,"Nov 28, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run"
-736,Fiery Gizzard Run,,"Nov 28, 2026",,"Foster Falls State Park, TN",,"26.2M, 13.1M trail run"
-737,Fifth Street Cross - Black Friday 100,,"Nov 28, 2025",,"Emmaus, PA",,"duathlon, 50K, 26.2M, 13.1M run"
-738,Gobbler 5K and 10K 13.1 and 26.2,,"Nov 28, 2026",,"Boone, NC",,"26.2M, 13.1M, 10K, 5K run"
-739,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 28, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 10K, 5K run"
-740,"Gobbler 5K, 10K, 13.1 and 26.2",,"Nov 28, 2026",,"Augusta, GA",,"26.2M, 13.1M, 10K, 5K run"
-741,"Gobbler 5K, 10K, 13.1 & 26.2",,"Nov 28, 2026",,"Homestead, FL",,"26.2M, 13.1M, 10K, 5K run"
-742,Grateful Runners Marathon and Half Marathon,,"Nov 28, 2025",,"Bothell, WA",,"26.2M, 13.1M run"
-743,NCR Marathon,,"Nov 28, 2026",,"Sparks, MD",,"26.2M, 13.1M run"
-744,Seattle Ghost Marathon,,"Nov 28, 2026",,"Seattle, WA",,"50K, 26.2M, 13.1M run"
-745,Stennis Space Center Marathon,,"Nov 28, 2026",,"John C Stennis Space Center, MS",,"26.2M, 13.1M, 5K run"
-746,The Texas Quad,,"Nov 28, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-747,Seattle Marathon,,"Nov 29, 2026",,"Seattle, WA",,"26.2M, 13.1M run"
-748,The Texas Quad,,"Nov 29, 2026",,"Dallas, TX",,"26.2M, 13.1M run"
-749,World AIDS Marathon,,"Dec 1, 2026",,"Queens, NY",,"26.2M, 13.1M, 10K, 5K run"
-750,Four Corners Quad Keyah,,"Dec 3, 2026",,"Four Corners Monument, AZ",,"26.2M, 13.1M run"
-751,Four Corners Quad Keyah,,"Dec 4, 2026",,"Four Corners Monument, UT",,"26.2M, 13.1M run"
-752,3 Bridges Marathon,,"Dec 5, 2026",,"Little Rock, AR",,26.2M run
-753,Amicalola Falls Marathon,,"Dec 5, 2026",,"Dawsonville, GA",,"26.2M, 13.1M trail run"
-754,Brazos Bend 100,,"Dec 5, 2026",,"Needville, TX",,"100M, 100K, 26.2M, 13.1M trail run, kids run"
-755,Calero Trail Run,,"Dec 5, 2026",,"San Jose, CA",,"50K, 26.2M, 25K, 13.1M, 15K, 10K, 5K trail run"
-756,Crooked Creek Ultra Trail Race,,"Dec 5, 2026",,"Shepherdsville, KY",,"100M, 50M, 26.2M, 13.1M, 5K trail run"
-757,Death Valley Trail Marathon,,"Dec 5, 2026",,"Beatty, NV",,"26.2M, 13.1M trail run"
-758,Four Corners Quad Keyah,,"Dec 5, 2026",,"Four Corners Monument, CO",,"26.2M, 13.1M, 5K, 2M run"
-759,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Naples, FL",,"26.2M, 13.1M, 10K, 5K run"
-760,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Ocala, FL",,"26.2M, 13.1M, 10K, 5K run"
-761,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run"
-762,Millinocket Marathon,,"Dec 5, 2026",,"Millinocket, ME",,"26.2M, 13.1M run"
-763,Mosaic Trail Race,,"Dec 5, 2026",,"Liberty Hill, TX",,"50K, 26.2M, 13.1M, 15K, 10K, 5K, 2M, 1M trail run"
-764,Panama City Beach Marathon,,"Dec 5, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 5K run, kids run"
-765,Rehoboth Beach Seashore Marathon,,"Dec 5, 2026",,"Rehoboth, DE",,"26.2M, 13.1M run"
-766,St. Jude Memphis Marathon Weekend,,"Dec 5, 2026",,"Memphis, TN",,"26.2M, 13.1M, 10K, 5K run, kids run"
-767,Bound for Boston Marathon & Half Marathon - Sarasota,,"Dec 6, 2026",,"Sarasota, FL",,"26.2M, 13.1M run"
-768,California International Marathon,,"Dec 6, 2026",,"Sacramento, CA",,"26.2M, 2.6M run, 26.2M relay"
-769,Crooked Creek Ultra Trail Race,,"Dec 6, 2026",,"Shepherdsville, KY",,"26.2M, 13.1M, 5K trail run"
-770,Dismal Swamp,,"Dec 6, 2026",,"Chesapeake, VA",,"50K, 26.2M, 13.1M run, 50K relay"
-771,EOD Warrior Holiday Dash,,"Dec 6, 2026",,"Washington, DC",,"26.2M, 13.1M, 5K trail run"
-772,Four Corners Quad Keyah,,"Dec 6, 2026",,"Four Corners Monument, NM",,"26.2M, 13.1M run"
-773,Hoover Dam Marathon,,"Dec 6, 2025",,"Boulder City, NV",,"26.2M, 13.1M, 10K, 5K run"
-774,LoVit Trail Marathon,,"Dec 6, 2025",,"Mount Ida, AR",,26.2M trail run
-775,Queens Marathon,,"Dec 6, 2026",,"Queens, NY",,"26.2M, 13.1M run"
-776,San Antonio Marathon,,"Dec 6, 2026",,"San Antonio, TX",,"26.2M, 13.1M run"
-777,Topo Trail Marathon,,"Dec 6, 2026",,"East Fork State Park, OH",,"26.2M, 13.1M, 6.5M trail run"
-778,Jersey City Hillers 'Fatass' Marathon and Half Marathon Course Challenges,,"Dec 7, 2025",,"Jersey City, NJ",,"26.2M, 13.1M run"
-779,RunnersWorld Tulsa Half and Half,,"Dec 7, 2025",,"Tulsa, OK",,"26.2M, 13.1M run, 13.1M trail run"
-780,South Texas International Marathon,,"Dec 7, 2025",,"Mercedes, TX",,"26.2M, 13.1M run, 26.2M relay"
-781,Beast of the East 100,,"Dec 12, 2026",,"Kings Mountain, NC",,"100M, 100K, 26.2M trail run"
-782,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 12, 2026",,"Royal Palm Beach, FL",,"26.2M, 13.1M, 10K, 5K run"
-783,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 12, 2026",,"Concord, NC",,"26.2M, 13.1M, 10K, 5K run"
-784,Ignite Trail Marathon,,"Dec 12, 2026",,"Albion, IN",,"26.2M, 13.1M trail run"
-785,Kiawah Island Marathon,,"Dec 12, 2026",,"Kiawah Island, SC",,"26.2M, 13.1M run"
-786,Phoenix Marathon,,"Dec 12, 2026",,"Phoenix, AZ",,"26.2M, 13.1M, 20K run"
-787,Pigtails Run,,"Dec 12, 2026",,"Maple Valley, WA",,"50K, 26.2M, 13.1M trail run"
-788,Positive Vector Marathon and Half Marathon,,"Dec 12, 2026",,"Bloomer, WI",,"26.2M, 13.1M run"
-789,The Marathon Project,,"Dec 12, 2026",,"Chandler, AZ",,"26.2M, 5K run"
-790,BCS College Station Marathon,,"Dec 13, 2026",,"College Station, TX",,"26.2M, 13.1M run"
-791,Brownsville Chief of Police Marathon,,"Dec 13, 2026",,"Brownsville, TX",,"26.2M, 13.1M run, 26.2M relay"
-792,Dallas Marathon Weekend,,"Dec 13, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run, 26.2M, 13.1M relay"
-793,Honolulu Marathon,,"Dec 13, 2026",,"Honolulu, HI",,"26.2M, 10K run"
-794,Jacksonville Marathon,,"Dec 13, 2025",,"Jacksonville, FL",,"26.2M, 13.1M, 5K run"
-795,Mississippi Gulf Coast Marathon Weekend,,"Dec 13, 2026",,"Biloxi, MS",,"26.2M, 13.1M run"
-796,Omaha Costco Marathon,,"Dec 13, 2025",,"Omaha, NE",,26.2M run
-797,Palm Beaches Marathon,,"Dec 13, 2026",,"West Palm Beach, FL",,"26.2M, 13.1M run, 26.2M relay"
-798,Rocket City Marathon,,"Dec 13, 2026",,"Huntsville, AL",,"26.2M, 13.1M run, 26.2M relay, kids run"
-799,Tallahassee Ultra Distance Classic,,"Dec 13, 2025",,"Wakulla Springs, FL",,"50M, 50K, 26.2M run"
-800,Tucson Marathon,,"Dec 13, 2026",,"Tucson, AZ",,"50K, 26.2M, 13.1M run, 26.2M relay"
-801,"Holiday 5K, 10K, 13.1, & 26.2",,"Dec 19, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run"
-802,"Holiday 5K, 10K, 13.1 & 26.2",,"Dec 19, 2026",,"Ocala, FL",,"26.2M, 13.1M, 10K, 5K run"
-803,Irving Frost Marathon,,"Dec 19, 2026",,"Irving, TX",,"26.2M, 13.1M, 10K, 5K run"
-804,Longest Night Trail Run,,"Dec 19, 2026",,"Greenville, SC",,"50M, 50K, 26.2M, 13.1M, 10K trail run"
-805,Texas Double,,"Dec 19, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run"
-806,Dirty December Trail Run,,"Dec 20, 2026",,"San Diego, CA",,"6H, 26.2M, 13.1M, 10K trail run"
-807,Hawaii Bird Conservation Marathon,,"Dec 20, 2026",,"Volcano, HI",,26.2M run
-808,Hawaii Kai Ultra Run - Kalama Valley,,"Dec 20, 2025",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run"
-809,Holly Jolly Marathon,,"Dec 20, 2026",,"Camarillo, CA",,"26.2M, 13.1M, 10K, 5K run"
-810,Otter Creek Trail Marathon,,"Dec 20, 2025",,"Brandenburg, KY",,"26.2M, 16M, 8M trail run"
-811,Texas Double,,"Dec 20, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run"
-812,"Holiday 5K, 10K, 13.1, & 26.2",,"Dec 26, 2026",,"Homestead, FL",,"26.2M, 13.1M, 10K, 5K run"
-813,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 26, 2026",,"Largo, FL",,"26.2M, 13.1M, 10K, 5K run"
-814,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 26, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 10K, 5K run"
-815,Across the Years,,"Dec 27, 2026",,"Peoria, AZ",,"240H, 144H, 72H, 48H, 24H, 26.2M run"
-816,Corpus Christi Marathon,,"Dec 27, 2026",,"Corpus Christi, TX",,"26.2M, 13.1M run"
-817,Holiday Five,,"Dec 27, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-818,Run for the Ranch,,"Dec 27, 2025",,"Springfield, MO",,"6H, 26.2M, 13.1M, 5K, 1M run, 26.2M relay"
-819,Across the Years,,"Dec 28, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 26.2M run"
-820,Holiday Five,,"Dec 28, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-821,Across the Years,,"Dec 29, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 26.2M run"
-822,Holiday Five,,"Dec 29, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-823,Across the Years,,"Dec 30, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 100M, 26.2M run"
-824,Holiday Five,,"Dec 30, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-825,Across the Years,,"Dec 31, 2026",,"Peoria, AZ",,"48H, 24H, 12H, 6H, 26.2M run, last man standing"
-826,Holiday Five,,"Dec 31, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run"
-827,Last Chance Marathon,,"Dec 31, 2026",,"Bellingham, WA",,"26.2M, 13.1M run"
-828,New Years Double,,"Dec 31, 2026",,"Allen, TX",,"26.2M, 13.1M, 5K run"
+Sno.,race_name,,race_date,,location,,race_types_distances,,,,,,,,
+1,Bluffs Trail Runs,,"May 1, 2027",,"Eminence, MO",,"26.2M, 13.1M, 15K, 10K, 5K trail run, 26.2M, 13.1M relay, kids run",,,,,,,,
+2,Farm Park Challenge,,"May 1, 2027",,"Derwood, MD",,"10H, 6H, 26.2M, 3H, 25K trail run",,,,,,,,
+3,Great Allegheny Ohiopyle Marathon Race Festival,,"May 1, 2027",,"Ohiopyle, PA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+4,IronHorse Races,,"May 1, 2027",,"Riceville, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+5,La Crosse Marathon,,"May 1, 2027",,"La Crosse, WI",,"26.2M, 13.1M, 5K run",,,,,,,,
+6,Shiprock Marathon,,"May 1, 2027",,"Shiprock, NM",,"26.2M, 13.1M run",,,,,,,,
+7,Sunshine Double,,"May 1, 2027",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+8,Brainerd Jaycees Run for the Lakes,,"May 2, 2026",,"Nisswa, MN",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+9,Colorado Marathon,,"May 2, 2027",,"Fort Collins, CO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+10,Eau Claire Marathon,,"May 2, 2027",,"Eau Claire, WI",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+11,Flying Pig Marathon,,"May 2, 2027",,"Cincinnati, OH",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+12,Garmin Marathon Durham,,"May 2, 2026",,"Durham, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+13,Hacienda Hills Run,,"May 2, 2026",,"San Jose, CA",,"50K, 26.2M, 13.1M, 9M, 10K, 5K trail run",,,,,,,,
+14,Lincoln Marathon,,"May 2, 2027",,"Lincoln, NE",,"26.2M, 13.1M run",,,,,,,,
+15,Maine Coast Marathon,,"May 2, 2027",,"Wells, ME",,"26.2M, 5K run",,,,,,,,
+16,OC Marathon Running Festival,,"May 2, 2027",,"Costa Mesa, CA",,"26.2M, 13.1M run",,,,,,,,
+17,Potomac River Run Marathon,,"May 2, 2026",,"Washington, DC",,"26.2M, 13.1M run",,,,,,,,
+18,River to River Marathon,,"May 2, 2026",,"Rockport, IL",,26.2M run,,,,,,,,
+19,Rock The Ridge,,"May 2, 2026",,"New Paltz, NY",,"50M, 26.2M trail run, 50M relay",,,,,,,,
+20,Sunshine Double,,"May 2, 2027",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+21,Tacoma City Marathon,,"May 2, 2027",,"Tacoma, WA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+22,Texas Switchback Trail Race,,"May 2, 2026",,"Johnson City, TX",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+23,The Next Loop Endurance Series - Tyler,,"May 2, 2026",,"Tyler, TX",,"50M, 40M, 50K, 26.2M, 40K, 35K, 30K, 25K, 13.1M, 20K, 15K, 10K, 5K trail run",,,,,,,,
+24,Wild Wild West Marathon,,"May 2, 2026",,"Lone Pine, CA",,"50M, 50K, 26.2M, 10M trail run",,,,,,,,
+25,Woodstock CT Marathon,,"May 2, 2026",,"Woodstock, CT",,26.2M relay,,,,,,,,
+26,York Marathon,,"May 2, 2027",,"York, PA",,"26.2M, 13.1M run",,,,,,,,
+27,Avenue of the Giants Marathon,,"May 3, 2026",,"Arcata, CA",,"26.2M, 13.1M, 10K run",,,,,,,,
+28,Breakneck Point Trail Runs,,"May 3, 2026",,"Beacon, NY",,"26.2M, 13.1M trail run",,,,,,,,
+29,Charles River Marathon,,"May 3, 2026",,"Boston, MA",,26.2M run,,,,,,,,
+30,"Chicagoland Spring Marathon, Half Marathon, & 10K",,"May 3, 2026",,"Schaumburg, IL",,"26.2M, 13.1M, 10K run",,,,,,,,
+31,Hudson Valley Marathon at the Walkway Over the Hudson,,"May 3, 2026",,"Highland, NY",,"26.2M, 13.1M, 10K, 5K, 1M run",,,,,,,,
+32,Long Island Marathon Festival of Events,,"May 3, 2026",,"Long Island, NY",,"26.2M, 13.1M run",,,,,,,,
+33,Pittsburgh Marathon Weekend,,"May 3, 2026",,"Pittsburgh, PA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+34,Providence Rhode Races,,"May 3, 2026",,"East Providence, RI",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+35,Queens Marathon,,"May 3, 2026",,"Queens, NY",,"26.2M, 13.1M run",,,,,,,,
+36,Sombrero Marathon,,"May 3, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+37,Walter Childs Memorial Race of Champions Marathon,,"May 3, 2026",,"Holyoke, MA",,"26.2M, 13.1M run",,,,,,,,
+38,F^3 Cap Sauers Trail Marathon and 10 Mile,,"May 8, 2027",,"Palos Hills, IL",,"26.2M, 10M trail run",,,,,,,,
+39,Lake Wobegon Trail Marathon,,"May 8, 2027",,"Holdingford, MN",,26.2M trail run,,,,,,,,
+40,Maple Leaf Marathon,,"May 8, 2026",,"Fairlee, VT",,"26.2M, 13.1M run",,,,,,,,
+41,Prairie Series Day 1 - OK,,"May 8, 2026",,"Miami, OK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+42,Valkyrie Trail Race,,"May 8, 2027",,"Colorado Springs, CO",,"50K, 26.2M, 30K, 13.1M, 8M, 4M trail run",,,,,,,,
+43,Granite State Marathon,,"May 9, 2026",,"Nashua, NH",,"26.2M, 13.1M run",,,,,,,,
+44,Grizzly Peak Trail Run,,"May 9, 2026",,"Berkeley, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run, kids run",,,,,,,,
+45,P.A.C.E. Marathon,,"May 9, 2026",,"Smiths Grove, KY",,"26.2M, 13.1M, 5K run",,,,,,,,
+46,Prairie Series Day 2 - MO,,"May 9, 2026",,"Saint Joseph, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+47,Scenic City Trail Marathon,,"May 9, 2026",,"Chattanooga, TN",,"26.2M, 13.1M trail run",,,,,,,,
+48,Starved Rock Country Marathon,,"May 9, 2026",,"Ottawa, IL",,"26.2M, 13.1M, 5K run",,,,,,,,
+49,"The Next Loop Endurance Series - Pinnacle Mountain, AR",,"May 9, 2026",,"Roland, AR",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+50,Trail Run at Sly Park,,"May 9, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 18M, 13.1M, 8.5M, 10K, 5K trail run",,,,,,,,
+51,3 Days at the Fair,,"May 10, 2027",,"Augusta, NJ",,"144H, 50K, 26.2M run",,,,,,,,
+52,Garland Marathon,,"May 10, 2026",,"Garland, TX",,"26.2M, 13.1M run",,,,,,,,
+53,Pine Tree Marathon,,"May 10, 2026",,"Portland, ME",,"26.2M, 13.1M run",,,,,,,,
+54,Prairie Series Day 3 - KS,,"May 10, 2026",,"Hiawatha, KS",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+55,Wildflower Trail Runs,,"May 10, 2026",,"Bastrop, TX",,"50K, 26.2M, 13.1M, 5M, 5K, 1M trail run",,,,,,,,
+56,Prairie Series Day 4 - NE,,"May 11, 2026",,"South Sioux City, NE",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+57,Prairie Series Day 5 - IA,,"May 12, 2026",,"Sioux City, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+58,3 Days at the Fair,,"May 13, 2027",,"Augusta, NJ",,"72H, 50K, 26.2M run",,,,,,,,
+59,Prairie Series Day 6 - SD,,"May 13, 2026",,"Baltic, SD",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+60,3 Days at the Fair,,"May 14, 2027",,"Augusta, NJ",,"48H, 50K, 26.2M run",,,,,,,,
+61,Prairie Series Day 7 - MN,,"May 14, 2026",,"Breckenridge, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+62,3 Days at the Fair,,"May 15, 2027",,"Augusta, NJ",,"24H, 12H, 6H, 50K, 26.2M run",,,,,,,,
+63,Beach To Bay Relay Marathon,,"May 15, 2027",,"Corpus Christi, TX",,"26.2M run, 26.2M relay",,,,,,,,
+64,Famous Idaho Potato Marathon,,"May 15, 2027",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+65,In It For The Long Run,,"May 15, 2027",,"Huntsville, AL",,"24H, 12H, 6H, 26.2M run",,,,,,,,
+66,Prairie Series Day 8 - ND,,"May 15, 2026",,"Wahpeton, ND",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+67,Timp Trail Marathon,,"May 15, 2027",,"Orem, UT",,"26.2M, 13.1M trail run",,,,,,,,
+68,Berryman Trail Races,,"May 16, 2026",,"Potosi, MO",,"50M, 26.2M trail run",,,,,,,,
+69,Capital City Marathon,,"May 16, 2026",,"Olympia, WA",,"26.2M, 13.1M, 5M run, kids run",,,,,,,,
+70,Cleveland Marathon,,"May 16, 2027",,"Cleveland, OH",,"26.2M, 13.1M run",,,,,,,,
+71,Dances With Dirt - Gnaw Bone,,"May 16, 2026",,"Nashville, IN",,"50M, 50K, 26.2M, 13.1M, 10K, 5K trail run, 100K relay",,,,,,,,
+72,Denver Colfax Marathon,,"May 16, 2027",,"Denver, CO",,"26.2M, 13.1M, 10M run, 26.2M relay",,,,,,,,
+73,Flower Moon,,"May 16, 2026",,"Bartlesville, OK",,"50M, 26.2M, 13.1M, 4M trail run",,,,,,,,
+74,Madeline Island Marathon and Half Marathon,,"May 16, 2026",,"La Pointe, WI",,"26.2M, 13.1M run",,,,,,,,
+75,New River Marathon,,"May 16, 2026",,"Todd, NC",,"26.2M, 13.1M run",,,,,,,,
+76,Ogden Marathon,,"May 16, 2026",,"Ogden, UT",,"26.2M, 13.1M, 12K, 5K run, 26.2M relay, kids run",,,,,,,,
+77,Thom B Trail Runs,,"May 16, 2026",,"Dryden, NY",,"26.2M, 17M, 8.5M trail run",,,,,,,,
+78,Whitefish Marathon,,"May 16, 2026",,"Whitefish, MT",,"26.2M, 13.1M, 5K run",,,,,,,,
+79,Armed Services Marathon,,"May 17, 2026",,"Grand Haven, MI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+80,Capital City Marathon,,"May 17, 2026",,"Olympia, WA",,"26.2M, 13.1M, 5M run, kids run",,,,,,,,
+81,EPIC Marathon and Running Festival,,"May 17, 2026",,"Green Bay, WI",,"26.2M, 13.1M, 5K run, 26.2M, 13.1M relay, kids run",,,,,,,,
+82,Girls on the Run Rockies Colfax SoleMates,,"May 17, 2026",,"Denver, CO",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+83,Med City Marathon,,"May 17, 2026",,"Rochester, MN",,"26.2M, 20M, 13.1M run, 26.2M relay",,,,,,,,
+84,Nassau Suffolk Trail Marathon and 15 Miler,,"May 17, 2026",,"Farmingdale, NY",,"26.2M, 15M trail run",,,,,,,,
+85,Steel Rail Races,,"May 17, 2026",,"Adams, MA",,"26.2M, 13.1M, 8K run",,,,,,,,
+86,Sugarloaf Marathon & 15K,,"May 17, 2026",,"Carrabassett Valley, ME",,"26.2M, 15K run",,,,,,,,
+87,Windermere Marathon,,"May 17, 2026",,"Spokane, WA",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+88,Austin's Backyard Marathon,,"May 23, 2026",,"Marble Falls, TX",,"26.2M, 13.1M, 8M, 4M trail run, last man standing",,,,,,,,
+89,Bayshore Marathon,,"May 23, 2026",,"Traverse City, MI",,"26.2M, 13.1M, 10K run",,,,,,,,
+90,Beaverhead Marathon,,"May 23, 2026",,"Dillon, MT",,"26.2M, 13.1M run",,,,,,,,
+91,Fools Trail Race,,"May 23, 2026",,"Peninsula, OH",,"8H, 26.2M, 13.1M, 10K trail run",,,,,,,,
+92,Frank Newman Marathon,,"May 23, 2026",,"Bozeman, MT",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+93,Prince of Wales Island Marathon,,"May 23, 2026",,"Craig, AK",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+94,Texas Triple,,"May 23, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+95,"The Next Loop Endurance Series - Lake Carl Blackwell, OK",,"May 23, 2026",,"Stillwater, OK",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+96,Buffalo Marathon,,"May 24, 2026",,"Buffalo, NY",,"26.2M, 13.1M run",,,,,,,,
+97,Coeur d'Alene Marathon,,"May 24, 2026",,"Coeur d'Alene, ID",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+98,Northwoods Escape Marathon,,"May 24, 2026",,"Minocqua, WI",,"26.2M, 13.1M, 5K run",,,,,,,,
+99,Spirit Trail Run,,"May 24, 2026",,"Buena Vista, CO",,"26.2M, 13.1M, 9K trail run",,,,,,,,
+100,Texas Triple,,"May 24, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+101,Vermont City Marathon,,"May 24, 2026",,"Burlington, VT",,"26.2M run, 26.2M relay",,,,,,,,
+102,Wyoming Marathon Races,,"May 24, 2026",,"Laramie, WY",,"50K, 26.2M, 13.1M, 5K trail run",,,,,,,,
+103,Texas Triple,,"May 25, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+104,Old Colony Marathon,,"May 29, 2026",,"Westfield, MA",,"26.2M, 13.1M run",,,,,,,,
+105,Calero Trail Run,,"May 30, 2026",,"San Jose, CA",,"50K, 26.2M, 25K, 13.1M, 15K, 10K, 5K trail run",,,,,,,,
+106,Cinderella Trail Run,,"May 30, 2026",,"Oakland, CA",,"50K, 26.2M, 30K, 13.1M, 8K trail run, kids run",,,,,,,,
+107,Conquer the Canal,,"May 30, 2026",,"Delaware City, DE",,"26.2M, 5K run",,,,,,,,
+108,Fargo Marathon Weekend,,"May 30, 2026",,"Fargo, ND",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+109,Infinitus Races,,"May 30, 2026",,"Ripton, VT",,"88K, 26.2M, 9M trail run",,,,,,,,
+110,"Mohican 100 Mile, 50 Mile and Marathon Runs",,"May 30, 2026",,"Loudonville, OH",,"100M, 50M, 26.2M run",,,,,,,,
+111,Mud Mountain Dam Half Marathon,,"May 30, 2026",,"Buckley, WA",,"26.2M, 13.1M run",,,,,,,,
+112,Nutmeg State Marathon,,"May 30, 2026",,"Hartford, CT",,"26.2M, 13.1M run",,,,,,,,
+113,Sonoma Coast Trail Runs,,"May 30, 2026",,"Duncans Mills, CA",,"50K, 26.2M, 30K, 13.1M trail run",,,,,,,,
+114,Carmel Marathon,,"May 31, 2026",,"Carmel, IN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+115,Conquer the Cove 25K and Marathon,,"May 31, 2026",,"Roanoke, VA",,"26.2M, 25K trail run",,,,,,,,
+116,Newport Marathon,,"May 31, 2026",,"Newport, OR",,"26.2M, 13.1M run",,,,,,,,
+117,Red Island State Marathon,,"May 31, 2026",,"Warwick, RI",,"26.2M, 13.1M run",,,,,,,,
+118,Rock 'n' Roll San Diego,,"May 31, 2026",,"San Diego, CA",,"26.2M, 13.1M run, 13.1M relay",,,,,,,,
+119,Spartan Trail - Monterey,,"May 31, 2026",,"Salinas, CA",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+120,Teanaway Trail Run,,"May 31, 2026",,"Cle Elum, WA",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+121,Griffith Park Trail Marathon Relay & 8K,,"Jun 7, 2026",,"Los Angeles, CA",,"8K trail run, 26.2M relay",,,,,,,,
+122,Independence Series - Day 1 - DE,,"Jun 3, 2026",,"Bear, DE",,"26.2M, 13.1M run",,,,,,,,
+123,Bear Lake Trifecta - Wyoming,,"Jun 4, 2026",,"Cokeville, WY",,"26.2M, 13.1M run",,,,,,,,
+124,Independence Series - Day 2 - MD,,"Jun 4, 2026",,"Elkton, MD",,"26.2M, 13.1M run",,,,,,,,
+125,Bear Lake Trifecta - Idaho,,"Jun 5, 2026",,"Saint Charles, ID",,"26.2M, 13.1M run",,,,,,,,
+126,Independence Series - Day 3 - PA,,"Jun 5, 2026",,"Birdsboro, PA",,"26.2M, 13.1M run",,,,,,,,
+127,Bear Lake Trifecta - Utah,,"Jun 6, 2026",,"Garden City, UT",,"26.2M, 13.1M, 5K run",,,,,,,,
+128,Bear Paw Marathon,,"Jun 6, 2026",,"Havre, MT",,"26.2M, 13.1M, 5K run",,,,,,,,
+129,God's Country Marathon,,"Jun 6, 2026",,"Coudersport, PA",,"26.2M, 13.1M run",,,,,,,,
+130,"Green River Marathon, Relay, Half Marathon and 50K",,"Jun 6, 2026",,"Kent, WA",,"50K, 26.2M, 13.1M run, 26.2M relay",,,,,,,,
+131,Half Sauer Half Kraut Marathon,,"Jun 6, 2026",,"Philadelphia, PA",,"26.2M, 13.1M run",,,,,,,,
+132,Independence Series - Day 4 - NJ,,"Jun 6, 2026",,"Sussex, NJ",,"26.2M, 13.1M run",,,,,,,,
+133,MISH Waterfront Marathon | Half | 10K,,"Jun 6, 2026",,"Gladstone, MI",,"26.2M, 13.1M, 10K run",,,,,,,,
+134,Race The Lake,,"Jun 6, 2026",,"Cooperstown, NY",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+135,Sandhills Marathon,,"Jun 6, 2026",,"Valentine, NE",,"26.2M, 13.1M run",,,,,,,,
+136,Sevier Valley Marathon,,"Jun 6, 2026",,"Richfield, UT",,26.2M run,,,,,,,,
+137,Summits Trail Runs,,"Jun 6, 2026",,"Granby, CO",,"14H, 50K, 26.2M, 13.1M, 6M trail run",,,,,,,,
+138,Teton Dam Marathon,,"Jun 6, 2026",,"Rexburg, ID",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+139,Texoma Challenge,,"Jun 6, 2026",,"Denison, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run, 50K relay",,,,,,,,
+140,Timberline Marathon and Half Marathon,,"Jun 6, 2026",,"Mount Hood, OR",,"26.2M, 13.1M run",,,,,,,,
+141,Towpath 'Train'ing Run,,"Jun 6, 2026",,"New Brunswick, NJ",,"34.6M, 26.2M, 20.5M, 17.4M, 13.9M, 9.7M, 6M, 2.8M trail run",,,,,,,,
+142,Utah Valley Marathon,,"Jun 6, 2026",,"Provo, UT",,"26.2M, 13.1M, 10K run, kids run",,,,,,,,
+143,Williston Marathon,,"Jun 6, 2026",,"Williston, ND",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+144,Zip Code 07662 Marathon,,"Jun 6, 2026",,"Rochelle Park, NJ",,"26.2M, 13.1M run",,,,,,,,
+145,Bangor Marathon Running Festival,,"Jun 7, 2026",,"Bangor, ME",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+146,Casper Marathon,,"Jun 7, 2026",,"Casper, WY",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+147,Cedar Rapids Marathon Weekend,,"Jun 7, 2026",,"Cedar Rapids, IA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run",,,,,,,,
+148,Deadwood Mickelson Trail Marathon,,"Jun 7, 2026",,"Deadwood, SD",,"26.2M, 13.1M run",,,,,,,,
+149,HFM Maritime Marathon,,"Jun 7, 2026",,"Manitowoc, WI",,"26.2M, 13.1M, 5.8M run, 26.2M relay",,,,,,,,
+150,Independence Series - Day 5 - NY,,"Jun 7, 2026",,"Montgomery, NY",,"26.2M, 13.1M run",,,,,,,,
+151,Light at the End of the Tunnel Marathon & Half,,"Jun 7, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run",,,,,,,,
+152,North Olympic Discovery Marathon,,"Jun 7, 2026",,"Port Angeles, WA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+153,Seaside Marathon,,"Jun 7, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+154,Steamboat Marathon,,"Jun 7, 2026",,"Steamboat Springs, CO",,"26.2M, 13.1M, 10K run, kids run",,,,,,,,
+155,XCelsior Marathon,,"Jun 7, 2026",,"Valley Cottage, NY",,"26.2M, 13.1M run",,,,,,,,
+156,New England Series,,"Jun 8, 2026",,"Simsbury, CT",,"26.2M, 13.1M run",,,,,,,,
+157,New England Series,,"Jun 9, 2026",,"Woonsocket, RI",,"26.2M, 13.1M run",,,,,,,,
+158,New England Series,,"Jun 10, 2026",,"Holyoke, MA",,"26.2M, 13.1M run",,,,,,,,
+159,New England Series,,"Jun 11, 2026",,"Springfield, VT",,"26.2M, 13.1M run",,,,,,,,
+160,New England Series,,"Jun 12, 2026",,"Claremont, NH",,"26.2M, 13.1M run",,,,,,,,
+161,Hatfield McCoy Marathon,,"Jun 13, 2026",,"South Williamson, KY",,"26.2M, 13.1M, 5K run",,,,,,,,
+162,Jackson River Scenic Trail Marathon,,"Jun 13, 2026",,"Covington, VA",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+163,Moosehead Marathon and Half Marathon,,"Jun 13, 2027",,"Greenville, ME",,"26.2M, 13.1M run",,,,,,,,
+164,New England Series,,"Jun 13, 2026",,"Sanford, ME",,"26.2M, 13.1M run",,,,,,,,
+165,Night Owl Trail Marathon,,"Jun 13, 2026",,"Waynesville, OH",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+166,Skagway Marathon,,"Jun 13, 2026",,"Skagway, AK",,"26.2M, 13.1M run",,,,,,,,
+167,Super HYAK Marathon & Half Marathon,,"Jun 13, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run",,,,,,,,
+168,Top of Zion National Parks Relay,,"Jun 13, 2026",,"Torrey, UT",,"195M, 100M, 26.2M relay",,,,,,,,
+169,Wicked Fast Marathon San Diego,,"Jun 13, 2026",,"El Cajon, CA",,"26.2M, 13.1M run",,,,,,,,
+170,Bound for Boston Marathon & Half Marathon - Seattle,,"Jun 14, 2026",,"Olympia, WA",,"26.2M, 13.1M run",,,,,,,,
+171,Lake Placid Marathon,,"Jun 14, 2026",,"Lake Placid, NY",,"26.2M, 13.1M, 10K run",,,,,,,,
+172,Sri Chinmoy 12 & 24-Hour Race and Midnight Marathon,,"Jun 14, 2026",,"Rockland Lake State Park, NY",,26.2M run,,,,,,,,
+173,Anchorage Mayor's Marathon,,"Jun 20, 2026",,"Anchorage, AK",,"26.2M, 13.1M, 4.7M run, 26.2M relay, kids run",,,,,,,,
+174,Boise Marathon,,"Jun 20, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+175,Charlevoix Marathon,,"Jun 20, 2026",,"Charlevoix, MI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+176,Grandma's Marathon,,"Jun 20, 2026",,"Duluth, MN",,26.2M run,,,,,,,,
+177,Jasper Mountain Trail Fest,,"Jun 20, 2026",,"Dayton, WA",,"26.2M, 13.1M trail run, 39.3M relay",,,,,,,,
+178,Logan Peak,,"Jun 20, 2026",,"Logan, UT",,26.2M trail run,,,,,,,,
+179,Orange Curtain,,"Jun 20, 2026",,"Cerritos, CA",,"12H, 6H, 50K, 26.2M, 30K, 10K run",,,,,,,,
+180,Two Hearted Trail Run,,"Jun 20, 2026",,"Paradise, MI",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+181,Ward Mountain Trail Run,,"Jun 20, 2026",,"Ely, NV",,"26.2M, 13.1M, 8M, 5M, 2M trail run",,,,,,,,
+182,Wild Woman Marathon,,"Jun 20, 2026",,"Trout Lake, WA",,"50K, 26.2M run, 26.2M relay",,,,,,,,
+183,Bay of Fundy International Marathon,,"Jun 21, 2026",,"Lubec, ME",,"26.2M, 13.1M run",,,,,,,,
+184,Estes Park Marathon,,"Jun 21, 2026",,"Estes Park, CO",,"26.2M, 13.1M run",,,,,,,,
+185,Foy's to Blacktail Trail Marathon,,"Jun 21, 2026",,"Kalispell, MT",,26.2M trail run,,,,,,,,
+186,Race the Wolf,,"Jun 21, 2026",,"Sandpoint, ID",,"26.2M, 13.1M trail run",,,,,,,,
+187,Fluted Rock Marathon,,"Jun 27, 2026",,"Kinlichee, AZ",,"26.2M, 13.1M run",,,,,,,,
+188,Independence Double,,"Jun 27, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+189,Leadville Trail Marathon & Heavy Half,,"Jun 27, 2026",,"Leadville, CO",,"26.2M, 15M trail run",,,,,,,,
+190,Morgan Valley Marathon,,"Jun 27, 2026",,"Morgan, UT",,"26.2M, 13.1M, 5K run",,,,,,,,
+191,Running with the Devil,,"Jun 27, 2026",,"Las Vegas, NV",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+192,SRC Beer Run 26.2/13.1/6.2/3.1,,"Jun 27, 2026",,"Stephenville, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+193,"That Dam Race 13K, 13.1, 26.2",,"Jun 27, 2026",,"San Jose, CA",,"26.2M, 13.1M, 13K trail run",,,,,,,,
+194,Independence Double,,"Jun 28, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+195,Missoula Marathon,,"Jun 28, 2026",,"Missoula, MT",,"26.2M, 13.1M run",,,,,,,,
+196,Popsicle Marathon,,"Jul 3, 2026",,"Bothell, WA",,"50K, 26.2M, 13.1M run",,,,,,,,
+197,Foot Traffic Flat Marathon,,"Jul 4, 2026",,"Portland, OR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+198,Liberty Station Relay and 5K,,"Jul 4, 2026",,"San Diego, CA",,"13.1M, 5K run, 26.2M, 13.1M relay",,,,,,,,
+199,Rancho Hills Trail Run,,"Jul 4, 2026",,"Morgan Hill, CA",,"50K, 26.2M, 30K, 13.1M, 10M, 8M, 10K, 5K trail run",,,,,,,,
+200,Hellz Bellz,,"Jul 5, 2026",,"Yacolt, WA",,"50M, 26.2M trail run",,,,,,,,
+201,Hotter Than Hell Marathon for RaceMD,,"Jul 5, 2026",,"New Orleans, LA",,26.2M run,,,,,,,,
+202,Akron Trail Marathon,,"Jul 11, 2026",,"Akron, OH",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+203,Dances With Dirt - Devil's Lake,,"Jul 11, 2026",,"Baraboo, WI",,"50M, 50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+204,Eugene Curnow Trail Marathon,,"Jul 11, 2026",,"Duluth, MN",,26.2M trail run,,,,,,,,
+205,Heartland Series - Day 1 - OH,,"Jul 11, 2026",,"Hicksville, OH",,"26.2M, 13.1M run",,,,,,,,
+206,Madison Marathon,,"Jul 11, 2026",,"Ennis, MT",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+207,San Lorenzo River Trail Run,,"Jul 11, 2026",,"Santa Cruz, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run, kids run",,,,,,,,
+208,Waugoshance Trail Run,,"Jul 11, 2026",,"Mackinaw City, MI",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+209,Yellowstone Trail Marathon and Trail Races,,"Jul 11, 2026",,"West Yellowstone, MT",,"50K, 26.2M, 25K, 13.1M, 10K, 5K trail run",,,,,,,,
+210,Augusta Marathon & Half,,"Jul 12, 2026",,"Augusta, ME",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+211,Big Sky Marathon,,"Jul 12, 2026",,"Ennis, MT",,"26.2M, 13.1M run",,,,,,,,
+212,Heartland Series - Day 2 - MI,,"Jul 12, 2026",,"Niles, MI",,"26.2M, 13.1M run",,,,,,,,
+213,Mad Marathon,,"Jul 12, 2026",,"Waitsfield, VT",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+214,Shoreline Marathon,,"Jul 12, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+215,Heartland Series - Day 3 - IN,,"Jul 13, 2026",,"Portage, IN",,"26.2M, 13.1M run",,,,,,,,
+216,Heartland Series - Day 4 - IL,,"Jul 14, 2026",,"Fulton, IL",,"26.2M, 13.1M run",,,,,,,,
+217,Heartland Series - Day 5 - IA,,"Jul 15, 2026",,"Clinton, IA",,"26.2M, 13.1M run",,,,,,,,
+218,Heartland Series - Day 6 - WI,,"Jul 16, 2026",,"Sparta, WI",,"26.2M, 13.1M run",,,,,,,,
+219,Heartland Series - Day 7 - MN,,"Jul 17, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 5K run",,,,,,,,
+220,Alaska Salmon Runs,,"Jul 18, 2026",,"Cordova, AK",,"26.2M, 13.1M, 10K, 5K, 1M run",,,,,,,,
+221,Bob Marshall Trail Race,,"Jul 18, 2026",,"Seeley Lake, MT",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+222,Carolina Reaper Challenge,,"Jul 18, 2026",,"Greenville, SC",,"50K, 13.1M, 5M run, 26.2M relay",,,,,,,,
+223,Mesa Falls Marathon,,"Jul 18, 2026",,"Ashton, ID",,"26.2M, 13.1M run",,,,,,,,
+224,North Country Trail Races,,"Jul 18, 2026",,"Solon Springs, WI",,"26.2M, 13.1M, 5K trail run",,,,,,,,
+225,Silverton Alpine Marathon & 50K,,"Jul 18, 2026",,"Silverton, CO",,"50K, 26.2M, 8M run",,,,,,,,
+226,Summer Camp Series - Day 1,,"Jul 18, 2026",,"Rice, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+227,Survive the Night Relays,,"Jul 18, 2026",,"Lexington, KY",,"12H, 26.2M run, 12H, 52.4M, 26.2M relay",,,,,,,,
+228,"Powderhorn Mountain Ultra, Vertical Challenge and relay",,"Jul 19, 2025",,"Mesa, CO",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+229,Summer Camp Series - Day 2,,"Jul 19, 2026",,"Sauk Rapids, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+230,Summer Camp Series - Day 3,,"Jul 20, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+231,Summer Camp Series - Day 4,,"Jul 21, 2026",,"Saint Cloud, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+232,Summer Camp Series - Day 5,,"Jul 22, 2026",,"Waite Park, MN",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+233,Deseret News Marathon,,"Jul 24, 2026",,"Salt Lake City, UT",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+234,Aspen Valley Marathon,,"Jul 25, 2026",,"Aspen, CO",,"26.2M, 13.1M, 5K run",,,,,,,,
+235,Austin Solstice Circuit,,"Jul 25, 2026",,"Spicewood, TX",,"52.7M, 50K, 26.2M, 25K run",,,,,,,,
+236,Burning River 100 Mile Endurance Run,,"Jul 25, 2026",,"Cuyahoga Falls, OH",,"100M, 50M, 26.2M run, 100M relay",,,,,,,,
+237,Conquer the Canyon Marathon Race Festival,,"Jul 25, 2026",,"Wellsboro, PA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+238,Enchanted Forest Trail Races,,"Jul 25, 2026",,"Red River, NM",,"26.2M, 13.1M trail run",,,,,,,,
+239,Grand Island Trail Run,,"Jul 25, 2026",,"Munising, MI",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+240,Halfway To The Holidays Marathon,,"Jul 25, 2026",,"Johnstown, OH",,"26.2M, 13.1M, 6.6M, 5K run, kids run",,,,,,,,
+241,Hawaii Kai Ultra Run - XTreme,,"Jul 25, 2026",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run",,,,,,,,
+242,Idaho Falls Marathon,,"Jul 25, 2026",,"Idaho Falls, ID",,"26.2M, 13.1M, 5K run",,,,,,,,
+243,Jack & Jill's Downhill Marathon,,"Jul 25, 2026",,"North Bend, WA",,"26.2M, 13.1M run",,,,,,,,
+244,Juneau Marathon,,"Jul 25, 2026",,"Juneau, AK",,"26.2M, 13.1M run",,,,,,,,
+245,Maah Daah Hey Trail Run,,"Jul 25, 2026",,"Medora, ND",,"56M, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+246,Run The Pier Running Festival,,"Jul 25, 2026",,"Manistee, MI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+247,Xenia Avenue Marathon,,"Jul 25, 2026",,"Champlin, MN",,"26.2M, 13.1M run",,,,,,,,
+248,Calero Trail Hills Fest,,"Jul 26, 2025",,"San Jose, CA",,"26.2M, 30K, 13.1M, 10M, 5M trail run",,,,,,,,
+249,Hawaii Kai Ultra Run - XTreme,,"Jul 26, 2026",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run",,,,,,,,
+250,Jack & Jill's Downhill Marathon,,"Jul 26, 2026",,"North Bend, WA",,"26.2M, 13.1M run",,,,,,,,
+251,Rapid City Marathon,,"Jul 26, 2026",,"Rapid City, SD",,"26.2M, 13.1M run",,,,,,,,
+252,Run for the Elk Marathon Race Festival,,"Jul 26, 2026",,"Emporium, PA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+253,San Francisco Marathon,,"Jul 26, 2026",,"San Francisco, CA",,"52.4M, 26.2M, 13.1M, 5K run, 52.4M relay",,,,,,,,
+254,Emerald Mountain Epic,,"Aug 9, 2026",,"Steamboat Springs, CO",,"26.2M, 13.1M trail run",,,,,,,,
+255,Aspen Backcountry Marathon,,"Aug 1, 2026",,"Aspen, CO",,"50K, 26.2M, 14.6M trail run",,,,,,,,
+256,Crooked Marathon,,"Aug 1, 2026",,"Winter Park, CO",,26.2M run,,,,,,,,
+257,ET Full Moon,,"Aug 1, 2026",,"Rachel, NV",,"51K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+258,Moorehead Park Trail Mazathon,,"Aug 1, 2026",,"Ida Grove, IA",,"26.2M, 17.6M, 8.8M trail run",,,,,,,,
+259,Point Mariah Trail Marathon,,"Aug 1, 2026",,"Soda Springs, CA",,"26.2M trail run, 26.2M relay",,,,,,,,
+260,Tushars Mountain Runs,,"Aug 1, 2026",,"Beaver, UT",,"100K, 70K, 26.2M, 13.1M trail run",,,,,,,,
+261,Valentine Marathon,,"Aug 1, 2026",,"Valentine, NE",,"52K, 26.2M, 13.1M, 10K, 5K, 1M run",,,,,,,,
+262,Warrior Rush,,"Aug 1, 2026",,"Shorewood, WI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+263,Badger Trail Races,,"Aug 2, 2026",,"Belleville, WI",,"50M, 50K, 26.2M, 13.1M trail run",,,,,,,,
+264,Camarillo Marathon,,"Aug 2, 2026",,"Camarillo, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+265,I'm Bound for Boston Marathon & Half Marathon - Denver,,"Aug 2, 2026",,"Denver, CO",,"26.2M, 13.1M run",,,,,,,,
+266,Alaska Series,,"Aug 4, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+267,Alaska Series,,"Aug 5, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+268,Alaska Series,,"Aug 6, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+269,Alaska Series,,"Aug 7, 2026",,"Juneau, AK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+270,Baby Backyard 5K - 50K ULTRA,,"Aug 8, 2026",,"Maple Grove, MN",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+271,Butterfield Canyon Marathon,,"Aug 8, 2026",,"Herriman, UT",,"26.2M, 13.1M trail run",,,,,,,,
+272,Cougar Mountain Trail Run Series #4,,"Aug 8, 2026",,"Newcastle, WA",,"26.2M, 14.5M, 5K trail run",,,,,,,,
+273,Crystal Lake Team Marathon,,"Aug 8, 2026",,"Beulah, MI",,"26.2M run, 26.2M relay",,,,,,,,
+274,Elkhorn Crest 50,,"Aug 8, 2026",,"Sumpter, OR",,"53M, 26.2M trail run",,,,,,,,
+275,Haulin' Aspen,,"Aug 8, 2026",,"Bend, OR",,"26.2M, 13.1M, 6.5M trail run",,,,,,,,
+276,Skyline Mountain Marathon,,"Aug 8, 2026",,"Eden, UT",,"55K, 26.2M, 30K, 13.1M trail run",,,,,,,,
+277,Bearfest Marathon,,"Aug 9, 2026",,"Wrangell, AK",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+278,Humboldt Bay Marathon,,"Aug 9, 2026",,"Eureka, CA",,"26.2M, 13.1M run",,,,,,,,
+279,Paavo Nurmi Marathon and Relay,,"Aug 9, 2026",,"Hurley, WI",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+280,Tunnel Vision Marathon & Half,,"Aug 9, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run",,,,,,,,
+281,Almaden Hills Trail Run,,"Aug 15, 2026",,"San Jose, CA",,"50K, 26.2M, 30K, 13.1M, 8M, 10K, 5K trail run",,,,,,,,
+282,Boulder Rez Marathon,,"Aug 15, 2026",,"Boulder, CO",,"26.2M, 19.7M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+283,Drake Well Marathon,,"Aug 15, 2026",,"Titusville, PA",,"26.2M, 13.1M, 10K run",,,,,,,,
+284,Med Bow Rail Marathon & Half Marathon,,"Aug 15, 2026",,"Laramie, WY",,"26.2M, 13.1M run",,,,,,,,
+285,Next Loop Endurance Series - Busse Woods,,"Aug 15, 2026",,"Elk Grove Village, IL",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+286,Redwood (Summer) Trail Run,,"Aug 15, 2026",,"Oakland, CA",,"50K, 26.2M, 30K, 13.1M, 5M trail run, kids run",,,,,,,,
+287,Run With the Horses Marathon,,"Aug 15, 2026",,"Green River, WY",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+288,Underdown Trail Races,,"Aug 15, 2026",,"Merrill, WI",,"60K, 26.2M, 13.1M trail run",,,,,,,,
+289,Wicked Fast Marathon & Half Marathon,,"Aug 15, 2026",,"Livingston, MT",,"26.2M, 13.1M run",,,,,,,,
+290,Anchorage RunFest,,"Aug 16, 2026",,"Anchorage, AK",,"49K, 26.2M, 13.1M, 5K run",,,,,,,,
+291,I'm Bound for Boston Marathon - Minneapolis,,"Aug 16, 2026",,"Maple Grove, MN",,"26.2M, 13.1M run",,,,,,,,
+292,Nitty Gritty Off Road Race,,"Aug 16, 2026",,"Red Lodge, MT",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+293,Dark Horse Trail Run,,"Aug 22, 2026",,"Mill Spring, NC",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+294,Habanero Hundred,,"Aug 22, 2026",,"Cat Spring, TX",,"100M, 100K, 26.2M, 13.1M, 10K trail run, 100M, 100K relay",,,,,,,,
+295,Pechanga Trail Run,,"Aug 22, 2026",,"Spicewood, TX",,"26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+296,Rockaway Beach End Of Summer Marathon,,"Aug 22, 2026",,"Rockaway Beach, NY",,"26.2M, 13.1M, 5K run",,,,,,,,
+297,Staunton Rocks! Marathon & Half,,"Aug 22, 2026",,"Pine, CO",,"26.2M, 13.1M trail run",,,,,,,,
+298,Trail Run at Sly Park Lake,,"Aug 22, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 17M, 13.1M, 8M, 10K, 5K trail run",,,,,,,,
+299,I'm Bound for Boston Marathon & Half Marathon - Milwaukee,,"Aug 23, 2026",,"Menomonee Falls, WI",,"26.2M, 13.1M run",,,,,,,,
+300,Leading Ladies & Dakota Spirit Marathon,,"Aug 23, 2026",,"Spearfish, SD",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+301,New England Green River Marathon,,"Aug 23, 2026",,"Greenfield, MA",,26.2M run,,,,,,,,
+302,Nocterra Quitter's Run,,"Aug 23, 2026",,"Powell, OH",,"6H, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+303,Not Your Grandma's Marathon,,"Aug 23, 2025",,"Provo, UT",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+304,Santa Rosa Marathon,,"Aug 23, 2026",,"Santa Rosa, CA",,"26.2M, 13.1M run",,,,,,,,
+305,Thacher Park Trail Running Festival,,"Aug 23, 2026",,"Voorheesville, NY",,"50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+306,Wausau Marathon,,"Aug 23, 2026",,"Wausau, WI",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+307,Cape Blossom Marathon and Half Marathon,,"Aug 24, 2025",,"Kotzebue, AK",,"26.2M, 13.1M trail run",,,,,,,,
+308,Sri Chinmoy Marathon,,"Aug 24, 2026",,"Congers, NY",,26.2M run,,,,,,,,
+309,Bluegrass Reaper Challenge,,"Aug 29, 2026",,"Berea, KY",,"50K, 26.2M, 13.1M, 10K run, 50K relay",,,,,,,,
+310,East Canyon Marathon,,"Aug 29, 2026",,"Morgan, UT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+311,Mindy Creek Trail Races,,"Aug 29, 2026",,"Saint Croix Falls, WI",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+312,Moonlight on the Falls Marathon,,"Aug 29, 2026",,"Davis, WV",,"9H, 26.2M, 13.1M, 6M run",,,,,,,,
+313,Nebraska State Fair Marathon,,"Aug 29, 2026",,"Grand Island, NE",,"26.2M, 13.1M, 5K, 1M run, 26.2M relay",,,,,,,,
+314,North Country Trail Run,,"Aug 29, 2026",,"Manistee, MI",,"50M, 26.2M, 13.1M trail run",,,,,,,,
+315,Runtastic NEBO,,"Aug 29, 2026",,"Payson, UT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+316,SPASM Crystal Springs Trail Run,,"Aug 29, 2026",,"Woodside, CA",,"50K, 26.2M, 35K, 13.1M, 8K trail run, kids run",,,,,,,,
+317,AppleTree Marathon,,"Aug 30, 2026",,"Vancouver, WA",,"26.2M, 13.1M run",,,,,,,,
+318,Millennium Meadows Marathon,,"Aug 30, 2026",,"Grand Rapids, MI",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+319,Two Hollows Monster Marathon and Half Marathon,,"Aug 30, 2026",,"Ithaca, NY",,"26.2M, 13.1M trail run",,,,,,,,
+320,Sackets Harbor Marathon & Half Marathon,,"Sep 6, 2026",,"Sackets Harbor, NY",,"26.2M, 13.1M run",,,,,,,,
+321,Bull Of The Woods Trail Race,,"Sep 5, 2026",,"Taos Ski Valley, NM",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+322,Cadillac YMCA Festival of Races,,"Sep 5, 2026",,"Cadillac, MI",,"26.2M, 13.1M, 10K, 5K run, 7M relay, kids run",,,,,,,,
+323,Hill Country Triple Trail Run,,"Sep 5, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+324,International Peace Marathon,,"Sep 5, 2026",,"Washington, DC",,"26.2M, 13.1M run",,,,,,,,
+325,Jump off Joe Marathon,,"Sep 5, 2026",,"Kennewick, WA",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+326,Labor Day Trail Challenge,,"Sep 5, 2026",,"Cedar Creek, TX",,"26.2M, 13.1M, 10K, 1H, 5K run",,,,,,,,
+327,Labor Day Triple,,"Sep 5, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+328,Marquette Marathon,,"Sep 5, 2026",,"Marquette, MI",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+329,"Medal Madness 5K, 10K, 13.1M & 26.2M",,"Sep 5, 2026",,"Everett, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+330,Nebraska Marathon,,"Sep 5, 2026",,"Papillion, NE",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+331,Pocatello Marathon,,"Sep 5, 2026",,"Pocatello, ID",,"26.2M, 13.1M, 10K, 5K, 1.5M run, kids run",,,,,,,,
+332,Salmon Marathon & Half Marathon,,"Sep 5, 2026",,"Salmon, ID",,"26.2M, 13.1M run",,,,,,,,
+333,Six-O Trail Run,,"Sep 5, 2026",,"Cleburne, TX",,"50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+334,AIDSPIRIT USA Marathon,,"Sep 6, 2026",,"Harlowton, MT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+335,Beantown Marathon,,"Sep 6, 2026",,"Hingham, MA",,26.2M run,,,,,,,,
+336,Bootleg Marathon,,"Sep 6, 2026",,"Oak Ridge, TN",,"26.2M, 13.1M run",,,,,,,,
+337,Diablo Trail Run,,"Sep 6, 2026",,"Clayton, CA",,"50K, 26.2M, 13.1M, 10M, 4M trail run, kids run",,,,,,,,
+338,Hill Country Triple Trail Run,,"Sep 6, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+339,I'm Bound for Boston Marathon & Half Marathon - Atlanta,,"Sep 6, 2026",,"Johns Creek, GA",,"26.2M, 13.1M run",,,,,,,,
+340,Kauai Marathon and Half Marathon,,"Sep 6, 2026",,"Koloa, HI",,"26.2M, 13.1M run",,,,,,,,
+341,Labor Day Triple,,"Sep 6, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+342,Last Chance BQ.2 Marathon,,"Sep 6, 2026",,"Geneva, IL",,26.2M run,,,,,,,,
+343,Minocqua 'No Frills' Marathon,,"Sep 6, 2026",,"Minocqua, WI",,"26.2M, 13.1M, 5K run",,,,,,,,
+344,Surfers Point Marathon,,"Sep 6, 2026",,"Ventura, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+345,Tupelo Marathon and 14er,,"Sep 6, 2026",,"Tupelo, MS",,"26.2M, 14.2M run",,,,,,,,
+346,Heart of America Marathon & Relay,,"Sep 7, 2026",,"Columbia, MO",,26.2M run,,,,,,,,
+347,Hill Country Triple Trail Run,,"Sep 7, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+348,Labor Day Triple,,"Sep 7, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+349,Malad Valley Marathon,,"Sep 12, 2026",,"Malad City, ID",,"26.2M, 13.1M, 10K, 5K, 1M run, kids run",,,,,,,,
+350,Apple Dumpling Day Races,,"Sep 12, 2026",,"Elroy, WI",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+351,Beat the Blerch,,"Sep 12, 2026",,"Carnation, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+352,Cascade Express Marathon,,"Sep 12, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run",,,,,,,,
+353,DoLittle Marathon,,"Sep 12, 2026",,"Waukesha, WI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+354,FallApple,,"Sep 12, 2026",,"Maplewood, NJ",,"50M, 50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+355,GOAT Run,,"Sep 12, 2026",,"Port Angeles, WA",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+356,Hawk Hundred,,"Sep 12, 2026",,"Lawrence, KS",,"100M, 50M, 26.2M trail run",,,,,,,,
+357,Lock 2 Lock Marathon,,"Sep 12, 2026",,"Williamsport, MD",,"26.2M, 13.1M, 10K run",,,,,,,,
+358,Mellow Trail Race,,"Sep 12, 2026",,"Spicewood, TX",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+359,Night Moves Trail Race,,"Sep 12, 2026",,"San Felipe, TX",,"26.2M, 13.1M, 10K, 5K trail run, kids run",,,,,,,,
+360,Odyssey Trail Running Rampage,,"Sep 12, 2026",,"Millboro, VA",,"50K, 26.2M, 13.1M, 6M trail run",,,,,,,,
+361,Old Forge Marathon Weekend,,"Sep 12, 2026",,"Old Forge, NY",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+362,Patriots Run,,"Sep 12, 2026",,"Overland Park, KS",,"9H, 26.2M, 13.1M, 5K run",,,,,,,,
+363,Pine Creek Challenge,,"Sep 12, 2026",,"Wellsboro, PA",,"100M, 100K, 50M, 26.2M trail run, 100M relay",,,,,,,,
+364,REVEL Big Cottonwood,,"Sep 12, 2026",,"Salt Lake City, UT",,"26.2M, 13.1M run",,,,,,,,
+365,Run Woodstock,,"Sep 12, 2026",,"Gregory, MI",,"50M, 50K, 26.2M, 13.1M, 5M trail run",,,,,,,,
+366,Snow Mountain Ranch Trail Festival,,"Sep 12, 2026",,"Granby, CO",,"50K, 33K, 13.1M, 10K, 5K trail run, 26.2M relay",,,,,,,,
+367,Steele Trap Trail Run,,"Sep 12, 2026",,"Loma, CO",,26.2M trail run,,,,,,,,
+368,Sunbury Marathon,,"Sep 12, 2026",,"Sunbury, OH",,"26.2M, 13.1M, 10K, 1M run, kids run",,,,,,,,
+369,Superior Trail Fall Races,,"Sep 12, 2026",,"Lutsen, MN",,"50M, 26.2M trail run",,,,,,,,
+370,The Dirt Dash,,"Sep 12, 2026",,"Johns Island, SC",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+371,The SYTY Marathon,,"Sep 12, 2026",,"San Diego, CA",,"26.2M, 13.1M run",,,,,,,,
+372,Three Sisters Marathon,,"Sep 12, 2026",,"Danville, VA",,"26.2M, 13.1M, 5K run",,,,,,,,
+373,Trash Panda,,"Sep 12, 2026",,"Chattanooga, TN",,"50K, 26.2M, 26.2K, 13.1M, 10K, 5K run",,,,,,,,
+374,Wabash Trace Running Festival,,"Sep 12, 2026",,"Shenandoah, IA",,"26.2M, 13.1M, 10K, 5K trail run, kids run",,,,,,,,
+375,26 x 1M Marathon Relay,,"Sep 13, 2025",,"Philadelphia, PA",,26.2M relay,,,,,,,,
+376,Boring Marathon,,"Sep 13, 2026",,"Boring, OR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+377,Boston or Bust Marathon,,"Sep 13, 2026",,"Huntsville, AL",,"26.2M, 13.1M run",,,,,,,,
+378,Caprock Night Runs,,"Sep 13, 2025",,"Quitaque, TX",,"26.2M, 13.1M, 4M trail run",,,,,,,,
+379,Elk River Rail Trail Marathon,,"Sep 13, 2026",,"Gassaway, WV",,"26.2M, 13.1M, 5K run",,,,,,,,
+380,Erie Marathon at Presque Isle,,"Sep 13, 2026",,"Erie, PA",,26.2M run,,,,,,,,
+381,Gut Check,,"Sep 13, 2026",,"Gunnison, UT",,"26.2M, 13.1M, 5M run",,,,,,,,
+382,Holland Haven Marathon,,"Sep 13, 2026",,"Holland, MI",,"26.2M, 13.1M, 8K run",,,,,,,,
+383,Last Chance BQ GR,,"Sep 13, 2026",,"Grand Rapids, MI",,26.2M run,,,,,,,,
+384,Run Iron River,,"Sep 13, 2026",,"Iron River, WI",,"26.2M, 13.1M run",,,,,,,,
+385,Skagit Flats Marathon,,"Sep 13, 2026",,"Burlington, WA",,"26.2M, 13.1M, 5K run",,,,,,,,
+386,South Hills Single Track Trail Run,,"Sep 13, 2025",,"San Jose, CA",,"50K, 26.2M, 16M, 13.1M, 9M, 10K, 5K trail run",,,,,,,,
+387,Sundance to Spearfish Marathon,,"Sep 13, 2026",,"Sundance, WY",,26.2M run,,,,,,,,
+388,Tunnel Light Marathon & Half,,"Sep 13, 2026",,"Snoqualmie Pass, WA",,"26.2M, 13.1M run",,,,,,,,
+389,Wicked Fast Marathon Poconos,,"Sep 13, 2026",,"Lehighton, PA",,"26.2M, 13.1M run",,,,,,,,
+390,Highway 91 Kickin' Concrete for Cancer,,"Sep 14, 2025",,"Clarkson, NE",,26.2M relay,,,,,,,,
+391,Sloan's Lake Search Party (SLSP)! Marathon Hourly Loop Race,,"Sep 14, 2025",,"Denver, CO",,"26.2M, 13.1M run",,,,,,,,
+392,Air Force Marathon,,"Sep 19, 2026",,"Dayton, OH",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+393,Best of the West Marathon,,"Sep 19, 2026",,"Ravenna, OH",,"26.2M, 13.1M trail run",,,,,,,,
+394,Bismarck Marathon,,"Sep 19, 2026",,"Bismarck, ND",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+395,Black Hills Veteran March and Marathon,,"Sep 19, 2026",,"Deadwood, SD",,"26.2M, 16M run, 26.2M relay",,,,,,,,
+396,Devil After Dark,,"Sep 19, 2026",,"Las Vegas, NV",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+397,Equinox Marathon and Relay,,"Sep 19, 2026",,"Fairbanks, AK",,"26.2M trail run, 26.2M relay",,,,,,,,
+398,Huntsville Utah Marathon,,"Sep 19, 2026",,"Huntsville, UT",,"26.2M, 13.1M run",,,,,,,,
+399,Jordan River Marathon,,"Sep 19, 2026",,"South Jordan, UT",,"26.2M, 13.1M run",,,,,,,,
+400,Mud Mountain Dam Half Marathon,,"Sep 19, 2026",,"Buckley, WA",,"26.2M, 13.1M run",,,,,,,,
+401,Northwest Series - Day 1 OR,,"Sep 19, 2026",,"Hermiston, OR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+402,Pacific Northwest Marathon,,"Sep 19, 2026",,"Harrisburg, OR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+403,Paris Texas Marathon,,"Sep 19, 2026",,"Paris, TX",,"100K, 50K, 26.2M, 13.1M, 5K trail run",,,,,,,,
+404,Priest Lake Marathon and 50K,,"Sep 19, 2026",,"Priest Lake, ID",,"50K, 26.2M, 13.1M, 10K run",,,,,,,,
+405,Ruidoso Marathon,,"Sep 19, 2026",,"Ruidoso, NM",,"26.2M, 13.1M run",,,,,,,,
+406,Top of Utah Marathon,,"Sep 19, 2026",,"Logan, UT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+407,Wild Goose,,"Sep 19, 2026",,"Hewitt, NJ",,"100M, 50M, 26.2M, 25K trail run",,,,,,,,
+408,Adrenaline Races,,"Sep 20, 2026",,"West Bend, WI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+409,Back Your Badge Marathon,,"Sep 20, 2026",,"Plainfield, IN",,"26.2M, 13.1M, 5K run",,,,,,,,
+410,Bellingham Bay Marathon,,"Sep 20, 2026",,"Bellingham, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+411,Cloud Cap,,"Sep 20, 2025",,"Mount Hood, OR",,"26.2M, 13.1M trail run",,,,,,,,
+412,Fall Equinox Marathon,,"Sep 20, 2026",,"Fort Collins, CO",,"26.2M, 13.1M, 5M run",,,,,,,,
+413,Fox Cities Marathon,,"Sep 20, 2026",,"Menasha, WI",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+414,Fox Valley Marathon Races,,"Sep 20, 2026",,"Saint Charles, IL",,"26.2M, 20M, 13.1M, 5K run",,,,,,,,
+415,Garmin Marathon Toledo,,"Sep 20, 2026",,"Toledo, OH",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+416,Honest Abe Trail Run,,"Sep 20, 2026",,"Lincoln City, IN",,"26.2M, 14K, 5K trail run",,,,,,,,
+417,I'm Bound for Boston Marathon - Oklahoma City,,"Sep 20, 2026",,"Yukon, OK",,"26.2M, 13.1M run",,,,,,,,
+418,Lincoln Marathon,,"Sep 20, 2026",,"Lincoln, ME",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+419,Montana Marathon,,"Sep 20, 2026",,"Billings, MT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+420,Northwest Series - Day 2 OR,,"Sep 20, 2026",,"Hermiston, OR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+421,Pikes Peak Ascent and Marathon,,"Sep 20, 2026",,"Manitou Springs, CO",,26.2M trail run,,,,,,,,
+422,Sioux Falls Marathon,,"Sep 20, 2026",,"Sioux Falls, SD",,"26.2M, 13.1M, 5K run",,,,,,,,
+423,Twisted Roots,,"Sep 20, 2026",,"Sherwood, WI",,"26.2M, 13.1M trail run",,,,,,,,
+424,Wilderness Road Marathon,,"Sep 20, 2026",,"Stanford, KY",,"26.2M, 13.1M, 10K run",,,,,,,,
+425,Yonkers Marathon,,"Sep 20, 2026",,"Yonkers, NY",,"26.2M, 13.1M, 5K run",,,,,,,,
+426,Northwest Series - Day 3 WA,,"Sep 21, 2026",,"Clarkston, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+427,Tromptown Marathon,,"Sep 21, 2025",,"DeRuyter, NY",,"26.2M, 13.1M run",,,,,,,,
+428,Northwest Series - Day 4 WA,,"Sep 22, 2026",,"Clarkston, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+429,Northwest Series - Day 5 ID,,"Sep 23, 2026",,"Lewiston, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+430,Northwest Series - Day 6 ID,,"Sep 24, 2026",,"Lewiston, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+431,Adirondack Marathon,,"Sep 26, 2026",,"Schroon Lake, NY",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run",,,,,,,,
+432,Akron Marathon,,"Sep 26, 2026",,"Akron, OH",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+433,Belleville Main Street Marathon,,"Sep 26, 2026",,"Belleville, IL",,"26.2M, 13.1M run",,,,,,,,
+434,Big Sur Trail Marathon,,"Sep 26, 2026",,"Big Sur, CA",,"26.2M, 13.1M, 5M trail run",,,,,,,,
+435,Birke Trail Run,,"Sep 26, 2026",,"Cable, WI",,"26.2M, 13.1M, 5K trail run, 26.2M relay, kids run",,,,,,,,
+436,Cat's Tail Marathon,,"Sep 26, 2026",,"Shandaken, NY",,26.2M trail run,,,,,,,,
+437,Dick Collins Firetrails,,"Sep 26, 2026",,"Castro Valley, CA",,"100K, 50M, 26.2M trail run",,,,,,,,
+438,Fidalgo Trail Run,,"Sep 26, 2026",,"Anacortes, WA",,"26.2M, 13.1M, 5M trail run, kids run",,,,,,,,
+439,Hiawatha Fall Trail Run,,"Sep 26, 2026",,"Taft, MT",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+440,Jackson Hole Marathon,,"Sep 26, 2026",,"Jackson Hole, WY",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+441,Mill Race Marathon,,"Sep 26, 2026",,"Columbus, IN",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+442,Monument Marathon,,"Sep 26, 2026",,"Gering, NE",,"26.2M, 13.1M, 5K run, 13.1M relay",,,,,,,,
+443,New River Gorge Wilds Trail Run,,"Sep 26, 2026",,"Oak Hill, WV",,"26.2M, 13.1M, 5K trail run",,,,,,,,
+444,Pacific Coast Running Festival,,"Sep 26, 2026",,"Long Beach, WA",,"26.2M, 5K run",,,,,,,,
+445,Seiz Up: A Run for Epilepsy Awareness,,"Sep 26, 2026",,"Gulf Breeze, FL",,"26.2M, 13.1M, 5K run",,,,,,,,
+446,"St. Joseph, Missouri Marathon",,"Sep 26, 2026",,"Saint Joseph, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+447,Utah Marathon,,"Sep 26, 2026",,"Oakley, UT",,"26.2M, 19.7M, 13.1M, 10K, 5K run",,,,,,,,
+448,Westmore Mountain Challenge,,"Sep 26, 2026",,"East Charleston, VT",,26.2M trail run,,,,,,,,
+449,Adirondack Marathon,,"Sep 27, 2026",,"Schroon Lake, NY",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+450,Boulderthon: Downtown Boulder Marathon,,"Sep 27, 2026",,"Boulder, CO",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+451,Clarence DeMar Marathon,,"Sep 27, 2026",,"Keene, NH",,"26.2M, 13.1M run",,,,,,,,
+452,Jailbreak Marathon,,"Sep 27, 2025",,"Wautoma, WI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+453,Kenai River Marathon,,"Sep 27, 2026",,"Kenai, AK",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+454,Omaha Marathon,,"Sep 27, 2026",,"Omaha, NE",,"26.2M, 13.1M, 5K run",,,,,,,,
+455,Quad Cities Marathon,,"Sep 27, 2026",,"Moline, IL",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+456,Urban Adventure Race,,"Sep 27, 2025",,"Tulsa, OK",,"100M, 75M, 26.2M, 25M run",,,,,,,,
+457,Center of the Nation Series - Day 1,,"Sep 28, 2026",,"Cheyenne, WY",,"26.2M, 13.1M run",,,,,,,,
+458,Center of the Nation Series - Day 2,,"Sep 29, 2026",,"Sterling, CO",,"26.2M, 13.1M run",,,,,,,,
+459,Center of the Nation Series - Day 3,,"Sep 30, 2026",,"Chadron, NE",,"26.2M, 13.1M run",,,,,,,,
+460,Center of the Nation Series - Day 4,,"Oct 1, 2026",,"Belle Fourche, SD",,"26.2M, 13.1M run",,,,,,,,
+461,Heart of Hill Country Marathon: Fall Challenge,,"Oct 1, 2025",,"Lago Vista, TX",,"100M, 100K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+462,NJ Trail Series One Day,,"Oct 1, 2026",,"Augusta, NJ",,"72H, 48H, 24H, 12H, 6H, 50K, 26.2M run",,,,,,,,
+463,Center of the Nation Series - Day 5,,"Oct 2, 2026",,"Bowman, ND",,"26.2M, 13.1M run",,,,,,,,
+464,NJ Trail Series One Day,,"Oct 2, 2026",,"Augusta, NJ",,"48H, 24H, 12H, 6H, 50K, 26.2M run",,,,,,,,
+465,Arches Marathon,,"Oct 3, 2026",,"Moab, UT",,"50K, 26.2M, 13.1M, 15K trail run",,,,,,,,
+466,Brookings Marathon,,"Oct 3, 2026",,"Brookings, SD",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+467,Center of the Nation Series - Day 6,,"Oct 3, 2026",,"Baker, MT",,"26.2M, 13.1M run",,,,,,,,
+468,Chernisky Ghost Town Trail-a-thon,,"Oct 3, 2026",,"Ebensburg, PA",,"26.2M, 15M, 5K run",,,,,,,,
+469,Colorado Springs Marathon,,"Oct 3, 2026",,"Colorado Springs, CO",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+470,Flagstaff Marathon,,"Oct 3, 2026",,"Flagstaff, AZ",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+471,Girdwood Marathon,,"Oct 3, 2026",,"Anchorage, AK",,"26.2M, 13.1M run, kids run",,,,,,,,
+472,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Stillwater, OK",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+473,"Haunted 5K, 10K, 13.1 and 26.2",,"Oct 3, 2026",,"Everett, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+474,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Beavercreek, OH",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+475,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 3, 2026",,"Longview, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+476,Kingdom Marathon,,"Oct 3, 2026",,"Coventry, VT",,"26.2M, 17M, 13.5M, 10K run",,,,,,,,
+477,Leavenworth Marathon,,"Oct 3, 2026",,"Leavenworth, WA",,"26.2M, 13.1M run",,,,,,,,
+478,NH Marathon,,"Oct 3, 2026",,"Bristol, NH",,"26.2M, 13.1M, 10K run, kids run",,,,,,,,
+479,NJ Trail Series One Day,,"Oct 3, 2026",,"Augusta, NJ",,"24H, 12H, 6H, 50K, 26.2M run",,,,,,,,
+480,Sleeping Bear Marathon,,"Oct 3, 2026",,"Empire, MI",,"26.2M, 13.1M, 5K run",,,,,,,,
+481,St. George Marathon,,"Oct 3, 2026",,"Saint George, UT",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+482,Towpath Marathon,,"Oct 3, 2026",,"Cleveland, OH",,"26.2M, 13.1M, 10K run",,,,,,,,
+483,West Elk Challenge Trail Marathon and 30K,,"Oct 3, 2026",,"Crawford, CO",,"26.2M, 30K trail run",,,,,,,,
+484,Ann Arbor Marathon,,"Oct 4, 2026",,"Ann Arbor, MI",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay, kids run",,,,,,,,
+485,BHM26.2,,"Oct 4, 2026",,"Hoover, AL",,"26.2M, 13.1M, 10K, 5K, 1M run, 26.2M relay",,,,,,,,
+486,Greenbrier River Trail Marathon,,"Oct 4, 2026",,"Marlinton, WV",,"26.2M, 13.1M run",,,,,,,,
+487,HUA Sports Marathon,,"Oct 4, 2026",,"Point of Rocks, MD",,"26.2M, 13.1M, 5K run",,,,,,,,
+488,Maine Marathon,,"Oct 4, 2026",,"Portland, ME",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+489,Medtronic Twin Cities Marathon Weekend,,"Oct 4, 2026",,"Minneapolis, MN",,"26.2M, 13.1M, 10M run",,,,,,,,
+490,Milwaukee Lakefront Marathon,,"Oct 4, 2026",,"Milwaukee, WI",,"26.2M, 13.1M run",,,,,,,,
+491,Portland Marathon,,"Oct 4, 2026",,"Portland, OR",,"26.2M, 13.1M run",,,,,,,,
+492,Run Crazy Horse,,"Oct 4, 2026",,"Crazy Horse, SD",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+493,Rusty Fish Marathon,,"Oct 4, 2025",,"Manistee, MI",,26.2M run,,,,,,,,
+494,The Barkcamp Race,,"Oct 4, 2025",,"Belmont, OH",,"13.1M, 10K, 5K run, 40M, 26.2M, 13.1M trail run",,,,,,,,
+495,Waterville Marathon,,"Oct 4, 2026",,"Waterville, ME",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+496,Windsor Marathon,,"Oct 4, 2026",,"Windsor, CO",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+497,Wineglass Marathon Weekend,,"Oct 4, 2026",,"Corning, NY",,"26.2M, 13.1M run",,,,,,,,
+498,Antelope Island Marathon,,"Oct 9, 2026",,"Syracuse, UT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+499,Arkansas Marathon,,"Oct 10, 2026",,"Booneville, AR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+500,Bemidji Blue Ox Marathon - Weekend,,"Oct 10, 2026",,"Bemidji, MN",,"26.2M, 26K, 13.1M run",,,,,,,,
+501,Breckenridge Road Marathon,,"Oct 10, 2026",,"Breckenridge, CO",,"26.2M, 13.1M, 10K run, kids run",,,,,,,,
+502,Caveman Challenge at Waterloo Lake,,"Oct 10, 2026",,"Denison, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+503,Chasing the Sun Endurance Run,,"Oct 10, 2026",,"Bradenton, FL",,"10H, 31.1M, 26.2M, 13.1M, 4.4M run, 10H relay",,,,,,,,
+504,DeClue Loops Trail Race,,"Oct 10, 2026",,"Wildwood, MO",,"50K, 26.2M, 16M, 8M trail run",,,,,,,,
+505,Des Plaines River Trail Races,,"Oct 10, 2026",,"Half Day Forest Preserve, IL",,"50M, 50K, 26.2M, 13.1M trail run",,,,,,,,
+506,Escalante Canyons Marathon,,"Oct 10, 2026",,"Escalante, UT",,"26.2M, 13.1M, 5K run",,,,,,,,
+507,Freedom's Run,,"Oct 10, 2026",,"Shepherdstown, WV",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+508,Gandy Dancer Marathon,,"Oct 10, 2026",,"Luck, WI",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+509,Hartford Marathon,,"Oct 10, 2026",,"Hartford, CT",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+510,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 10, 2026",,"Little Rock, AR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+511,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 10, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+512,"Haunted 5K, 10K, 13.1M & 26.2M",,"Oct 10, 2026",,"Athens, GA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+513,"Haunted 5K, 10K, 13.1M & 26.2M",,"Oct 10, 2026",,"Winston-Salem, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+514,Hayden Lake Marathon,,"Oct 10, 2026",,"Hayden Lake, ID",,"26.2M, 13.1M, 6.6M, 5K run, kids run",,,,,,,,
+515,Heartland,,"Oct 10, 2026",,"Cassoday, KS",,"100M, 100K, 50M, 26.2M, 13.1M trail run",,,,,,,,
+516,Holloman Ace of Races Marathon,,"Oct 10, 2026",,"Alamogordo, NM",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+517,Long Hunter Trail Runs,,"Oct 10, 2026",,"Long Hunter State Park, TN",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+518,Long View Marathon,,"Oct 10, 2026",,"Fort Collins, CO",,"26.2M, 13.1M, 5K run",,,,,,,,
+519,Mo Fall Marathon & Half Marathon,,"Oct 10, 2026",,"Mohican State Park, OH",,"26.2M, 13.1M, 15K trail run",,,,,,,,
+520,Pocono Mountains Marathon Race Festival,,"Oct 10, 2026",,"Greentown, PA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+521,Rogue Marathon,,"Oct 10, 2026",,"Medford, OR",,"26.2M, 13.1M, 10K, 1M run",,,,,,,,
+522,Trailway Trail Race,,"Oct 10, 2026",,"Somerville, TX",,"26.2M, 13.1M, 10K, 5K trail run, kids run",,,,,,,,
+523,Whiskey Row Marathon,,"Oct 10, 2026",,"Prescott, AZ",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+524,Whistlestop Marathon,,"Oct 10, 2026",,"Ashland, WI",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+525,Autumn Harvest Trail Run,,"Oct 11, 2026",,"Bastrop, TX",,"50K, 26.2M, 20M, 13.1M, 10M, 10K, 5M, 5K trail run, last man standing",,,,,,,,
+526,Bizz Johnson,,"Oct 11, 2026",,"Susanville, CA",,"50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+527,Cape Cod Marathon Weekend,,"Oct 11, 2026",,"Falmouth, MA",,"26.2M, 5K run, 26.2M relay",,,,,,,,
+528,Chicago Marathon,,"Oct 11, 2026",,"Chicago, IL",,26.2M run,,,,,,,,
+529,City of Trees Marathon,,"Oct 11, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+530,Durango Marathon,,"Oct 11, 2026",,"Durango, CO",,"26.2M, 13.1M, 5K run",,,,,,,,
+531,Fall Prairie Fire Marathon,,"Oct 11, 2026",,"Wichita, KS",,"26.2M, 13.1M, 5K run",,,,,,,,
+532,Free State Trail Run,,"Oct 11, 2026",,"Meriden, KS",,"40M, 26.2M, 13.1M, 6.5M trail run",,,,,,,,
+533,Great Springs Trail Race,,"Oct 11, 2025",,"San Marcos, TX",,"26.2M, 13.1M, 10K trail run, kids run",,,,,,,,
+534,Humboldt Redwoods Marathon,,"Oct 11, 2026",,"Weott, CA",,"26.2M, 13.1M, 5K run",,,,,,,,
+535,Long Beach Marathon,,"Oct 11, 2026",,"Long Beach, CA",,"26.2M, 13.1M run",,,,,,,,
+536,Look Good Feel Good Race,,"Oct 11, 2025",,"San Leandro, CA",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+537,Mill Towns Race Series,,"Oct 11, 2026",,"Dundas, MN",,"26.2M, 13.1M, 10K run",,,,,,,,
+538,Mohawk Hudson River Marathon,,"Oct 11, 2026",,"Schenectady, NY",,"26.2M, 13.1M run",,,,,,,,
+539,Mohawk Mountain Race,,"Oct 11, 2026",,"Cornwall, CT",,"26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+540,Mt. Umunhum Trail Conquest,,"Oct 11, 2025",,"San Jose, CA",,"50K, 26.2M, 13.1M, 5K trail run",,,,,,,,
+541,Newport Marathon,,"Oct 11, 2026",,"Newport, RI",,"26.2M, 13.1M run",,,,,,,,
+542,Snohomish River Run,,"Oct 11, 2026",,"Snohomish, WA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+543,Spokane Marathon,,"Oct 11, 2026",,"Spokane, WA",,"26.2M, 13.1M, 10K run, 26.2M relay",,,,,,,,
+544,Steamtown Marathon,,"Oct 11, 2026",,"Scranton, PA",,26.2M run,,,,,,,,
+545,The Original Las Vegas Marathon,,"Oct 11, 2026",,"Las Vegas, NV",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+546,Lake Tahoe Marathon Weekend,,"Oct 16, 2026",,"South Lake Tahoe, CA",,"26.2M, 13.1M run",,,,,,,,
+547,Baltimore Running Festival,,"Oct 17, 2026",,"Baltimore, MD",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+548,Blue Sky Trail Marathon,,"Oct 17, 2026",,"Fort Collins, CO",,26.2M trail run,,,,,,,,
+549,Cannonball Running Festival,,"Oct 17, 2026",,"Greensboro, NC",,"26.2M, 13.1M, 10K run, kids run",,,,,,,,
+550,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 17, 2026",,"Bradenton, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+551,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 17, 2026",,"Highland, UT",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+552,"Haunted 5K, 10K, 13.1M and 26.2M",,"Oct 17, 2026",,"Bettendorf, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+553,"Haunted 5K, 10K, 15K, 13.1 and 26.2M",,"Oct 17, 2026",,"Winston-Salem, NC",,"26.2M, 13.1M, 15K, 10K, 5K run",,,,,,,,
+554,Home For Freedom Marathon,,"Oct 17, 2026",,"Wichita Falls, TX",,"26.2M, 13.1M, 5K run",,,,,,,,
+555,Idaho Running Day,,"Oct 17, 2026",,"Boise, ID",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+556,Inks Lake Trail Run/Ruck,,"Oct 17, 2026",,"Burnet, TX",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+557,Kansas City Marathon,,"Oct 17, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+558,Lake Tahoe Marathon Weekend,,"Oct 17, 2026",,"South Lake Tahoe, CA",,"72M, 52.4M, 26.2M, 13.1M run, 72M relay",,,,,,,,
+559,Mankato Marathon Weekend,,"Oct 17, 2026",,"Mankato, MN",,"26.2M, 13.1M, 10K run",,,,,,,,
+560,Mathews Marathon,,"Oct 17, 2026",,"Mathews, VA",,"26.2M, 13.1M run",,,,,,,,
+561,Potomac River Run Marathon,,"Oct 17, 2026",,"Washington, DC",,"26.2M, 13.1M run",,,,,,,,
+562,Red Rocks of Sedona Trail Race,,"Oct 17, 2026",,"Sedona, AZ",,"26.2M, 20M, 10M trail run",,,,,,,,
+563,Sadlers Creek Stumble,,"Oct 17, 2026",,"Anderson, SC",,"36H, 26.2M, 13.1M, 10K trail run",,,,,,,,
+564,Savannah River Marathon,,"Oct 17, 2026",,"North Augusta, SC",,"26.2M, 13.1M, 10K run",,,,,,,,
+565,Silver Falls Trail Runs,,"Oct 17, 2026",,"Silverton, OR",,"50K, 26.2M, 7M trail run",,,,,,,,
+566,Sonoma Fall Classic,,"Oct 17, 2026",,"Lake Sonoma, CA",,"100M, 50M, 26.2M trail run, 100M, 50M relay",,,,,,,,
+567,Tackle the Trail,,"Oct 17, 2026",,"Windham, CT",,"26.2M, 13.1M, 10K trail run, 26.2M relay",,,,,,,,
+568,Tecumseh Trail Challenge,,"Oct 17, 2026",,"Nashville, IN",,"50K, 26.2M, 13.1M, 8M trail run, 50K relay",,,,,,,,
+569,The Peak,,"Oct 17, 2026",,"Julian, CA",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+570,Von Trapp Mountain Marathon,,"Oct 17, 2026",,"Stowe, VT",,"26.2M, 13.1M trail run",,,,,,,,
+571,Atlantic City Marathon,,"Oct 18, 2026",,"Atlantic City, NJ",,"26.2M, 13.1M run",,,,,,,,
+572,Baystate Marathon,,"Oct 18, 2026",,"Lowell, MA",,"26.2M, 13.1M run, 13.1M relay",,,,,,,,
+573,Buzz Sawyer Western Maryland Marathon,,"Oct 18, 2026",,"Hancock, MD",,"26.2M, 13.1M, 10K run",,,,,,,,
+574,Cape Fear Marathon and Half,,"Oct 18, 2026",,"Bald Head Island, NC",,"26.2M, 13.1M run",,,,,,,,
+575,Champlain Islands Marathon,,"Oct 18, 2026",,"South Hero, VT",,"26.2M, 13.1M run",,,,,,,,
+576,Columbia Gorge Marathon and Half,,"Oct 18, 2026",,"Hood River, OR",,"26.2M, 13.1M run",,,,,,,,
+577,Columbus Marathon,,"Oct 18, 2026",,"Columbus, OH",,"26.2M, 13.1M run",,,,,,,,
+578,Detroit Free Press Marathon,,"Oct 18, 2026",,"Detroit, MI",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+579,Duke City Marathon,,"Oct 18, 2026",,"Albuquerque, NM",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+580,Grand Rapids Marathon,,"Oct 18, 2026",,"Grand Rapids, MI",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+581,Great New York State Marathon Weekend,,"Oct 18, 2026",,"Syracuse, NY",,"26.2M, 13.1M run",,,,,,,,
+582,IMT Des Moines Marathon,,"Oct 18, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+583,Jeepers Creepers Marathon,,"Oct 18, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+584,Lake Tahoe Marathon Weekend,,"Oct 18, 2026",,"South Lake Tahoe, CA",,"72M, 26.2M, 16.4M, 13.1M, 10K, 5K run, 26.2M relay, kids run",,,,,,,,
+585,Micro: Breaking 4,,"Oct 18, 2026",,"Walker, MI",,26.2M run,,,,,,,,
+586,Mount Desert Island Marathon,,"Oct 18, 2026",,"Bar Harbor, ME",,"26.2M, 13.1M run, 26.2M relay, kids run",,,,,,,,
+587,Muleskinner,,"Oct 18, 2025",,"Upper Black Eddy, PA",,"50M, 50K, 26.2M trail run",,,,,,,,
+588,Mystery Mountain Marathon,,"Oct 18, 2026",,"Chatsworth, GA",,"26.2M, 12M trail run",,,,,,,,
+589,Suffolk County Marathon,,"Oct 18, 2026",,"Bay Shore, NY",,"26.2M, 13.1M, 10K run",,,,,,,,
+590,Wade Mountain Marathon,,"Oct 18, 2026",,"Huntsville, AL",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+591,Canyonlands Ultra,,"Oct 24, 2026",,"Moab, UT",,"100K, 50M, 50K, 26.2M, 13.1M, 15K trail run",,,,,,,,
+592,Emerald Isle Marathon,,"Oct 24, 2026",,"Emerald Isle, NC",,"26.2M, 13.1M, 5K run",,,,,,,,
+593,Fields of Gold,,"Oct 24, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 1H, 5K trail run",,,,,,,,
+594,Grand Canyon Trail Marathon,,"Oct 24, 2026",,"Grand Canyon Village, AZ",,"26.2M, 13.1M, 5K trail run",,,,,,,,
+595,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Charlotte, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+596,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Colonial Heights, VA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+597,"Haunted 5K, 10K, 13.1 and 26.2",,"Oct 24, 2026",,"Augusta, GA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+598,"Haunted 5K, 10K, 13.1 & 26.2",,"Oct 24, 2026",,"Boone, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+599,"Haunted 5K, 10K, 13.1, and 26.2",,"Oct 24, 2026",,"Lansing, MI",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+600,Justice Run,,"Oct 24, 2026",,"Fort Worth, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+601,Kansas Rails-to-Trails Extravaganza,,"Oct 24, 2026",,"Ottawa, KS",,"100M, 100K, 50M, 50K, 26.2M, 13.1M trail run",,,,,,,,
+602,M2M - Marathon 2 Marathon,,"Oct 24, 2026",,"Marathon, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+603,Napa Wine Country Marathon,,"Oct 24, 2026",,"Calistoga, CA",,"26.2M, 13.1M, 10K run",,,,,,,,
+604,Sammamish Marathon,,"Oct 24, 2026",,"Sammamish, WA",,26.2M run,,,,,,,,
+605,Screaming Pumpkin,,"Oct 24, 2026",,"Peoria, IL",,"26.2M, 13.1M, 6.6M, 2M run, 26.2M relay",,,,,,,,
+606,Show Me Your Free State Marathon and Ultra,,"Oct 24, 2026",,"Saint Joseph, MO",,"100M, 50M, 50K, 26.2M, 13.1M run",,,,,,,,
+607,Spinx Run Fest,,"Oct 24, 2026",,"Greenville, SC",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+608,Trail Run at Sly Park,,"Oct 24, 2026",,"Pollock Pines, CA",,"50K, 26.2M, 18M, 13.1M, 8.5M, 10K, 5K trail run",,,,,,,,
+609,Triple Lakes Trail Race,,"Oct 24, 2026",,"Greensboro, NC",,"40M, 26.2M, 13.1M trail run, 40M, 26.2M relay",,,,,,,,
+610,7 Bridges Marathon,,"Oct 25, 2026",,"Chattanooga, TN",,"26.2M, 13.1M, 5K, 1K run",,,,,,,,
+611,Crown Point Half and Marathon Relay,,"Oct 25, 2026",,"San Diego, CA",,"26.2M, 13.1M, 8K, 5K run, 26.2M, 13.1M relay",,,,,,,,
+612,Day of the Dead Series,,"Oct 25, 2025",,"Las Cruces, NM",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+613,Marine Corps Marathon,,"Oct 25, 2026",,"Arlington, VA",,"50K, 26.2M, 10K run, kids run",,,,,,,,
+614,Ocean State Rhode Races,,"Oct 25, 2026",,"Narragansett, RI",,"26.2M, 13.1M, 5K run",,,,,,,,
+615,overGRound marathon/relay,,"Oct 25, 2026",,"Grand Rapids, MI",,26.2M run,,,,,,,,
+616,Pinkathon Challenge for Breast Cancer,,"Oct 25, 2025",,"San Francisco, CA",,"50K, 26.2M, 13.1M, 10M, 10K, 5K run",,,,,,,,
+617,RDC Marathon,,"Oct 25, 2026",,"Durham, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+618,Run Inside the Wire 10K and Full Marathon,,"Oct 25, 2025",,"Grafton, OH",,"26.2M, 10K run",,,,,,,,
+619,Run With Scissors,,"Oct 25, 2026",,"Hinckley, OH",,"52.4M, 26.2M, 13.1M trail run",,,,,,,,
+620,Santa Cruz Marathon,,"Oct 25, 2026",,"Santa Cruz, CA",,"26.2M, 13.1M, 5K run",,,,,,,,
+621,Silver Comet Races,,"Oct 25, 2025",,"Mableton, GA",,"26.2M, 13.1M, 10K run",,,,,,,,
+622,The Haunted Forest Marathon,,"Oct 25, 2026",,"Canal Fulton, OH",,"26.2M, 13.1M, 5K run",,,,,,,,
+623,Trail of Terror,,"Oct 25, 2025",,"Las Vegas, NV",,"6H, 50K, 26.2M, 4H, 13.1M, 10K, 5K trail run, kids run",,,,,,,,
+624,Tri-Cities Marathon,,"Oct 25, 2026",,"Richland, WA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+625,Day of the Dead Series,,"Oct 26, 2025",,"Las Cruces, NM",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+626,"Fall Freakin Fun Run (Marathon, Half Marathon & 50K)",,"Oct 26, 2025",,"Kirkland, WA",,"50K, 26.2M, 13.1M run",,,,,,,,
+627,Historic Drawbridge Running Festival,,"Oct 31, 2026",,"Saint Michaels, MD",,"26.2M, 13.1M, 5K run",,,,,,,,
+628,"Medal Madness 5K, 10K, 13.1M and 26.2M",,"Oct 31, 2026",,"Harrisburg, PA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+629,"Medal Madness 5K, 10K, 13.1M and 26.2M",,"Oct 31, 2026",,"Bettendorf, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+630,Other NYC Marathon Rockaway Ocean Marathon,,"Oct 31, 2026",,"Far Rockaway, NY",,26.2M run,,,,,,,,
+631,ZombieRunner Halloween,,"Oct 31, 2026",,"San Jose, CA",,"26.2M, 13.1M, 10K, 5K trail run, kids run",,,,,,,,
+632,Albuquerque Running Fiesta,,"Nov 1, 2026",,"Albuquerque, NM",,"26.2M, 13.1M, 5K run",,,,,,,,
+633,Almaden Hills Trail Run,,"Nov 1, 2025",,"San Jose, CA",,"50K, 26.2M, 30K, 13.1M, 8M, 10K, 5K trail run",,,,,,,,
+634,Barbecue Bash Quarters,,"Nov 1, 2026",,"Spencerport, NY",,"26.2M, 19.7M, 13.1M, 6.6M run",,,,,,,,
+635,Bass Pro Shops Conservation Marathon,,"Nov 1, 2026",,"Springfield, MO",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+636,bg26.2 & half marathon,,"Nov 1, 2026",,"Bowling Green, KY",,"26.2M, 13.1M, 6K run",,,,,,,,
+637,City of Oaks Marathon,,"Nov 1, 2026",,"Raleigh, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+638,Fall Back Blast,,"Nov 1, 2025",,"Eau Claire, WI",,"50K, 26.2M, 25K, 12.5K, 5K trail run, 50K relay",,,,,,,,
+639,Griffith Park Trail Run - Fall Edition,,"Nov 1, 2025",,"Los Angeles, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run",,,,,,,,
+640,In Unity We Run Marathon and Half Marathon,,"Nov 1, 2025",,"Kent, WA",,"26.2M, 13.1M run",,,,,,,,
+641,Louisville Marathon,,"Nov 1, 2026",,"Louisville, KY",,"26.2M, 13.1M, 10K run",,,,,,,,
+642,Marshall University Marathon,,"Nov 1, 2026",,"Huntington, WV",,"26.2M, 13.1M, 5K run",,,,,,,,
+643,New York City Marathon,,"Nov 1, 2026",,"New York, NY",,26.2M run,,,,,,,,
+644,Rim Rock Marathon and Half Marathon,,"Nov 1, 2026",,"Fruita, CO",,"26.2M, 13.1M run",,,,,,,,
+645,Sundown Rundown - Fifth Street Cross Edition,,"Nov 1, 2025",,"Emmaus, PA",,26.2M run,,,,,,,,
+646,Two Cities Marathon,,"Nov 1, 2026",,"Fresno, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+647,Veterans Marathon,,"Nov 1, 2026",,"Blairsville, PA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+648,We Got Your Six Marathon,,"Nov 1, 2026",,"White Plains, MD",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+649,Harvest Marathon Relay,,"Nov 2, 2025",,"Houston, TX",,26.2M relay,,,,,,,,
+650,Bears Ears Marathon and Half,,"Nov 7, 2026",,"Blanding, UT",,"26.2M, 13.1M run",,,,,,,,
+651,Bobcat Trail Marathon,,"Nov 7, 2026",,"Glouster, OH",,"26.2M, 13.1M trail run",,,,,,,,
+652,Chessie Trail Marathon,,"Nov 7, 2026",,"Lexington, VA",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+653,"Gobbler 5K, 10K, 13,1M & 26.2M",,"Nov 7, 2026",,"Beavercreek, OH",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+654,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 7, 2026",,"Williamsburg, VA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+655,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 7, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+656,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 7, 2026",,"Naples, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+657,Goblin Valley Trail Runs,,"Nov 7, 2026",,"Green River, UT",,"50K, 26.2M, 13.1M, 10K, 5K, 1M trail run",,,,,,,,
+658,Grand Ridge Trail Runs,,"Nov 7, 2026",,"Issaquah, WA",,"50K, 26.2M, 13.1M, 5M trail run, kids run",,,,,,,,
+659,Griffith Park Trail Races,,????,,"Los Angeles, CA",,"50K, 26.2M, 30K, 13.1M, 10K trail run",,,,,,,,
+660,Indianapolis Monumental Marathon,,"Nov 7, 2026",,"Indianapolis, IN",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+661,Lake Chabot,,"Nov 7, 2026",,"Castro Valley, CA",,"50K, 26.2M, 30K, 13.1M, 8K trail run, kids run",,,,,,,,
+662,Mid-South Races for Hope,,"Nov 7, 2026",,"Wynne, AR",,"26.2M, 13.1M, 5K run",,,,,,,,
+663,Moab Trail Marathon,,"Nov 7, 2026",,"Moab, UT",,"26.2M, 13.1M, 10K trail run, kids run",,,,,,,,
+664,Natchez Trace Trail Run,,"Nov 7, 2026",,"Franklin, TN",,"50M, 26.2M, 13.1M trail run",,,,,,,,
+665,"Next Loop Endurance Series - Pinnacle Mountain, AR November",,"Nov 7, 2026",,"Roland, AR",,"50K, 26.2M, 10K, 5K trail run",,,,,,,,
+666,Pocantico Hills Races,,"Nov 7, 2026",,"Sleepy Hollow, NY",,"26.2M, 13.1M trail run",,,,,,,,
+667,Ponderosa Polar Challenge,,"Nov 7, 2026",,"Orderville, UT",,"150M, 24H, 100M, 12H, 100K, 50M, 50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+668,REVEL Big Bear,,"Nov 7, 2026",,"Big Bear Lake, CA",,"26.2M, 13.1M run",,,,,,,,
+669,Saddleback Marathon,,"Nov 7, 2026",,"Silverado, CA",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+670,Salina Crossroads Marathon,,"Nov 7, 2026",,"Salina, KS",,"26.2M, 13.1M, 5K run, 26.2M relay, kids run",,,,,,,,
+671,Salmagundi Trail Race,,"Nov 7, 2026",,"Dripping Springs, TX",,"51K, 26.2M, 13.1M, 12K, 5K trail run",,,,,,,,
+672,Springfield Marathon,,"Nov 7, 2026",,"New Berlin, IL",,"26.2M run, 26.2M relay",,,,,,,,
+673,TARC Stone Cat Trail Festival,,"Nov 7, 2026",,"Ipswich, MA",,"100K, 50M, 26.2M, 13.1M, 10K trail run",,,,,,,,
+674,Fort Worth Marathon,,"Nov 8, 2026",,"Fort Worth, TX",,"26.2M, 20M, 13.1M run",,,,,,,,
+675,Garmin Marathon Tucson,,"Nov 8, 2026",,"Tucson, AZ",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+676,Harrisburg Marathon,,"Nov 8, 2026",,"Harrisburg, PA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+677,Hill Country Trivium Road Race,,"Nov 8, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+678,Lithia Loop Trail Marathon,,"Nov 8, 2025",,"Ashland, OR",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+679,Manchester City Marathon,,"Nov 8, 2026",,"Manchester, NH",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+680,MO' Cowbell Marathon,,"Nov 8, 2026",,"Saint Charles, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+681,Outer Banks Marathon,,"Nov 8, 2026",,"Manteo, NC",,"26.2M, 13.1M run",,,,,,,,
+682,Phoenix 10K and Marathon,,"Nov 8, 2026",,"Phoenix, AZ",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+683,"Rock CF Thumb Coast Marathon, Half Marathon & 5K",,"Nov 8, 2026",,"Port Austin, MI",,"26.2M, 13.1M, 5K run",,,,,,,,
+684,Roxbury Marathon,,"Nov 8, 2025",,"Roxbury, CT",,"50K, 26.2M, 13.1M run",,,,,,,,
+685,Southwest Series - Day 1 - NM,,"Nov 8, 2026",,"Farmington, NM",,"26.2M, 13.1M, 5K run",,,,,,,,
+686,Southwest Series - Day 2 - CO,,"Nov 9, 2026",,"Durango, CO",,"26.2M, 13.1M, 5K run",,,,,,,,
+687,Southwest Series - Day 3 - UT,,"Nov 10, 2026",,"Bluff, UT",,"26.2M, 13.1M, 5K run",,,,,,,,
+688,Southwest Series - Day 4 - AZ,,"Nov 11, 2026",,"Flagstaff, AZ",,"26.2M, 13.1M, 5K run",,,,,,,,
+689,Southwest Series - Day 5 - NV,,"Nov 12, 2026",,"Laughlin, NV",,"26.2M, 13.1M, 5K run",,,,,,,,
+690,Southwest Series - Day 6 - CA,,"Nov 13, 2026",,"Nipton, CA",,"26.2M, 13.1M, 5K run",,,,,,,,
+691,Central Florida Legends Marathon,,"Nov 14, 2026",,"DeBary, FL",,"26.2M, 13.1M, 5K run",,,,,,,,
+692,Charlotte Marathon,,"Nov 14, 2026",,"Charlotte, NC",,"26.2M, 13.1M, 5K run",,,,,,,,
+693,Chickamauga Battlefield Marathon,,"Nov 14, 2026",,"Fort Oglethorpe, GA",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+694,"Gobbler 5K, 10K, 13.1M, and 26.2M",,"Nov 14, 2026",,"Fort Pierce, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+695,"Gobbler 5K, 10K, 13.1, & 26.2",,"Nov 14, 2026",,"Royal Palm Beach, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+696,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Largo, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+697,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Concord, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+698,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Little Rock, AR",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+699,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 14, 2026",,"Des Moines, IA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+700,New Orleans Marathon,,"Nov 14, 2026",,"New Orleans, LA",,"26.2M, 13.1M, 5K run, 26.2M relay",,,,,,,,
+701,Ocean City Running Festival,,"Nov 14, 2026",,"Ocean City, MD",,"26.2M, 13.1M, 8K, 5K run",,,,,,,,
+702,Richmond Marathon,,"Nov 14, 2026",,"Richmond, VA",,"26.2M, 13.1M, 8K run",,,,,,,,
+703,Rivers & Rails Marathon,,"Nov 14, 2026",,"Brunswick, MD",,"26.2M, 13.1M, 5K run",,,,,,,,
+704,Roxbury Fall Classic,,"Nov 14, 2026",,"Roxbury, CT",,"50K, 26.2M, 13.1M run",,,,,,,,
+705,RYR Endurance Race Weekend,,"Nov 14, 2026",,"Owensboro, KY",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+706,Veterans Marathon and Half Marathon,,"Nov 14, 2026",,"Columbia City, IN",,"26.2M, 13.1M run",,,,,,,,
+707,Yeti Endurance Weekend,,"Nov 14, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+708,ZombieRunner Quarry Lakes Run,,"Nov 14, 2026",,"Fremont, CA",,"26.2M, 30K, 13.1M, 10K, 5K trail run",,,,,,,,
+709,Falcon Crest Winter Trail Challenge,,"Nov 15, 2025",,"El Dorado Hills, CA",,"26.2M, 30K, 13.1M, 15K, 10K, 5K trail run",,,,,,,,
+710,Madison Marathon,,"Nov 15, 2026",,"Madison, WI",,"26.2M, 13.1M, 10K run",,,,,,,,
+711,RYR Endurance Race Weekend,,"Nov 15, 2026",,"Owensboro, KY",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+712,Santa Clarita Marathon,,"Nov 15, 2026",,"Santa Clarita, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+713,St. Luke's D&L RaceFest,,"Nov 15, 2026",,"Allentown, PA",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+714,Tarrywile Half Marathon,,"Nov 15, 2026",,"Danbury, CT",,"26.2M, 13.1M, 10K trail run",,,,,,,,
+715,Yeti Endurance Weekend,,"Nov 15, 2026",,"Kansas City, MO",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+716,Laredo Marathon,,"Nov 16, 2025",,"Laredo, TX",,"26.2M, 13.1M run",,,,,,,,
+717,Fire Fest Ultra,,"Nov 21, 2026",,"Logandale, NV",,"100M, 100K, 50M, 50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+718,Honoring Our Heroes Marathon,,"Nov 21, 2026",,"Salem, MO",,"26.2M, 13.1M, 10K, 5K run, 26.2M relay",,,,,,,,
+719,Monument Valley Veterans Marathon,,"Nov 21, 2026",,"Monument Valley, UT",,"26.2M, 13.1M, 4M trail run",,,,,,,,
+720,"Pie Gobbler 5K, 10K, 13.1, and 26.2",,"Nov 21, 2026",,"Williamsburg, VA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+721,Shiner Beer Run,,"Nov 21, 2026",,"Shiner, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+722,White River Marathon for Kenya,,"Nov 21, 2026",,"Cotter, AR",,"26.2M, 13.1M, 5K run",,,,,,,,
+723,Fire Fest Ultra,,"Nov 22, 2026",,"Logandale, NV",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+724,Gobbler Grind,,"Nov 22, 2026",,"Overland Park, KS",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+725,Harpeth Hills Flying Monkey Marathon,,"Nov 22, 2026",,"Nashville, TN",,26.2M run,,,,,,,,
+726,"Log Jammer Marathon, Half Marathon & 5K",,"Nov 22, 2026",,"Shreveport, LA",,"26.2M, 13.1M, 5K run, 13.1M relay",,,,,,,,
+727,Philadelphia Marathon Weekend,,"Nov 22, 2026",,"Philadelphia, PA",,26.2M run,,,,,,,,
+728,Space Coast Marathon,,"Nov 22, 2026",,"Cocoa, FL",,"26.2M, 13.1M run",,,,,,,,
+729,St. Louis Track Club Marathon Relay,,"Nov 22, 2026",,"Saint Louis, MO",,"26.2M run, 26.2M relay",,,,,,,,
+730,Williams Route 66 Marathon Weekend,,"Nov 22, 2026",,"Tulsa, OK",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+731,National Turkey Trot,,"Nov 26, 2026",,"Fort Lauderdale, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+732,The Texas Quad,,"Nov 26, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+733,The Texas Quad,,"Nov 27, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+734,Wattle Waddle Marathon and Half Marathon,,"Nov 27, 2025",,"Kent, WA",,"26.2M, 13.1M run",,,,,,,,
+735,Colorado River Run,,"Nov 28, 2026",,"Marble Falls, TX",,"50K, 26.2M, 13.1M, 10K, 5K trail run",,,,,,,,
+736,Fiery Gizzard Run,,"Nov 28, 2026",,"Foster Falls State Park, TN",,"26.2M, 13.1M trail run",,,,,,,,
+737,Fifth Street Cross - Black Friday 100,,"Nov 28, 2025",,"Emmaus, PA",,"duathlon, 50K, 26.2M, 13.1M run",,,,,,,,
+738,Gobbler 5K and 10K 13.1 and 26.2,,"Nov 28, 2026",,"Boone, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+739,"Gobbler 5K, 10K, 13.1M and 26.2M",,"Nov 28, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+740,"Gobbler 5K, 10K, 13.1 and 26.2",,"Nov 28, 2026",,"Augusta, GA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+741,"Gobbler 5K, 10K, 13.1 & 26.2",,"Nov 28, 2026",,"Homestead, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+742,Grateful Runners Marathon and Half Marathon,,"Nov 28, 2025",,"Bothell, WA",,"26.2M, 13.1M run",,,,,,,,
+743,NCR Marathon,,"Nov 28, 2026",,"Sparks, MD",,"26.2M, 13.1M run",,,,,,,,
+744,Seattle Ghost Marathon,,"Nov 28, 2026",,"Seattle, WA",,"50K, 26.2M, 13.1M run",,,,,,,,
+745,Stennis Space Center Marathon,,"Nov 28, 2026",,"John C Stennis Space Center, MS",,"26.2M, 13.1M, 5K run",,,,,,,,
+746,The Texas Quad,,"Nov 28, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+747,Seattle Marathon,,"Nov 29, 2026",,"Seattle, WA",,"26.2M, 13.1M run",,,,,,,,
+748,The Texas Quad,,"Nov 29, 2026",,"Dallas, TX",,"26.2M, 13.1M run",,,,,,,,
+749,World AIDS Marathon,,"Dec 1, 2026",,"Queens, NY",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+750,Four Corners Quad Keyah,,"Dec 3, 2026",,"Four Corners Monument, AZ",,"26.2M, 13.1M run",,,,,,,,
+751,Four Corners Quad Keyah,,"Dec 4, 2026",,"Four Corners Monument, UT",,"26.2M, 13.1M run",,,,,,,,
+752,3 Bridges Marathon,,"Dec 5, 2026",,"Little Rock, AR",,26.2M run,,,,,,,,
+753,Amicalola Falls Marathon,,"Dec 5, 2026",,"Dawsonville, GA",,"26.2M, 13.1M trail run",,,,,,,,
+754,Brazos Bend 100,,"Dec 5, 2026",,"Needville, TX",,"100M, 100K, 26.2M, 13.1M trail run, kids run",,,,,,,,
+755,Calero Trail Run,,"Dec 5, 2026",,"San Jose, CA",,"50K, 26.2M, 25K, 13.1M, 15K, 10K, 5K trail run",,,,,,,,
+756,Crooked Creek Ultra Trail Race,,"Dec 5, 2026",,"Shepherdsville, KY",,"100M, 50M, 26.2M, 13.1M, 5K trail run",,,,,,,,
+757,Death Valley Trail Marathon,,"Dec 5, 2026",,"Beatty, NV",,"26.2M, 13.1M trail run",,,,,,,,
+758,Four Corners Quad Keyah,,"Dec 5, 2026",,"Four Corners Monument, CO",,"26.2M, 13.1M, 5K, 2M run",,,,,,,,
+759,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Naples, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+760,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Ocala, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+761,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 5, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+762,Millinocket Marathon,,"Dec 5, 2026",,"Millinocket, ME",,"26.2M, 13.1M run",,,,,,,,
+763,Mosaic Trail Race,,"Dec 5, 2026",,"Liberty Hill, TX",,"50K, 26.2M, 13.1M, 15K, 10K, 5K, 2M, 1M trail run",,,,,,,,
+764,Panama City Beach Marathon,,"Dec 5, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 5K run, kids run",,,,,,,,
+765,Rehoboth Beach Seashore Marathon,,"Dec 5, 2026",,"Rehoboth, DE",,"26.2M, 13.1M run",,,,,,,,
+766,St. Jude Memphis Marathon Weekend,,"Dec 5, 2026",,"Memphis, TN",,"26.2M, 13.1M, 10K, 5K run, kids run",,,,,,,,
+767,Bound for Boston Marathon & Half Marathon - Sarasota,,"Dec 6, 2026",,"Sarasota, FL",,"26.2M, 13.1M run",,,,,,,,
+768,California International Marathon,,"Dec 6, 2026",,"Sacramento, CA",,"26.2M, 2.6M run, 26.2M relay",,,,,,,,
+769,Crooked Creek Ultra Trail Race,,"Dec 6, 2026",,"Shepherdsville, KY",,"26.2M, 13.1M, 5K trail run",,,,,,,,
+770,Dismal Swamp,,"Dec 6, 2026",,"Chesapeake, VA",,"50K, 26.2M, 13.1M run, 50K relay",,,,,,,,
+771,EOD Warrior Holiday Dash,,"Dec 6, 2026",,"Washington, DC",,"26.2M, 13.1M, 5K trail run",,,,,,,,
+772,Four Corners Quad Keyah,,"Dec 6, 2026",,"Four Corners Monument, NM",,"26.2M, 13.1M run",,,,,,,,
+773,Hoover Dam Marathon,,"Dec 6, 2025",,"Boulder City, NV",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+774,LoVit Trail Marathon,,"Dec 6, 2025",,"Mount Ida, AR",,26.2M trail run,,,,,,,,
+775,Queens Marathon,,"Dec 6, 2026",,"Queens, NY",,"26.2M, 13.1M run",,,,,,,,
+776,San Antonio Marathon,,"Dec 6, 2026",,"San Antonio, TX",,"26.2M, 13.1M run",,,,,,,,
+777,Topo Trail Marathon,,"Dec 6, 2026",,"East Fork State Park, OH",,"26.2M, 13.1M, 6.5M trail run",,,,,,,,
+778,Jersey City Hillers 'Fatass' Marathon and Half Marathon Course Challenges,,"Dec 7, 2025",,"Jersey City, NJ",,"26.2M, 13.1M run",,,,,,,,
+779,RunnersWorld Tulsa Half and Half,,"Dec 7, 2025",,"Tulsa, OK",,"26.2M, 13.1M run, 13.1M trail run",,,,,,,,
+780,South Texas International Marathon,,"Dec 7, 2025",,"Mercedes, TX",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+781,Beast of the East 100,,"Dec 12, 2026",,"Kings Mountain, NC",,"100M, 100K, 26.2M trail run",,,,,,,,
+782,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 12, 2026",,"Royal Palm Beach, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+783,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 12, 2026",,"Concord, NC",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+784,Ignite Trail Marathon,,"Dec 12, 2026",,"Albion, IN",,"26.2M, 13.1M trail run",,,,,,,,
+785,Kiawah Island Marathon,,"Dec 12, 2026",,"Kiawah Island, SC",,"26.2M, 13.1M run",,,,,,,,
+786,Phoenix Marathon,,"Dec 12, 2026",,"Phoenix, AZ",,"26.2M, 13.1M, 20K run",,,,,,,,
+787,Pigtails Run,,"Dec 12, 2026",,"Maple Valley, WA",,"50K, 26.2M, 13.1M trail run",,,,,,,,
+788,Positive Vector Marathon and Half Marathon,,"Dec 12, 2026",,"Bloomer, WI",,"26.2M, 13.1M run",,,,,,,,
+789,The Marathon Project,,"Dec 12, 2026",,"Chandler, AZ",,"26.2M, 5K run",,,,,,,,
+790,BCS College Station Marathon,,"Dec 13, 2026",,"College Station, TX",,"26.2M, 13.1M run",,,,,,,,
+791,Brownsville Chief of Police Marathon,,"Dec 13, 2026",,"Brownsville, TX",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+792,Dallas Marathon Weekend,,"Dec 13, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run, 26.2M, 13.1M relay",,,,,,,,
+793,Honolulu Marathon,,"Dec 13, 2026",,"Honolulu, HI",,"26.2M, 10K run",,,,,,,,
+794,Jacksonville Marathon,,"Dec 13, 2025",,"Jacksonville, FL",,"26.2M, 13.1M, 5K run",,,,,,,,
+795,Mississippi Gulf Coast Marathon Weekend,,"Dec 13, 2026",,"Biloxi, MS",,"26.2M, 13.1M run",,,,,,,,
+796,Omaha Costco Marathon,,"Dec 13, 2025",,"Omaha, NE",,26.2M run,,,,,,,,
+797,Palm Beaches Marathon,,"Dec 13, 2026",,"West Palm Beach, FL",,"26.2M, 13.1M run, 26.2M relay",,,,,,,,
+798,Rocket City Marathon,,"Dec 13, 2026",,"Huntsville, AL",,"26.2M, 13.1M run, 26.2M relay, kids run",,,,,,,,
+799,Tallahassee Ultra Distance Classic,,"Dec 13, 2025",,"Wakulla Springs, FL",,"50M, 50K, 26.2M run",,,,,,,,
+800,Tucson Marathon,,"Dec 13, 2026",,"Tucson, AZ",,"50K, 26.2M, 13.1M run, 26.2M relay",,,,,,,,
+801,"Holiday 5K, 10K, 13.1, & 26.2",,"Dec 19, 2026",,"Temple, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+802,"Holiday 5K, 10K, 13.1 & 26.2",,"Dec 19, 2026",,"Ocala, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+803,Irving Frost Marathon,,"Dec 19, 2026",,"Irving, TX",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+804,Longest Night Trail Run,,"Dec 19, 2026",,"Greenville, SC",,"50M, 50K, 26.2M, 13.1M, 10K trail run",,,,,,,,
+805,Texas Double,,"Dec 19, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run",,,,,,,,
+806,Dirty December Trail Run,,"Dec 20, 2026",,"San Diego, CA",,"6H, 26.2M, 13.1M, 10K trail run",,,,,,,,
+807,Hawaii Bird Conservation Marathon,,"Dec 20, 2026",,"Volcano, HI",,26.2M run,,,,,,,,
+808,Hawaii Kai Ultra Run - Kalama Valley,,"Dec 20, 2025",,"Honolulu, HI",,"100M, 100K, 50M, 50K, 26.2M, 30K, 13.1M run",,,,,,,,
+809,Holly Jolly Marathon,,"Dec 20, 2026",,"Camarillo, CA",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+810,Otter Creek Trail Marathon,,"Dec 20, 2025",,"Brandenburg, KY",,"26.2M, 16M, 8M trail run",,,,,,,,
+811,Texas Double,,"Dec 20, 2026",,"Dallas, TX",,"50K, 26.2M, 13.1M run",,,,,,,,
+812,"Holiday 5K, 10K, 13.1, & 26.2",,"Dec 26, 2026",,"Homestead, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+813,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 26, 2026",,"Largo, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+814,"Holiday 5K, 10K, 13.1M and 26.2M",,"Dec 26, 2026",,"Panama City Beach, FL",,"26.2M, 13.1M, 10K, 5K run",,,,,,,,
+815,Across the Years,,"Dec 27, 2026",,"Peoria, AZ",,"240H, 144H, 72H, 48H, 24H, 26.2M run",,,,,,,,
+816,Corpus Christi Marathon,,"Dec 27, 2026",,"Corpus Christi, TX",,"26.2M, 13.1M run",,,,,,,,
+817,Holiday Five,,"Dec 27, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+818,Run for the Ranch,,"Dec 27, 2025",,"Springfield, MO",,"6H, 26.2M, 13.1M, 5K, 1M run, 26.2M relay",,,,,,,,
+819,Across the Years,,"Dec 28, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 26.2M run",,,,,,,,
+820,Holiday Five,,"Dec 28, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+821,Across the Years,,"Dec 29, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 26.2M run",,,,,,,,
+822,Holiday Five,,"Dec 29, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+823,Across the Years,,"Dec 30, 2026",,"Peoria, AZ",,"72H, 48H, 24H, 100M, 26.2M run",,,,,,,,
+824,Holiday Five,,"Dec 30, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+825,Across the Years,,"Dec 31, 2026",,"Peoria, AZ",,"48H, 24H, 12H, 6H, 26.2M run, last man standing",,,,,,,,
+826,Holiday Five,,"Dec 31, 2026",,"Winter Park, FL",,"50K, 26.2M, 13.1M, 10K, 5K run",,,,,,,,
+827,Last Chance Marathon,,"Dec 31, 2026",,"Bellingham, WA",,"26.2M, 13.1M run",,,,,,,,
+828,New Years Double,,"Dec 31, 2026",,"Allen, TX",,"26.2M, 13.1M, 5K run",,,,,,,,
+829,Palm Beach 10k Run,,22 Aug - 23 Aug,,Navi Mumbai,,"5k, 10k",,,,,,,Rs 800,https://registrations.indiarunning.com/palmbeach10krun-23964
+830,THANE MONSOON 15K RUN 2026,,28-Jun,,Thane,,"3K, 5k, 10k, 15K",,,,,,,Rs 501,https://registrations.indiarunning.com/thanemonsoon15krun2026-32515
+831,Mumbai Fitness Run,,31 May - 30 May,,Navi Mumbai,,"3K, 5k",,,,,,,Rs 690,https://registrations.indiarunning.com/mumbai_fitness_run_30063
+832,Mumbai Kids Walkathon,,31-May,,Navi Mumbai,,3K,,,,,,,Rs 690,https://registrations.indiarunning.com/mumbai_kids_walkathon_76813
+,Aamchi Mumbai Marathon,,6 Jun - 7 Jun,,Mumbai,,"5k, 10k, 21.1K",,,,,,,Rs 990,https://registrations.indiarunning.com/aamchimumbaimarathon07062026-78755
+,Kharghar Half Marathon - Run for Education,,07-Jun,,Navi Mumbai,,"3K, 5k, 10k, HM",,,,,,,Rs 695,https://registrations.indiarunning.com/kharghar_half_marathon__run_for_education_49177
+,MS 10K - Edition 5,,21-Jun,,Mumbai,,10k,,,,,,,"Rs 1,199",https://registrations.indiarunning.com/ms10kedition5-42899
+,Mumbai Monsoon Marathon,,4 Jul - 5 Jul,,Mumbai,,"5k, 10k, 21.1K",,,,,,,Rs 990,https://registrations.indiarunning.com/mumbaimonsoonmarathon-62356
+,Mumbai Junior Miler Run Edition 4,,5 Jul - 4 Jul,,Mumbai,,"1.6K, 3K",,,,,,,Rs 699,https://registrations.indiarunning.com/mumbai_junior_miler_run_edition_4_44330
+,Mira Bhayandar Marathon,,12-Jul,,Mumbai,,"5k, 10k, 21.1K",,,,,,,Rs 790,https://registrations.indiarunning.com/mira_bhayandar_marathon_68584
+,Mumbai Green Marathon,,18 Jul - 19 Jul,,Mumbai,,"5k, 10k, 21.1K",,,,,,,Rs  950,https://registrations.indiarunning.com/mumbaigreenmarathon-26126
+,Thane 10KM Run,,19-Jul,,Thane,,"3K, 5k, 10k",,,,,,,Rs 690,https://registrations.indiarunning.com/thane_10km_run_28902
+,Mumbai Half Marathon - Bandra West,,46229,,Mumbai,,"5k, 10k, 21.1K",,,,,,,Rs 950 ,https://registrations.indiarunning.com/mumbaihalfmarathonbandrawest-80110
+,Mumbai Ultra 2026 - The 12 Hour Run,,46249,,Mumbai,,Stadium Run,,,,,,,Rs 1000 ,https://registrations.indiarunning.com/mumbaiultra2026the12hourrun-33434
+,"Saviorthon10k -Run for Nature, Rise as a Savior",,46257,,Mumbai,,"2K, 5k, 10k",,,,,,,Rs 599 ,https://registrations.indiarunning.com/saviorthon10k_run_for_nature_rise_as_a_savior_36214
+,Dosti Thane Half Marathon- 5th Edition,,46362,,Thane,,"1K, 5k, 10k, HM",,,,,,,Rs 600 ,https://registrations.indiarunning.com/dosti_thane_half_marathon_5th_edition_30911
+,Fit Mumbai Walkathon,,31-May,,Navi Mumbai,,"3K, 5k",,,,,,,Rs  690,https://registrations.indiarunning.com/fit_mumbai_walkathon_76973
+,Baramati Power Marathon 2026,,29-Nov,,Baramati Pune,,"5k, 10k, HM, M",,,,,,,Rs  499,https://registrations.indiarunning.com/baramatipowermarathon2026-17158
+,Vrukshathon Half Marathon 2026,,07-Jun,,Pune,,"3K, 5k, 10k, 21.1K",,,,,,,Rs  599,https://registrations.indiarunning.com/vrukshathon_half_marathon_2026_47773
+,Chatrapati Shivaji Maharaj Marathon - Pune,,14-Jun,,Pune,,"5k, 10k, 21.1K",,,,,,,Rs 990,https://registrations.indiarunning.com/chatrapatishivajimaharajmarathonbandra-48241
+,Sinhagad Half Marathon - 4th Edition,,20-Sep,,Pune,,"5k, 10k, 21.1K",,,,,,,Rs 799,https://registrations.indiarunning.com/sinhagad_half_marathon__4th_edition_24610
+,New Balance City Series 2026,,13-Sep,,New Delhi,,"5k, 10k",,,,,,,Rs 999,https://registrations.indiarunning.com/newbalancecityseries-18112
+,Kargil Vijay Diwas Half Marathon 5th Edition,,26-Jul,,New Delhi,,"5k, 10k, 21.1K",,,,,,,"Rs  1,200",https://registrations.indiarunning.com/kargil_vijay_diwas_half_marathon_5th_edition_67198
+,8th Edition Dwarka Half Marathon -2026,,02-Aug,,Delhi,,"3K, 5k, 10k, HM",,,,,,,"Rs 1,300",https://registrations.indiarunning.com/8th_edition_dwarka_half_marathon_2026_21331
+,DWARKA 10K RUN 2.0,,30-Aug,,Delhi,,"3K, 5k, 10k",,,,,,,Rs  449,https://registrations.indiarunning.com/dwarka10krun2025-61329
+,Winter Delhi Half Marathon 2026,,01-Nov,,Delhi,,"2K, 5k, 10k, 21.1K",,,,,,,Rs  480,https://registrations.indiarunning.com/winter_delhi_half_marathon_2025_25337
+,Wesness Run2zumba Delhi 2026,,07-Jun,,New Delhi,,2K,,,,,,,Rs 499,https://registrations.indiarunning.com/wesnessrun2zumbadelhi2026-40880
+,Bhaag Meri Jaan - Dwarka Edition,,12-Jul,,Delhi,,"Custom, 5k, 10k",,,,,,,Rs 650,https://registrations.indiarunning.com/bhaag_meri_jaan_31127
+,DELHI FREEDOM HALF MARATHON,,09-Aug,,New Delhi,,"2K, 5k, 10k, 21.1K",,,,,,,Rs  599,https://registrations.indiarunning.com/delhi_freedom_half_marathon_69330
+,YOUTH FI? T HALF MARATHON,,20-Sep,,New Delhi,,"3K, 5k, 10k, 21.1K",,,,,,,Rs 400,https://registrations.indiarunning.com/youth_fi? t_half_marathon_43484
+,KivoIndia Runway Marathon Dwarka 2026,,27-Sep,,Delhi,,"3K, 5k, 10k",,,,,,,Rs  599,https://registrations.indiarunning.com/kivoindia_runway_marathon_dwarka_2026_37668
+,"Wesness Women's 5k Fun Run, Bengaluru 2026",,31-May,,Bengaluru,,5K,,,,,,,Rs  895,https://registrations.indiarunning.com/wesnesswomens5kfunrunbengaluru2026-36321
+,"Run and Rave at Bellandur Social, Redbull joining",,31-May,,Bengaluru,,"2.5K, 5K",,,,,,,Rs  399,https://registrations.indiarunning.com/run_and_rave_with_pacex_and_cadance_run_club_41913
+,Persistence Run,,07-Jun,,Bengaluru,,"1.6K, 3K, 7K, 10K",,,,,,,Rs  399,https://registrations.indiarunning.com/persistence_run_32478
+,Wesness Run2zumba Bengaluru 2026,,14-Jun,,Bengaluru,,2K,,,,,,,Rs  499,https://registrations.indiarunning.com/wesnessrun2zumbabengaluru2026-44799
+,Green BLR 2.0,,16-Aug,,Bengaluru,,"3K, 5K, 10K",,,,,,,Rs  499,https://registrations.indiarunning.com/green_blr_20_20592
+,NAMMA RUN BENGALURU - 2026,,11-Oct,,Bengaluru,,"1K, 2K, 3K, 5K",,,,,,,Rs 99,https://registrations.indiarunning.com/namma_run_bengaluru__south_edition_51834
+,LITTLE CHAMPS KIDS RUN 2026,,31-May,,Chennai,,CUSTOM,,,,,,,Rs 569,https://registrations.indiarunning.com/little_champs_kids_run_2026_64794
+,Pephands Run For Life - 3K & 5K MARATHON,,14-Jun,,Chennai,,"3K, 5K",,,,,,,Rs 399,https://registrations.indiarunning.com/pephands_run_for_life__3k__5k_marathon_44997
+,A Run of Respect. A Race of Love Father's Day Marathon 2026,,21-Jun,,Chennai,,"1K, 3K, 5K, 10K",,,,,,,Rs  499,https://registrations.indiarunning.com/a_run_of_respect_a_race_of_love__fathers_day_marathon_2026_42214
+,Azuraps TN Marathon 2026 - 5th Edition - Stride for Women Safety,,28-Jun,,Chennai,,CUSTOM,,,,,,,Rs 599,https://registrations.indiarunning.com/azuraps_tn_marathon_2026__5th_edition__stride_for_women_safety_22942
+,KIDS & JUNIOR ATHLETIC MEET 2026,,04-Jul,,Chennai,,RUNNING,,,,,,,Rs  500,https://registrations.indiarunning.com/kids__junior_athletic_meet_2026_37625
+,NAMMA CHENNAI JUNIORTHON 4TH EDITION,,12-Jul,,Chennai,,STADIUM RUN,,,,,,,Rs  599,https://registrations.indiarunning.com/namma_chennai_juniorthon_4th_edition_23083
+,CHENNAI KIDATHON 2026,,02-Aug,,Chennai,,RUNNING,,,,,,,Rs  550,https://registrations.indiarunning.com/chennai_kidathon_2026_36045
+,NAMMA BESSY MILE RUN,,09-Aug,,Chennai,,"3K, 5K, 10K",,,,,,,Rs  600,https://registrations.indiarunning.com/namma_besy_run_33659
+,NAMMA RUN CHENNAI - 2026,,27-Sep,,Chennai,,"1K, 2K, 3K, 5K, 10k",,,,,,,Rs  99,https://registrations.indiarunning.com/namma_run_chennai__south_edition_2026_16612
+,Yoga Day Run at Decathlon Kukatpally,,21-Jun,,Hyderabad,,"3K, 5K",,,,,,,Rs  299,https://registrations.indiarunning.com/yoga_day_run_at_decathlon_kukatpally_19444
+,Women Empowerment -Run For Fit,,28-Jun,,Hyderabad,,"3K, 5K, 10K",,,,,,,Rs 539,https://registrations.indiarunning.com/women_empowerment_run_for_fit_28924
+,NATIONAL FRIENDSHIP DAY RUN - HYDERABAD 2026,,02-Aug,,Hyderabad,,"3K, 5K, 10K",,,,,,,Rs  649,https://registrations.indiarunning.com/national_friendship_day_run__hyderabad_2026_19496
+,MANA RUN HYDERABAD - 2026,,16-Aug,,Hyderabad,,"1K, 2K, 3K, 5K, 10K",,,,,,,Rs  99,https://registrations.indiarunning.com/mana_run_hyderabad__south_edition_31608
+,Cardiac Rehab Run,,13-Sep,,Hyderabad,,"CUSTOM, 10K, 16K, 21.1K",,,,,,,Rs  699,https://registrations.indiarunning.com/cardiac_rehab_run_18272
+,Drugs Free India 5 km Run,,19-Jul,,Indore,,Running,,,,,,,Rs  250,https://registrations.indiarunning.com/drugs_free_india_5_km_run_40688
+,Janapav Hill 5KM Run,,01-Nov,,Indore,,Running,,,,,,,Rs  250,https://registrations.indiarunning.com/janapav_hill_5km_run_31848
+,Clean City Indore 5km Run 2.0,,29-Mar,,Indore,,Running,,,,,,,Rs  250 ,https://registrations.indiarunning.com/clean_city_indore_5km_run_20_44204

@@ -13,6 +13,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const CSV_PATH = path.join(ROOT, "data", "races.csv");
 const OUT_PATH = path.join(ROOT, "content", "races.json");
+const SEARCH_OUT_PATH = path.join(ROOT, "public", "races-search.json");
 
 const MILES_TO_KM = 1.609344;
 
@@ -116,11 +117,64 @@ function parseDistances(raw) {
   };
 }
 
-function parseDate(raw) {
-  const d = new Date(raw);
+function parseDate(raw, name) {
+  let str = (raw || "").trim();
+  if (!str) return null;
+
+  // Handle Griffith Park Trail Races TBD date (actual Spring edition is March 28, 2026)
+  if (str === "????" && name && name.toLowerCase().includes("griffith park")) {
+    return new Date(Date.UTC(2026, 2, 28)).toISOString();
+  }
+
+  // Handle ISO date format (YYYY-MM-DD)
+  if (/^\d{4}-\d{2}-\d{2}$/.test(str)) {
+    const d = new Date(str);
+    if (!Number.isNaN(d.getTime())) {
+      return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())).toISOString();
+    }
+  }
+
+  // Handle Excel serial numbers (e.g. 46229, 46249, 46257)
+  if (/^\d+$/.test(str)) {
+    const serial = parseInt(str, 10);
+    const ms = (serial - 25569) * 86400 * 1000;
+    const d = new Date(ms);
+    if (!Number.isNaN(d.getTime())) {
+      return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())).toISOString();
+    }
+  }
+
+  // Handle date ranges (e.g. "22 Aug - 23 Aug", "31 May - 30 May", "31-May", "07-Jun")
+  if (str.includes("-")) {
+    const parts = str.split("-").map(p => p.trim());
+    let partToParse = parts[0];
+
+    const dayOnlyMatch = partToParse.match(/^\d+$/);
+    if (dayOnlyMatch && parts[1]) {
+      const monthMatch = parts[1].match(/[a-zA-Z]+/);
+      if (monthMatch) {
+        partToParse = `${partToParse} ${monthMatch[0]}`;
+      }
+    }
+
+    if (!/\b20\d{2}\b/.test(partToParse)) {
+      partToParse = `${partToParse}, 2026`;
+    }
+
+    const d = new Date(partToParse);
+    if (!Number.isNaN(d.getTime())) {
+      return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())).toISOString();
+    }
+  }
+
+  // Standard date parsing: append 2026 if month/day exists but no year is present
+  if (/[a-zA-Z]/.test(str) && !/\b20\d{2}\b/.test(str)) {
+    str = `${str}, 2026`;
+  }
+
+  const d = new Date(str);
   if (Number.isNaN(d.getTime())) return null;
-  // Rebuild as UTC midnight so the calendar day never shifts with the
-  // viewer's timezone (e.g. "Oct 10" must not render as "Oct 9").
+
   return new Date(
     Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()),
   ).toISOString();
@@ -147,31 +201,38 @@ let skipped = 0;
 
 for (const cols of rows) {
   // Columns by index (empty spacer columns at 2, 4, 6):
-  // 0 Sno, 1 race_name, 3 race_date, 5 location, 7 race_types_distances
+  // 0 Sno, 1 race_name, 3 race_date, 5 location, 7 race_types_distances, ... 15 registration_url
   const name = (cols[1] || "").trim();
   const dateRaw = (cols[3] || "").trim();
   const location = (cols[5] || "").trim();
   const distancesRaw = (cols[7] || "").trim();
+  const registrationUrl = (cols[15] || "").trim();
 
   if (!name) {
     skipped++;
     continue;
   }
 
-  const date = parseDate(dateRaw);
+  const date = parseDate(dateRaw, name);
   if (!date) {
     console.warn(`skip "${name}": unparseable date "${dateRaw}"`);
     skipped++;
     continue;
   }
 
+  // Detect country based on registration link and city indicators (hardcoded "US" fallback)
+  const country = (registrationUrl.includes("indiarunning.com") || 
+                   (!location.includes(",") && /mumbai|indore|pune|delhi|bangalore|bengaluru|hyderabad|chennai|kolkata|goa|india/i.test(location))) ? "IN" : "US";
+
   // location "Roland, AR" -> city "Roland", state "AR"
   let city = location;
   let state = "";
-  const lastComma = location.lastIndexOf(",");
-  if (lastComma !== -1) {
-    city = location.slice(0, lastComma).trim();
-    state = location.slice(lastComma + 1).trim();
+  if (country === "US") {
+    const lastComma = location.lastIndexOf(",");
+    if (lastComma !== -1) {
+      city = location.slice(0, lastComma).trim();
+      state = location.slice(lastComma + 1).trim();
+    }
   }
 
   const { distances, timedHours } = parseDistances(distancesRaw);
@@ -183,7 +244,7 @@ for (const cols of rows) {
     slug,
     name,
     city,
-    country: "US",
+    country,
     date,
     distances,
     terrain,
@@ -192,6 +253,7 @@ for (const cols of rows) {
   };
   if (state) frontmatter.state = state;
   if (timedHours.length) frontmatter.timedHours = timedHours;
+  if (registrationUrl) frontmatter.registrationUrl = registrationUrl;
 
   races.push({ frontmatter, body: "" });
 }
@@ -204,5 +266,10 @@ races.sort(
 
 fs.writeFileSync(OUT_PATH, JSON.stringify(races, null, 2) + "\n", "utf8");
 
+// Save minified frontmatters for dynamic client-side search index
+const searchRaces = races.map(r => r.frontmatter);
+fs.writeFileSync(SEARCH_OUT_PATH, JSON.stringify(searchRaces) + "\n", "utf8");
+
 console.log(`Wrote ${races.length} races -> ${path.relative(ROOT, OUT_PATH)}`);
+console.log(`Wrote ${searchRaces.length} search entries -> ${path.relative(ROOT, SEARCH_OUT_PATH)}`);
 if (skipped) console.log(`Skipped ${skipped} row(s).`);

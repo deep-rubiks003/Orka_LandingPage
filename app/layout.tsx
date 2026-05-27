@@ -1,10 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Figtree } from "next/font/google";
+import { Figtree, Rajdhani } from "next/font/google";
 import "./globals.css";
 import InteractiveDots from "@/components/InteractiveDots";
 
 export const viewport: Viewport = {
-  themeColor: "#0a1118",
+  themeColor: "#1d2e42",
   width: "device-width",
   initialScale: 1,
 };
@@ -13,6 +13,13 @@ const figtree = Figtree({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700", "800", "900"],
   variable: "--font-figtree",
+  display: "swap",
+});
+
+const rajdhani = Rajdhani({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-rajdhani",
   display: "swap",
 });
 
@@ -57,11 +64,6 @@ const websiteJsonLd = {
   "@type": "WebSite",
   name: "Orka Run",
   url: SITE_URL,
-  potentialAction: {
-    "@type": "SearchAction",
-    target: `${SITE_URL}/races?q={search_term_string}`,
-    "query-input": "required name=search_term_string",
-  },
 };
 
 export default function RootLayout({
@@ -71,7 +73,7 @@ export default function RootLayout({
 }) {
   return (
 
-    <html lang="en" className={figtree.variable}>
+    <html lang="en" className={`${figtree.variable} ${rajdhani.variable}`}>
       <body className="antialiased">
         <div className="bg-layer" />
         <InteractiveDots />

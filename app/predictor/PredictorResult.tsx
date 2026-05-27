@@ -1,7 +1,4 @@
-"use client";
-
-import { useState } from "react";
-import { formatSeconds, formatPace, getContextMessage } from "./logic";
+import { formatSeconds, formatPace } from "./logic";
 import { DISTANCE_OPTIONS } from "./constants";
 
 interface PredictorResultProps {
@@ -21,19 +18,13 @@ export default function PredictorResult({
   paceSeconds,
   onReset,
 }: PredictorResultProps) {
-  const [email, setEmail] = useState("");
-  const [submitStatus, setSubmitStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
-
   const recentOpt = DISTANCE_OPTIONS.find((o) => o.key === recentKey);
   const targetOpt = DISTANCE_OPTIONS.find((o) => o.key === targetKey);
 
   const isSameDistance = recentKey === targetKey;
-  const isShorterFromLonger = recentOpt && targetOpt && targetOpt.km < recentOpt.km;
 
   const displayTime = isSameDistance ? recentSeconds : predictedSeconds;
   const displayPace = isSameDistance ? recentSeconds / recentOpt!.km : paceSeconds;
-
-  const contextMessage = getContextMessage(displayTime, targetKey);
 
   const handleCtaClick = () => {
     // Fire analytics
@@ -44,155 +35,77 @@ export default function PredictorResult({
     });
   };
 
-  const handleEmailSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!email || !email.includes("@")) return;
-
-    setSubmitStatus("loading");
-    try {
-      const resultData = {
-        recent_distance: recentKey,
-        target_distance: targetKey,
-        recent_time_seconds: recentSeconds,
-        predicted_time_seconds: predictedSeconds,
-        pace_seconds: paceSeconds,
-      };
-
-      const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-      const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-
-      if (supabaseUrl && supabaseAnonKey) {
-        const response = await fetch(`${supabaseUrl}/rest/v1/leads`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            "apikey": supabaseAnonKey,
-            "Authorization": `Bearer ${supabaseAnonKey}`,
-          },
-          body: JSON.stringify({
-            email,
-            tool_name: "time_predictor",
-            result_data: resultData,
-          }),
-        });
-        if (!response.ok) throw new Error();
-      } else {
-        // Local fallback / logging
-        console.log("Mock lead submission saved locally:", { email, resultData });
-        await new Promise((resolve) => setTimeout(resolve, 600));
-      }
-
-      console.log("analytics: predictor_email_submitted", { email });
-      setSubmitStatus("success");
-      setEmail("");
-    } catch {
-      setSubmitStatus("error");
-    }
-  };
-
   return (
-    <div className="flex flex-col gap-6 bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-6 shadow-2xl text-white w-full">
-      {/* 1. Header Label */}
-      <div className="text-center">
-        <span className="text-[10px] uppercase font-bold text-white/50 tracking-widest block mb-1">
-          {isSameDistance ? "YOUR CURRENT TIME" : "YOUR PREDICTED TIME"}
-        </span>
-        {/* 2. Big Bold Predicted Time */}
-        <h2 className="text-5xl sm:text-6xl font-black text-[#75abc3] tracking-tighter my-3 select-all transition-all duration-300">
-          {formatSeconds(displayTime)}
-        </h2>
-        {/* 3. Target Race Name */}
-        <span className="text-base font-bold text-white/80">
-          {targetOpt?.label}
-        </span>
-      </div>
-
-      <hr className="border-white/10" />
-
-      {/* 4. Details / Stats */}
-      <div className="flex flex-col gap-2.5">
-        <div className="flex justify-between items-center text-sm">
-          <span className="text-white/60">Predicted Pace</span>
-          <span className="font-bold text-white">{formatPace(displayPace)} /km</span>
-        </div>
-        <div className="flex justify-between items-center text-sm">
-          <span className="text-white/60">Basis</span>
-          <span className="font-semibold text-white/90">
-            Recent {recentOpt?.label} in {formatSeconds(recentSeconds)}
+    <div className="flex flex-col gap-4 w-full h-full justify-between">
+      {/* Top Large Card */}
+      <div className="flex flex-col justify-between flex-grow bg-white/5 border border-white/10 rounded-3xl p-5 lg:p-6 shadow-2xl text-white">
+        <div className="text-center">
+          <span className="text-[10px] uppercase font-bold text-white/50 tracking-widest block mb-1">
+            {isSameDistance ? "YOUR CURRENT TIME" : "YOUR PREDICTED TIME"}
+          </span>
+          {/* Big Bold Predicted Time */}
+          <h2 className="text-4xl lg:text-5xl font-black text-[#75abc3] tracking-tighter my-2 select-all transition-all duration-300">
+            {formatSeconds(displayTime)}
+          </h2>
+          {/* Target Race Name */}
+          <span className="text-sm lg:text-base font-bold text-white/80">
+            {targetOpt?.label}
           </span>
         </div>
-        {contextMessage && (
-          <div className="flex justify-between items-center text-sm">
-            <span className="text-white/60">Milestone</span>
-            <span className="font-semibold text-[#75abc3]">{contextMessage}</span>
-          </div>
-        )}
-      </div>
 
-      {/* Warning if going from longer to shorter */}
-      {isShorterFromLonger && !isSameDistance && (
-        <p className="text-white/50 text-[10px] text-center bg-white/5 py-2 px-3 rounded-xl border border-white/5">
-          ℹ️ Predictions are most accurate going shorter to longer.
-        </p>
-      )}
-
-      {/* 5. Primary CTA */}
-      <div className="mt-2">
-        <a
-          href={`https://orka.run/download?distance=${targetKey}&predicted=${Math.round(displayTime)}&pace=${Math.round(displayPace)}`}
-          onClick={handleCtaClick}
-          className="w-full bg-brand-main text-white py-3.5 rounded-full text-base font-bold hover:bg-white hover:text-brand-main transition text-center shadow-lg block border border-transparent"
-        >
-          Beat this with Orka →
-        </a>
-      </div>
-
-      {/* 6. Optional Email Capture */}
-      <div className="border-t border-white/10 pt-5">
-        <p className="text-xs text-white/50 mb-2 font-medium">
-          Email me my prediction (optional)
-        </p>
-        <form onSubmit={handleEmailSubmit} className="flex gap-2">
-          <input
-            type="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            disabled={submitStatus === "loading"}
-            placeholder="your@email.com"
-            className="flex-1 bg-white/5 border border-white/10 text-white placeholder-white/30 rounded-full px-4 py-2.5 text-sm focus:outline-none focus:bg-white/10 focus:border-white/30 transition"
-          />
-          <button
-            type="submit"
-            disabled={submitStatus === "loading"}
-            className="bg-white/10 hover:bg-white/20 text-white font-semibold text-xs px-4 py-2.5 rounded-full border border-white/10 transition flex-shrink-0 cursor-pointer min-h-[44px]"
+        {/* Primary CTA */}
+        <div className="mt-4 w-full">
+          <a
+            href={`https://orka.run/download?distance=${targetKey}&predicted=${Math.round(displayTime)}&pace=${Math.round(displayPace)}`}
+            onClick={handleCtaClick}
+            className="w-full bg-brand-main text-white py-2.5 px-4 rounded-full text-xs lg:text-sm font-bold hover:bg-white hover:text-brand-main transition-all text-center shadow-lg block border border-transparent cursor-pointer"
           >
-            {submitStatus === "loading" ? "Sending..." : "Send"}
-          </button>
-        </form>
-        {submitStatus === "success" && (
-          <p className="text-emerald-400 text-xs mt-2 font-semibold">
-            Sent! Check your inbox 📬
-          </p>
-        )}
-        {submitStatus === "error" && (
-          <p className="text-amber-400 text-xs mt-2 font-medium">
-            ⚠️ Submission failed, please try again.
-          </p>
-        )}
+            Beat this with Orka →
+          </a>
+        </div>
       </div>
 
-      {/* 7. Reset Link */}
-      <div className="text-center mt-1">
+      {/* Bottom 3-Card Row */}
+      <div className="grid grid-cols-3 gap-3 w-full flex-shrink-0">
+        {/* Card 1: Target Distance */}
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
+          <span className="text-[8px] sm:text-[9px] uppercase font-black text-white/40 tracking-widest block">
+            Target
+          </span>
+          <span className="text-xs sm:text-sm font-bold text-white block mt-1 truncate">
+            {targetOpt?.label}
+          </span>
+        </div>
+
+        {/* Card 2: Target Pace */}
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
+          <span className="text-[8px] sm:text-[9px] uppercase font-black text-white/40 tracking-widest block">
+            Pace
+          </span>
+          <span className="text-xs sm:text-sm font-bold text-white block mt-1 truncate">
+            {formatPace(displayPace)}/km
+          </span>
+        </div>
+
+        {/* Card 3: Basis */}
+        <div className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
+          <span className="text-[8px] sm:text-[9px] uppercase font-black text-white/40 tracking-widest block">
+            Basis
+          </span>
+          <span className="text-xs sm:text-sm font-bold text-[#75abc3] block mt-1 truncate">
+            {recentOpt?.label} ({formatSeconds(recentSeconds)})
+          </span>
+        </div>
+      </div>
+
+      {/* Reset Link */}
+      <div className="flex justify-center mt-4">
         <button
           type="button"
-          onClick={() => {
-            console.log("analytics: predictor_retry_clicked");
-            onReset();
-          }}
-          className="text-white/60 hover:text-white text-xs font-semibold underline cursor-pointer"
+          onClick={onReset}
+          className="text-white/50 hover:text-white text-xs font-semibold underline cursor-pointer py-1 transition-all"
         >
-          ↻ Try a different race
+          Reset & Calculate Again
         </button>
       </div>
     </div>

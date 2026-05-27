@@ -14,6 +14,8 @@ interface PredictorFormProps {
   targetKey: string;
   setTargetKey: (k: string) => void;
   validationError: string | null;
+  onSubmit: (e: React.FormEvent) => void;
+  onReset: () => void;
 }
 
 export default function PredictorForm({
@@ -28,15 +30,20 @@ export default function PredictorForm({
   targetKey,
   setTargetKey,
   validationError,
+  onSubmit,
+  onReset,
 }: PredictorFormProps) {
   return (
-    <div className="flex flex-col gap-6 bg-white/5 border border-white/10 rounded-3xl p-6 shadow-xl text-white w-full">
+    <form
+      onSubmit={onSubmit}
+      className="flex flex-col justify-between h-full bg-transparent border-none text-white w-full gap-3 lg:gap-4"
+    >
       {/* Input 1: Recent Race Distance */}
       <div>
-        <label className="block text-xs uppercase text-white/60 tracking-wider font-bold mb-3">
-          1. Recent Race Distance
+        <label className="block text-[10px] uppercase text-white/40 tracking-wider font-bold mb-1.5">
+          Recent Race Distance
         </label>
-        <div className="flex flex-wrap gap-2 p-1 bg-white/5 rounded-full border border-white/10">
+        <div className="grid grid-cols-4 gap-2">
           {DISTANCE_OPTIONS.map((opt) => {
             const isSelected = recentKey === opt.key;
             return (
@@ -44,10 +51,10 @@ export default function PredictorForm({
                 key={opt.key}
                 type="button"
                 onClick={() => setRecentKey(opt.key)}
-                className={`flex-1 min-w-[70px] px-3 py-2 rounded-full text-xs font-semibold text-center transition-all ${
+                className={`px-2 py-2 rounded-full text-[11px] font-bold text-center transition-all cursor-pointer border ${
                   isSelected
-                    ? "bg-white text-black shadow-md"
-                    : "text-white/70 hover:text-white hover:bg-white/5"
+                    ? "bg-white text-black border-white shadow-lg"
+                    : "bg-transparent text-white/60 border-white/10 hover:text-white hover:border-white/30"
                 }`}
               >
                 {opt.label}
@@ -59,12 +66,12 @@ export default function PredictorForm({
 
       {/* Input 2: Finish Time */}
       <div>
-        <label className="block text-xs uppercase text-white/60 tracking-wider font-bold mb-3">
-          2. Your Finish Time
+        <label className="block text-[10px] uppercase text-white/40 tracking-wider font-bold mb-1.5">
+          Your Finish Time
         </label>
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-3 gap-6">
           <div>
-            <label className="block text-[10px] uppercase text-white/50 tracking-wider mb-1 text-center font-semibold">
+            <label className="block text-[9px] uppercase text-white/40 tracking-wider mb-1 text-center font-semibold">
               Hours
             </label>
             <input
@@ -79,12 +86,12 @@ export default function PredictorForm({
                   setHours(val);
                 }
               }}
-              className="w-full bg-white/5 border border-white/10 text-white rounded-2xl px-2 py-3 text-center text-xl font-bold focus:outline-none focus:bg-white/10 focus:border-white/30 transition [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+              className="w-full bg-transparent border-b-2 border-white/10 text-white py-1 text-center text-2xl lg:text-3xl font-black focus:outline-none focus:border-[#75abc3] transition-colors [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
               inputMode="numeric"
             />
           </div>
           <div>
-            <label className="block text-[10px] uppercase text-white/50 tracking-wider mb-1 text-center font-semibold">
+            <label className="block text-[9px] uppercase text-white/40 tracking-wider mb-1 text-center font-semibold">
               Minutes
             </label>
             <input
@@ -99,12 +106,12 @@ export default function PredictorForm({
                   setMinutes(val);
                 }
               }}
-              className="w-full bg-white/5 border border-white/10 text-white rounded-2xl px-2 py-3 text-center text-xl font-bold focus:outline-none focus:bg-white/10 focus:border-white/30 transition [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+              className="w-full bg-transparent border-b-2 border-white/10 text-white py-1 text-center text-2xl lg:text-3xl font-black focus:outline-none focus:border-[#75abc3] transition-colors [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
               inputMode="numeric"
             />
           </div>
           <div>
-            <label className="block text-[10px] uppercase text-white/50 tracking-wider mb-1 text-center font-semibold">
+            <label className="block text-[9px] uppercase text-white/40 tracking-wider mb-1 text-center font-semibold">
               Seconds
             </label>
             <input
@@ -119,13 +126,13 @@ export default function PredictorForm({
                   setSeconds(val);
                 }
               }}
-              className="w-full bg-white/5 border border-white/10 text-white rounded-2xl px-2 py-3 text-center text-xl font-bold focus:outline-none focus:bg-white/10 focus:border-white/30 transition [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+              className="w-full bg-transparent border-b-2 border-white/10 text-white py-1 text-center text-2xl lg:text-3xl font-black focus:outline-none focus:border-[#75abc3] transition-colors [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
               inputMode="numeric"
             />
           </div>
         </div>
         {validationError && (
-          <p className="text-amber-400 text-xs mt-2 text-center font-medium">
+          <p className="text-amber-400 text-xs mt-3 text-center font-medium">
             ⚠️ {validationError}
           </p>
         )}
@@ -133,10 +140,10 @@ export default function PredictorForm({
 
       {/* Input 3: Target Race Distance */}
       <div>
-        <label className="block text-xs uppercase text-white/60 tracking-wider font-bold mb-3">
-          3. Target Race Distance
+        <label className="block text-[10px] uppercase text-white/40 tracking-wider font-bold mb-1.5">
+          Target Race Distance
         </label>
-        <div className="flex flex-wrap gap-2 p-1 bg-white/5 rounded-full border border-white/10">
+        <div className="grid grid-cols-4 gap-2">
           {DISTANCE_OPTIONS.map((opt) => {
             const isSelected = targetKey === opt.key;
             return (
@@ -144,10 +151,10 @@ export default function PredictorForm({
                 key={opt.key}
                 type="button"
                 onClick={() => setTargetKey(opt.key)}
-                className={`flex-1 min-w-[70px] px-3 py-2 rounded-full text-xs font-semibold text-center transition-all ${
+                className={`px-2 py-2 rounded-full text-[11px] font-bold text-center transition-all cursor-pointer border ${
                   isSelected
-                    ? "bg-white text-black shadow-md"
-                    : "text-white/70 hover:text-white hover:bg-white/5"
+                    ? "bg-white text-black border-white shadow-lg"
+                    : "bg-transparent text-white/60 border-white/10 hover:text-white hover:border-white/30"
                 }`}
               >
                 {opt.label}
@@ -156,6 +163,23 @@ export default function PredictorForm({
           })}
         </div>
       </div>
-    </div>
+
+      {/* Action Buttons */}
+      <div className="flex flex-col gap-2 mt-1 w-full flex-shrink-0">
+        <button
+          type="submit"
+          className="w-full bg-[#75abc3] text-white hover:bg-white hover:text-black py-3 rounded-full text-xs lg:text-sm font-black uppercase tracking-wider transition-all shadow-lg border border-transparent cursor-pointer"
+        >
+          Calculate now
+        </button>
+        <button
+          type="button"
+          onClick={onReset}
+          className="text-white/60 hover:text-white text-xs font-semibold underline text-center cursor-pointer py-1"
+        >
+          Reset
+        </button>
+      </div>
+    </form>
   );
 }

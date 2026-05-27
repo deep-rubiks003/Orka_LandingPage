@@ -8,7 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     { url: `${SITE_URL}/`, lastModified: now, priority: 1.0 },
-    { url: `${SITE_URL}/races`, lastModified: now, priority: 0.9 },
     ...races.map((r) => ({
       url: `${SITE_URL}/races/${r.frontmatter.slug}`,
       lastModified: new Date(r.frontmatter.date),

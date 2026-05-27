@@ -175,10 +175,34 @@ export default function RaceCarousel({ races }: { races: RaceFrontmatter[] }) {
   const [searchMode, setSearchMode] = useState(false);
   const [searchInput, setSearchInput] = useState("");
   const [searchQuery, setSearchQuery] = useState("");
+  const [allRaces, setAllRaces] = useState<RaceFrontmatter[]>(races);
 
   const sectionRef = useRef<HTMLElement | null>(null);
   const gridRef = useRef<HTMLDivElement | null>(null);
   const scrollTriggerRef = useRef<typeof import("gsap/ScrollTrigger").ScrollTrigger | null>(null);
+
+  // Sync initial server-side races prop
+  useEffect(() => {
+    if (allRaces.length <= races.length) {
+      setAllRaces(races);
+    }
+  }, [races, allRaces.length]);
+
+  const totalActive =
+    countries.size + distances.size + terrains.size +
+    (dateFrom ? 1 : 0) + (dateTill ? 1 : 0);
+
+  // Fetch complete database for search on-demand
+  useEffect(() => {
+    if ((searchMode || totalActive > 0) && allRaces.length <= races.length) {
+      fetch("/races-search.json")
+        .then((res) => res.json())
+        .then((data) => {
+          setAllRaces(data);
+        })
+        .catch((err) => console.error("Failed to load search index:", err));
+    }
+  }, [searchMode, totalActive, races.length, allRaces.length]);
 
   function toggle<T>(set: Set<T>, setSet: (s: Set<T>) => void, val: T) {
     const next = new Set(set);
@@ -209,9 +233,11 @@ export default function RaceCarousel({ races }: { races: RaceFrontmatter[] }) {
     const tillTs = dateTill ? new Date(dateTill).getTime() : null;
     const totalActiveFilters = countries.size + distances.size + terrains.size + (dateFrom ? 1 : 0) + (dateTill ? 1 : 0);
 
-    const filtered = races.filter((r) => {
+    const filtered = allRaces.filter((r) => {
       if (searchMode && searchQuery.trim()) {
-        return r.name.toLowerCase().includes(searchQuery.toLowerCase());
+        const query = searchQuery.trim().toLowerCase();
+        const hay = `${r.name} ${r.city} ${r.state ?? ""} ${r.country}`.toLowerCase();
+        return hay.includes(query);
       }
 
       const matchesCountry = countries.size === 0 || countries.has(r.country);
@@ -255,11 +281,7 @@ export default function RaceCarousel({ races }: { races: RaceFrontmatter[] }) {
     }
 
     return filtered;
-  }, [races, countries, distances, terrains, dateFrom, dateTill, searchMode, searchQuery]);
-
-  const totalActive =
-    countries.size + distances.size + terrains.size +
-    (dateFrom ? 1 : 0) + (dateTill ? 1 : 0);
+  }, [allRaces, countries, distances, terrains, dateFrom, dateTill, searchMode, searchQuery]);
 
   function clearAll() {
     setCountries(new Set());
@@ -368,24 +390,26 @@ export default function RaceCarousel({ races }: { races: RaceFrontmatter[] }) {
     <section
       id="races-section"
       ref={sectionRef}
-      className="relative z-20 min-h-screen h-screen w-full pt-14 lg:pt-16 bg-[#0a1118]/95 flex flex-col rounded-none shadow-[0_-30px_80px_rgba(0,0,0,0.35)] overflow-hidden lg:overflow-visible border-t border-white/5"
+      className="relative z-20 min-h-screen h-screen w-full pt-14 lg:pt-16 bg-[#0d1520] flex flex-col rounded-none shadow-[0_-30px_80px_rgba(0,0,0,0.35)] overflow-hidden lg:overflow-visible border-t border-white/5"
     >
       {/* Secondary Header mimicking main site header when pinned */}
-      {pathname !== "/races" && (
-        <div id="secondary-site-header" className="absolute top-0 left-0 w-full z-50 px-6 lg:px-12 py-3 lg:py-4 flex items-center justify-between opacity-0 invisible pointer-events-none">
-          <div className="flex-1 flex items-center pointer-events-auto leading-none">
+      <div id="secondary-site-header" className="absolute top-0 left-0 w-full z-50 px-6 lg:px-12 py-3 lg:py-4 flex items-center justify-between opacity-0 invisible pointer-events-none">
+        <div className="flex-1 flex items-center pointer-events-auto leading-none">
             <Link
               href="/"
-              className="bg-white text-black px-4 py-2 rounded-full text-sm font-semibold transition-all shadow-lg flex items-center gap-2 border border-transparent hover:bg-white hover:text-black hover:scale-[1.02] active:scale-[0.98]"
+              className="text-white hover:scale-[1.03] active:scale-[0.97] transition-all flex items-center gap-2"
+              aria-label="Orka Run Home"
             >
+              <span className="font-rajdhani text-lg lg:text-xl font-bold tracking-wider uppercase text-white leading-none">
+                Orka Run
+              </span>
               <Image
                 src="/logo.png"
                 alt="Orka Run Logo"
-                width={32}
-                height={32}
-                className="h-6 w-6 lg:h-7 lg:w-7 object-contain"
+                width={48}
+                height={48}
+                className="h-10 w-10 lg:h-12 lg:w-12 object-contain"
               />
-              Orka Run
             </Link>
           </div>
           <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 text-lg font-medium text-white pointer-events-auto leading-none">
@@ -404,7 +428,6 @@ export default function RaceCarousel({ races }: { races: RaceFrontmatter[] }) {
             </button>
           </div>
         </div>
-      )}
       {/* ─── DESKTOP TREE (≥ lg) ─────────────────────────────── */}
       <div className="hidden lg:flex lg:flex-col lg:flex-1 lg:w-full">
         <div className="dashboard-header mb-0 flex-shrink-0 w-full relative z-[55] px-6 lg:px-12">

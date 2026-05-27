@@ -1152,6 +1152,48 @@
   },
   {
     "frontmatter": {
+      "slug": "griffith-park-trail-races",
+      "name": "Griffith Park Trail Races",
+      "city": "Los Angeles",
+      "country": "US",
+      "date": "2026-03-28T00:00:00.000Z",
+      "distances": [
+        10,
+        21,
+        30,
+        42,
+        50
+      ],
+      "terrain": "Trail",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon",
+        "half",
+        "trail"
+      ],
+      "state": "CA"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "clean-city-indore-5km-run-2-0",
+      "name": "Clean City Indore 5km Run 2.0",
+      "city": "Indore",
+      "country": "IN",
+      "date": "2026-03-29T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/clean_city_indore_5km_run_20_44204"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "brainerd-jaycees-run-for-the-lakes",
       "name": "Brainerd Jaycees Run for the Lakes",
       "city": "Nisswa",
@@ -3189,6 +3231,121 @@
   },
   {
     "frontmatter": {
+      "slug": "mumbai-fitness-run",
+      "name": "Mumbai Fitness Run",
+      "city": "Navi Mumbai",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbai_fitness_run_30063"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "mumbai-kids-walkathon",
+      "name": "Mumbai Kids Walkathon",
+      "city": "Navi Mumbai",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [
+        3
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbai_kids_walkathon_76813"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "fit-mumbai-walkathon",
+      "name": "Fit Mumbai Walkathon",
+      "city": "Navi Mumbai",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/fit_mumbai_walkathon_76973"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "wesness-women-s-5k-fun-run-bengaluru-2026",
+      "name": "Wesness Women's 5k Fun Run, Bengaluru 2026",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/wesnesswomens5kfunrunbengaluru2026-36321"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "run-and-rave-at-bellandur-social-redbull-joining",
+      "name": "Run and Rave at Bellandur Social, Redbull joining",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/run_and_rave_with_pacex_and_cadance_run_club_41913"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "little-champs-kids-run-2026",
+      "name": "LITTLE CHAMPS KIDS RUN 2026",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-05-31T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/little_champs_kids_run_2026_64794"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "independence-series-day-1-de",
       "name": "Independence Series - Day 1 - DE",
       "city": "Bear",
@@ -3697,6 +3854,27 @@
   },
   {
     "frontmatter": {
+      "slug": "aamchi-mumbai-marathon",
+      "name": "Aamchi Mumbai Marathon",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-06-06T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/aamchimumbaimarathon07062026-78755"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "griffith-park-trail-marathon-relay-and-8k",
       "name": "Griffith Park Trail Marathon Relay & 8K",
       "city": "Los Angeles",
@@ -3953,6 +4131,90 @@
         "half"
       ],
       "state": "NY"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "kharghar-half-marathon-run-for-education",
+      "name": "Kharghar Half Marathon - Run for Education",
+      "city": "Navi Mumbai",
+      "country": "IN",
+      "date": "2026-06-07T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/kharghar_half_marathon__run_for_education_49177"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "vrukshathon-half-marathon-2026",
+      "name": "Vrukshathon Half Marathon 2026",
+      "city": "Pune",
+      "country": "IN",
+      "date": "2026-06-07T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/vrukshathon_half_marathon_2026_47773"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "wesness-run2zumba-delhi-2026",
+      "name": "Wesness Run2zumba Delhi 2026",
+      "city": "New Delhi",
+      "country": "IN",
+      "date": "2026-06-07T00:00:00.000Z",
+      "distances": [
+        2
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/wesnessrun2zumbadelhi2026-40880"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "persistence-run",
+      "name": "Persistence Run",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-06-07T00:00:00.000Z",
+      "distances": [
+        2,
+        3,
+        7,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/persistence_run_32478"
     },
     "body": ""
   },
@@ -4299,6 +4561,66 @@
   },
   {
     "frontmatter": {
+      "slug": "chatrapati-shivaji-maharaj-marathon-pune",
+      "name": "Chatrapati Shivaji Maharaj Marathon - Pune",
+      "city": "Pune",
+      "country": "IN",
+      "date": "2026-06-14T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/chatrapatishivajimaharajmarathonbandra-48241"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "wesness-run2zumba-bengaluru-2026",
+      "name": "Wesness Run2zumba Bengaluru 2026",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-06-14T00:00:00.000Z",
+      "distances": [
+        2
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/wesnessrun2zumbabengaluru2026-44799"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "pephands-run-for-life-3k-and-5k-marathon",
+      "name": "Pephands Run For Life - 3K & 5K MARATHON",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-06-14T00:00:00.000Z",
+      "distances": [
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/pephands_run_for_life__3k__5k_marathon_44997"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "anchorage-mayor-s-marathon",
       "name": "Anchorage Mayor's Marathon",
       "city": "Anchorage",
@@ -4607,6 +4929,67 @@
   },
   {
     "frontmatter": {
+      "slug": "ms-10k-edition-5",
+      "name": "MS 10K - Edition 5",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-06-21T00:00:00.000Z",
+      "distances": [
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/ms10kedition5-42899"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "a-run-of-respect-a-race-of-love-father-s-day-marathon-2026",
+      "name": "A Run of Respect. A Race of Love Father's Day Marathon 2026",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-06-21T00:00:00.000Z",
+      "distances": [
+        1,
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/a_run_of_respect_a_race_of_love__fathers_day_marathon_2026_42214"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "yoga-day-run-at-decathlon-kukatpally",
+      "name": "Yoga Day Run at Decathlon Kukatpally",
+      "city": "Hyderabad",
+      "country": "IN",
+      "date": "2026-06-21T00:00:00.000Z",
+      "distances": [
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/yoga_day_run_at_decathlon_kukatpally_19444"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "fluted-rock-marathon",
       "name": "Fluted Rock Marathon",
       "city": "Kinlichee",
@@ -4810,6 +5193,66 @@
   },
   {
     "frontmatter": {
+      "slug": "thane-monsoon-15k-run-2026",
+      "name": "THANE MONSOON 15K RUN 2026",
+      "city": "Thane",
+      "country": "IN",
+      "date": "2026-06-28T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10,
+        15
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/thanemonsoon15krun2026-32515"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "azuraps-tn-marathon-2026-5th-edition-stride-for-women-safety",
+      "name": "Azuraps TN Marathon 2026 - 5th Edition - Stride for Women Safety",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-06-28T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/azuraps_tn_marathon_2026__5th_edition__stride_for_women_safety_22942"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "women-empowerment-run-for-fit",
+      "name": "Women Empowerment -Run For Fit",
+      "city": "Hyderabad",
+      "country": "IN",
+      "date": "2026-06-28T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/women_empowerment_run_for_fit_28924"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "popsicle-marathon",
       "name": "Popsicle Marathon",
       "city": "Bothell",
@@ -4905,6 +5348,44 @@
   },
   {
     "frontmatter": {
+      "slug": "mumbai-monsoon-marathon",
+      "name": "Mumbai Monsoon Marathon",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-07-04T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbaimonsoonmarathon-62356"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "kids-and-junior-athletic-meet-2026",
+      "name": "KIDS & JUNIOR ATHLETIC MEET 2026",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-07-04T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/kids__junior_athletic_meet_2026_37625"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "hellz-bellz",
       "name": "Hellz Bellz",
       "city": "Yacolt",
@@ -4940,6 +5421,26 @@
         "marathon"
       ],
       "state": "LA"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "mumbai-junior-miler-run-edition-4",
+      "name": "Mumbai Junior Miler Run Edition 4",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-07-05T00:00:00.000Z",
+      "distances": [
+        2,
+        3
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbai_junior_miler_run_edition_4_44330"
     },
     "body": ""
   },
@@ -5240,6 +5741,64 @@
   },
   {
     "frontmatter": {
+      "slug": "mira-bhayandar-marathon",
+      "name": "Mira Bhayandar Marathon",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-07-12T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mira_bhayandar_marathon_68584"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "bhaag-meri-jaan-dwarka-edition",
+      "name": "Bhaag Meri Jaan - Dwarka Edition",
+      "city": "Delhi",
+      "country": "IN",
+      "date": "2026-07-12T00:00:00.000Z",
+      "distances": [
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/bhaag_meri_jaan_31127"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "namma-chennai-juniorthon-4th-edition",
+      "name": "NAMMA CHENNAI JUNIORTHON 4TH EDITION",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-07-12T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/namma_chennai_juniorthon_4th_edition_23083"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "heartland-series-day-3-in",
       "name": "Heartland Series - Day 3 - IN",
       "city": "Portage",
@@ -5529,6 +6088,27 @@
   },
   {
     "frontmatter": {
+      "slug": "mumbai-green-marathon",
+      "name": "Mumbai Green Marathon",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-07-18T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbaigreenmarathon-26126"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "summer-camp-series-day-2",
       "name": "Summer Camp Series - Day 2",
       "city": "Sauk Rapids",
@@ -5547,6 +6127,44 @@
         "half"
       ],
       "state": "MN"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "thane-10km-run",
+      "name": "Thane 10KM Run",
+      "city": "Thane",
+      "country": "IN",
+      "date": "2026-07-19T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/thane_10km_run_28902"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "drugs-free-india-5-km-run",
+      "name": "Drugs Free India 5 km Run",
+      "city": "Indore",
+      "country": "IN",
+      "date": "2026-07-19T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/drugs_free_india_5_km_run_40688"
     },
     "body": ""
   },
@@ -6073,6 +6691,48 @@
   },
   {
     "frontmatter": {
+      "slug": "mumbai-half-marathon-bandra-west",
+      "name": "Mumbai Half Marathon - Bandra West",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-07-26T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbaihalfmarathonbandrawest-80110"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "kargil-vijay-diwas-half-marathon-5th-edition",
+      "name": "Kargil Vijay Diwas Half Marathon 5th Edition",
+      "city": "New Delhi",
+      "country": "IN",
+      "date": "2026-07-26T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/kargil_vijay_diwas_half_marathon_5th_edition_67198"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "aspen-backcountry-marathon",
       "name": "Aspen Backcountry Marathon",
       "city": "Aspen",
@@ -6315,6 +6975,65 @@
         "half"
       ],
       "state": "CO"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "8th-edition-dwarka-half-marathon-2026",
+      "name": "8th Edition Dwarka Half Marathon -2026",
+      "city": "Delhi",
+      "country": "IN",
+      "date": "2026-08-02T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/8th_edition_dwarka_half_marathon_2026_21331"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "chennai-kidathon-2026",
+      "name": "CHENNAI KIDATHON 2026",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-08-02T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/chennai_kidathon_2026_36045"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "national-friendship-day-run-hyderabad-2026",
+      "name": "NATIONAL FRIENDSHIP DAY RUN - HYDERABAD 2026",
+      "city": "Hyderabad",
+      "country": "IN",
+      "date": "2026-08-02T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/national_friendship_day_run__hyderabad_2026_19496"
     },
     "body": ""
   },
@@ -6675,6 +7394,49 @@
   },
   {
     "frontmatter": {
+      "slug": "delhi-freedom-half-marathon",
+      "name": "DELHI FREEDOM HALF MARATHON",
+      "city": "New Delhi",
+      "country": "IN",
+      "date": "2026-08-09T00:00:00.000Z",
+      "distances": [
+        2,
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/delhi_freedom_half_marathon_69330"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "namma-bessy-mile-run",
+      "name": "NAMMA BESSY MILE RUN",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-08-09T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/namma_besy_run_33659"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "almaden-hills-trail-run",
       "name": "Almaden Hills Trail Run",
       "city": "San Jose",
@@ -6885,6 +7647,23 @@
   },
   {
     "frontmatter": {
+      "slug": "mumbai-ultra-2026-the-12-hour-run",
+      "name": "Mumbai Ultra 2026 - The 12 Hour Run",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-08-15T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mumbaiultra2026the12hourrun-33434"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "anchorage-runfest",
       "name": "Anchorage RunFest",
       "city": "Anchorage",
@@ -6945,6 +7724,50 @@
         "half"
       ],
       "state": "MT"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "green-blr-2-0",
+      "name": "Green BLR 2.0",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-08-16T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/green_blr_20_20592"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "mana-run-hyderabad-2026",
+      "name": "MANA RUN HYDERABAD - 2026",
+      "city": "Hyderabad",
+      "country": "IN",
+      "date": "2026-08-16T00:00:00.000Z",
+      "distances": [
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/mana_run_hyderabad__south_edition_31608"
     },
     "body": ""
   },
@@ -7089,6 +7912,26 @@
         "trail"
       ],
       "state": "CA"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "palm-beach-10k-run",
+      "name": "Palm Beach 10k Run",
+      "city": "Navi Mumbai",
+      "country": "IN",
+      "date": "2026-08-22T00:00:00.000Z",
+      "distances": [
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/palmbeach10krun-23964"
     },
     "body": ""
   },
@@ -7244,6 +8087,27 @@
         "half"
       ],
       "state": "WI"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "saviorthon10k-run-for-nature-rise-as-a-savior",
+      "name": "Saviorthon10k -Run for Nature, Rise as a Savior",
+      "city": "Mumbai",
+      "country": "IN",
+      "date": "2026-08-23T00:00:00.000Z",
+      "distances": [
+        2,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/saviorthon10k_run_for_nature_rise_as_a_savior_36214"
     },
     "body": ""
   },
@@ -7516,6 +8380,27 @@
         "trail"
       ],
       "state": "NY"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "dwarka-10k-run-2-0",
+      "name": "DWARKA 10K RUN 2.0",
+      "city": "Delhi",
+      "country": "IN",
+      "date": "2026-08-30T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/dwarka10krun2025-61329"
     },
     "body": ""
   },
@@ -9032,6 +9917,47 @@
   },
   {
     "frontmatter": {
+      "slug": "new-balance-city-series-2026",
+      "name": "New Balance City Series 2026",
+      "city": "New Delhi",
+      "country": "IN",
+      "date": "2026-09-13T00:00:00.000Z",
+      "distances": [
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/newbalancecityseries-18112"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "cardiac-rehab-run",
+      "name": "Cardiac Rehab Run",
+      "city": "Hyderabad",
+      "country": "IN",
+      "date": "2026-09-13T00:00:00.000Z",
+      "distances": [
+        10,
+        16,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/cardiac_rehab_run_18272"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "air-force-marathon",
       "name": "Air Force Marathon",
       "city": "Dayton",
@@ -9764,6 +10690,49 @@
   },
   {
     "frontmatter": {
+      "slug": "sinhagad-half-marathon-4th-edition",
+      "name": "Sinhagad Half Marathon - 4th Edition",
+      "city": "Pune",
+      "country": "IN",
+      "date": "2026-09-20T00:00:00.000Z",
+      "distances": [
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/sinhagad_half_marathon__4th_edition_24610"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "youth-fi-t-half-marathon",
+      "name": "YOUTH FI? T HALF MARATHON",
+      "city": "New Delhi",
+      "country": "IN",
+      "date": "2026-09-20T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/youth_fi? t_half_marathon_43484"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "northwest-series-day-3-wa",
       "name": "Northwest Series - Day 3 WA",
       "city": "Clarkston",
@@ -10378,6 +11347,50 @@
         "half"
       ],
       "state": "IL"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "kivoindia-runway-marathon-dwarka-2026",
+      "name": "KivoIndia Runway Marathon Dwarka 2026",
+      "city": "Delhi",
+      "country": "IN",
+      "date": "2026-09-27T00:00:00.000Z",
+      "distances": [
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/kivoindia_runway_marathon_dwarka_2026_37668"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "namma-run-chennai-2026",
+      "name": "NAMMA RUN CHENNAI - 2026",
+      "city": "Chennai",
+      "country": "IN",
+      "date": "2026-09-27T00:00:00.000Z",
+      "distances": [
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/namma_run_chennai__south_edition_2026_16612"
     },
     "body": ""
   },
@@ -12245,6 +13258,28 @@
         "half"
       ],
       "state": "NV"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "namma-run-bengaluru-2026",
+      "name": "NAMMA RUN BENGALURU - 2026",
+      "city": "Bengaluru",
+      "country": "IN",
+      "date": "2026-10-11T00:00:00.000Z",
+      "distances": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/namma_run_bengaluru__south_edition_51834"
     },
     "body": ""
   },
@@ -14260,6 +15295,45 @@
         "half"
       ],
       "state": "MD"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "winter-delhi-half-marathon-2026",
+      "name": "Winter Delhi Half Marathon 2026",
+      "city": "Delhi",
+      "country": "IN",
+      "date": "2026-11-01T00:00:00.000Z",
+      "distances": [
+        2,
+        5,
+        10,
+        21
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "half"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/winter_delhi_half_marathon_2025_25337"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "janapav-hill-5km-run",
+      "name": "Janapav Hill 5KM Run",
+      "city": "Indore",
+      "country": "IN",
+      "date": "2026-11-01T00:00:00.000Z",
+      "distances": [],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/janapav_hill_5km_run_31848"
     },
     "body": ""
   },
@@ -16321,6 +17395,26 @@
   },
   {
     "frontmatter": {
+      "slug": "baramati-power-marathon-2026",
+      "name": "Baramati Power Marathon 2026",
+      "city": "Baramati Pune",
+      "country": "IN",
+      "date": "2026-11-29T00:00:00.000Z",
+      "distances": [
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/baramatipowermarathon2026-17158"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
       "slug": "world-aids-marathon",
       "name": "World AIDS Marathon",
       "city": "Queens",
@@ -16922,6 +18016,27 @@
         "trail"
       ],
       "state": "OH"
+    },
+    "body": ""
+  },
+  {
+    "frontmatter": {
+      "slug": "dosti-thane-half-marathon-5th-edition",
+      "name": "Dosti Thane Half Marathon- 5th Edition",
+      "city": "Thane",
+      "country": "IN",
+      "date": "2026-12-06T00:00:00.000Z",
+      "distances": [
+        1,
+        5,
+        10
+      ],
+      "terrain": "Road",
+      "heroImage": "/races/default.jpg",
+      "categories": [
+        "marathon"
+      ],
+      "registrationUrl": "https://registrations.indiarunning.com/dosti_thane_half_marathon_5th_edition_30911"
     },
     "body": ""
   },

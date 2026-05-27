@@ -116,7 +116,7 @@ export default function RaceTimePredictor() {
     "w-full bg-white/5 border border-white/20 text-white text-center text-2xl font-bold tabular-nums rounded-2xl py-3 px-2 focus:outline-none focus:bg-white/10 focus:border-[#75abc3]/60 transition min-h-[56px]";
 
   return (
-    <section className="relative z-20 min-h-screen w-full pt-24 lg:pt-28 pb-16 bg-[#0a1118]/95 border-t border-white/5">
+    <section className="relative z-20 min-h-screen w-full pt-24 lg:pt-28 pb-16 bg-[#1d2e42]/95 border-t border-white/5">
       <div className="px-6 lg:px-12 max-w-xl mx-auto">
         {/* Heading */}
         <div className="mb-8 text-center">
@@ -141,7 +141,7 @@ export default function RaceTimePredictor() {
             <div className="relative">
               <select id="recent" value={recent} onChange={onSelectChange(setRecent)} className={selectClass}>
                 {RACES.map((r) => (
-                  <option key={r.key} value={r.key} className="bg-[#0a1118]">
+                  <option key={r.key} value={r.key} className="bg-[#1d2e42]">
                     {r.label}
                   </option>
                 ))}
@@ -168,7 +168,7 @@ export default function RaceTimePredictor() {
             <div className="relative">
               <select id="target" value={target} onChange={onSelectChange(setTarget)} className={selectClass}>
                 {RACES.map((r) => (
-                  <option key={r.key} value={r.key} className="bg-[#0a1118]">
+                  <option key={r.key} value={r.key} className="bg-[#1d2e42]">
                     {r.label}
                   </option>
                 ))}

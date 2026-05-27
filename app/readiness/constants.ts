@@ -50,3 +50,31 @@ export const VERDICT_TIERS: VerdictTier[] = [
     color: "#dc2626",
   },
 ];
+
+export interface RunsPerWeekOption {
+  label: string;
+  value: number;
+}
+
+export const RUNS_PER_WEEK_OPTIONS: RunsPerWeekOption[] = [
+  { label: "0", value: 0 },
+  { label: "1–2", value: 1.5 },
+  { label: "3–4", value: 3.5 },
+  { label: "5+", value: 5 },
+];
+
+export type GoalKey = "finish" | "pr" | "time" | "podium";
+
+export interface GoalOption {
+  key: GoalKey;
+  label: string;
+  modifier: number;
+}
+
+export const GOAL_OPTIONS: GoalOption[] = [
+  { key: "finish", label: "Just finish", modifier: 10 },
+  { key: "pr", label: "Beat my PR", modifier: 0 },
+  { key: "time", label: "Specific time goal", modifier: -5 },
+  { key: "podium", label: "Podium / qualify", modifier: -15 },
+];
+

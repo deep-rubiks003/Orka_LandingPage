@@ -15,7 +15,7 @@ export const CONTEXT_MESSAGES: Record<string, { limit: number; message: string }
   marathon: [
     { limit: 3 * 3600, message: "Sub-3 territory — elite-amateur level" },
     { limit: 3.5 * 3600, message: "Boston Qualifier range" },
-    { limit: 4 * 3600, message: "Sub-4 marathon — top 25% of finishers" },
+    { limit: 4 * 3600, message: "Sub-4 marathon" },
     { limit: 4.5 * 3600, message: "Solid mid-pack performance" },
     { limit: 5.5 * 3600, message: "Comfortable finisher pace" },
     { limit: Infinity, message: "Goal: cross the line strong" },

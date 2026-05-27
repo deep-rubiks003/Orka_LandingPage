@@ -14,10 +14,7 @@ export default function Home() {
       <Header />
       <main>
         <HeroSection />
-        {/* Mobile users reach the carousel via /races (hamburger → Races) */}
-        <div className="hidden lg:block">
-          <RaceCarousel races={frontmatters} />
-        </div>
+        <RaceCarousel races={frontmatters} />
       </main>
       <script
         type="application/ld+json"

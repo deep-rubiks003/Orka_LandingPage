@@ -5,6 +5,7 @@
   --color-brand-main: #1a659e;
   --color-brand-bg: #75abc3;
   --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-rajdhani: var(--font-rajdhani), sans-serif;
 }
 
 html {
@@ -13,7 +14,7 @@ html {
 
 body {
   margin: 0;
-  background-color: #0a1118;
+  background-color: #1d2e42;
   overflow-x: hidden;
   font-family: var(--font-sans);
   color: #fff;

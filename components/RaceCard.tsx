@@ -49,7 +49,7 @@ export default function RaceCard({
 
       {/* Expanding Glassmorphic Bottom Details Tray */}
       <div
-        className={`absolute bottom-0 left-0 w-full z-10 p-4 sm:p-5 bg-[#0a1118]/70 backdrop-blur-xl border-t border-white/10 group-hover:border-t-[#75abc3]/30 transition-all duration-300 overflow-hidden flex flex-col justify-between ${compact ? "h-[82px] group-hover:h-[125px]" : "h-[90px] group-hover:h-[138px]"
+        className={`absolute bottom-0 left-0 w-full z-10 p-4 sm:p-5 bg-[#1d2e42]/70 backdrop-blur-xl border-t border-white/10 group-hover:border-t-[#75abc3]/30 transition-all duration-300 overflow-hidden flex flex-col justify-between ${compact ? "h-[82px] group-hover:h-[125px]" : "h-[90px] group-hover:h-[138px]"
           }`}
       >
         {/* Permanent Top Row Info */}

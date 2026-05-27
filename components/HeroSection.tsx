@@ -46,16 +46,16 @@ export default function HeroSection() {
         className="sticky top-0 w-full h-screen flex flex-col justify-center items-center px-6 lg:px-16 overflow-hidden"
       >
         <div className="hero-content w-full flex flex-col items-center text-center pointer-events-auto -mt-8 lg:-mt-16 px-2">
-          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[100px] font-medium tracking-tighter leading-[1.05] mb-4 text-white break-words">
+          <h1 className="font-rajdhani text-5xl sm:text-6xl md:text-7xl lg:text-[90px] font-normal tracking-tighter leading-[1.05] mb-4 text-white break-words">
             built to finish <span className="text-[#75abc3]">strong</span>
             <span className="text-[#75abc3] blinking-dot">.</span>
           </h1>
 
-          <p className="text-xs sm:text-sm md:text-base lg:text-2xl text-white font-medium mb-6 whitespace-nowrap">
-            Find your race. Get a plan that adapts as you do.
+          <p className="text-xs sm:text-sm md:text-base lg:text-3xl text-[#75abc3] font-rajdhani mb-6 whitespace-nowrap">
+            adaptive endurance intelligence
           </p>
 
-          <button className="bg-brand-main text-white px-6 py-3 lg:px-8 lg:py-3.5 rounded-full text-xs lg:text-lg font-bold hover:bg-white hover:text-brand-main transition shadow-xl border border-transparent mb-3">
+          <button className="bg-brand-main text-white px-6 py-3 lg:px-8 lg:py-3.5 rounded-full text-xs lg:text-lg font-rajdhani font-semibold hover:bg-white hover:text-brand-main transition shadow-xl border border-transparent mb-3">
             Start Your Free Trial
           </button>
 

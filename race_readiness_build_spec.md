@@ -263,3 +263,273 @@ Keep `logic.ts` pure — no React, no DOM. Easy to unit test.
 *Build the math right and the layout working before tweaking animations.*
 
 *Functional > pretty for v1.*
+
+#### For V2
+UPDATE: Race Readiness Score Tool
+
+I'm updating the existing /readiness tool. Below are the changes from v1.
+Keep everything else (layout, CTA, email capture, analytics, styling) the same
+unless explicitly mentioned. Update logic.ts, constants.ts, and ReadinessForm.tsx —
+ReadinessResult.tsx only needs minor changes for new recommendations.
+
+---
+
+## INPUT CHANGES
+
+### REMOVE
+- "Current weekly mileage (km)" field — delete entirely.
+
+### REPLACE WITH (2 new fields)
+
+**Field A: Longest single run in the last 2 weeks (km)**
+- Type: slider
+- Range: 0–50
+- Default: 8
+- Step: 1
+- Label: "Longest run in the last 2 weeks"
+- Helper text below slider: "km"
+- Display current value next to the slider label as the user drags
+
+**Field B: How many times per week do you currently run?**
+- Type: button group (pill buttons, single-select)
+- Options (display label → internal value):
+  - "0"        → 0
+  - "1–2"      → 1.5
+  - "3–4"      → 3.5
+  - "5+"       → 5
+- Default: "3–4"
+- Label: "Runs per week"
+- Layout: horizontal pills, equal width, full row on mobile
+
+### ADD NEW FIELD
+
+**Field C: Goal type**
+- Type: button group (pill buttons, single-select)
+- Options (display label → internal value):
+  - "Just finish"       → "finish"
+  - "Beat my PR"        → "pr"
+  - "Specific time goal" → "time"
+  - "Podium / qualify"  → "podium"
+- Default: "pr"
+- Label: "What's your goal?"
+- Layout: 2x2 grid on mobile, single row on desktop
+
+### FINAL INPUT ORDER (top to bottom in the form)
+1. Race distance (existing dropdown — unchanged)
+2. Weeks until race (existing — unchanged)
+3. Longest run in the last 2 weeks (NEW — Field A)
+4. Runs per week (NEW — Field B)
+5. Goal type (NEW — Field C)
+
+Remove the "using km" note since it's now obvious from the slider unit.
+
+---
+
+## SCORING LOGIC CHANGES (update logic.ts)
+
+### Compute estimated weekly volume internally
+estimated_weekly_km = longest_run_km × runs_per_week × 0.6
+
+This replaces the user-provided weekly mileage everywhere it was used.
+
+### New sub-score: Consistency Score
+
+Based on runs_per_week internal value:
+- 0   → consistency_score = 0
+- 1.5 → consistency_score = 40
+- 3.5 → consistency_score = 80
+- 5   → consistency_score = 100
+
+### Updated Volume Score
+
+Use estimated_weekly_km instead of user-entered weekly_km:
+volume_ratio = estimated_weekly_km / recommended_weekly_km
+volume_score = min(100, volume_ratio * 100)
+
+Recommended_weekly_km table is unchanged:
+- 5K: 25, 10K: 40, Half: 55, Marathon: 70
+
+### Time Score
+Unchanged from v1.
+
+### New weights for final score
+base_score = round(
+(volume_score      * 0.40) +
+(consistency_score * 0.30) +
+(time_score        * 0.30)
+)
+
+### Apply goal modifier AFTER base score
+goal_modifier:
+"finish" → +10
+"pr"     → 0
+"time"   → -5
+"podium" → -15
+final_score = max(0, min(100, base_score + goal_modifier))
+
+Cap at [0, 100]. Round to whole number.
+
+---
+
+## VERDICT TIERS — unchanged
+Same tiers and colors as v1 (80+/55+/30+/<30).
+
+---
+
+## PERSONALIZED RECOMMENDATIONS — update logic
+
+The result screen still shows 2 bullets. Generation rules are now:
+
+**If consistency_score < 70** (highest priority — show first if triggered):
+  "You're running [runs_per_week display label] times per week. Aim for 4+ runs/week to build consistency."
+
+**If volume_score < 70:**
+  target_long_run = round(recommended_weekly_km / 4)
+  "Your longest run is [longest_run]km. Build it to [target_long_run]km over the next 4 weeks."
+
+**If time_score < 70:**
+  "Race is in [weeks] weeks. Consider a shorter distance or a later race."
+
+**Goal-specific recommendation (always add ONE if there's room):**
+  - If goal = "podium" AND final_score < 75:
+    "Podium goals need consistent 5+ days/week training. Reassess your goal or push harder."
+  - If goal = "time" AND volume_score < 80:
+    "Time goals require strong volume. Lock in your weekly base before chasing splits."
+  - If goal = "finish" AND final_score > 70:
+    "You're more than ready to finish. Consider setting a stretch time goal."
+
+Priority: show consistency rec first if triggered, then volume, then time. Cap at 2 bullets total. If the goal-specific rec is more relevant than a sub-score rec, swap.
+
+**If everything is above 70 (high score):**
+  Show:
+  - "Lock in your peak with 2–3 quality sessions per week."
+  - "Plan a 2-week taper before race day."
+
+---
+
+## EDGE CASES — update
+
+**Replace existing edge case for weekly_mileage = 0:**
+- If `runs_per_week = 0`: Show special verdict
+  Title: "Welcome to running!"
+  Message: "Orka is built for beginners. Let's start with the basics."
+  Skip the standard tier display. CTA goes to a beginner-focused app section
+  (or the standard app link with `?level=beginner`).
+
+**New edge case:**
+- If `longest_run = 0` AND `runs_per_week > 0`:
+  Show inline validation under the slider: "Drag the slider to your longest recent run."
+
+**Remove this edge case:** "weekly_mileage > 200" — no longer relevant.
+
+**Keep this edge case:** "weeks_remaining <= 1" → cap time_score at 30.
+
+**New edge case for podium goal:**
+- If `goal = "podium"` AND `runs_per_week < 3.5`:
+  Force max final score = 50, regardless of formula.
+  Add note in verdict: "Podium goals require near-daily training. Adjust your goal in the app."
+
+---
+
+## URL PARAMS UPDATE
+
+Update the primary CTA navigation params to include the new fields:
+?distance=marathon&weeks=12&score=72&longest=15&runs_per_week=3.5&goal=pr
+
+---
+
+## SUPABASE EMAIL CAPTURE
+
+Update `result_data` jsonb payload to include all new fields:
+```json
+{
+  "race_distance": "marathon",
+  "weeks_until_race": 12,
+  "longest_run_km": 15,
+  "runs_per_week": 3.5,
+  "goal_type": "pr",
+  "volume_score": 65,
+  "consistency_score": 80,
+  "time_score": 100,
+  "base_score": 80,
+  "goal_modifier": 0,
+  "final_score": 80,
+  "verdict_tier": "almost_there"
+}
+```
+
+---
+
+## ANALYTICS EVENTS
+
+Update `readiness_quiz_completed` event payload to include:
+- final_score
+- race_distance
+- weeks_until_race
+- goal_type
+- runs_per_week
+- longest_run_km
+
+Add ONE new event:
+- `readiness_quiz_goal_selected` — fires when goal pill is clicked
+  payload: { goal_type }
+  (Useful to know which goal segments convert best.)
+
+---
+
+## UI / DESIGN NOTES
+
+- Pill button styling: rounded corners, border in neutral gray when unselected,
+  filled with brand accent color when selected, white text when selected.
+- Slider: show a clear "8 km" or "15 km" value bubble above the thumb that
+  moves with it.
+- Don't add new colors. Reuse existing palette.
+- Form should still feel like one screen — total visual length must stay under
+  one viewport height on a 375px-wide phone.
+
+---
+
+## UPDATED UNIT TEST CASES
+
+Replace v1 tests with these:
+
+1. Marathon, 16 weeks, longest_run=20km, runs_per_week=3.5, goal="pr"
+   → estimated_volume = 20 × 3.5 × 0.6 = 42
+   → volume_score = round(42/70 * 100) = 60
+   → consistency_score = 80
+   → time_score = 100
+   → base_score = round(60*0.4 + 80*0.3 + 100*0.3) = 24 + 24 + 30 = 78
+   → goal_modifier = 0
+   → final_score = 78 → "Almost there"
+
+2. 10K, 8 weeks, longest_run=8km, runs_per_week=3.5, goal="finish"
+   → estimated_volume = 8 × 3.5 × 0.6 = 16.8
+   → volume_score = round(16.8/40 * 100) = 42
+   → consistency_score = 80
+   → time_score = 100
+   → base_score = round(42*0.4 + 80*0.3 + 100*0.3) = 17 + 24 + 30 = 71
+   → goal_modifier = +10
+   → final_score = 81 → "On track"
+
+3. Marathon, 4 weeks, longest_run=10km, runs_per_week=1.5, goal="podium"
+   → estimated_volume = 10 × 1.5 × 0.6 = 9
+   → volume_score = round(9/70 * 100) = 13
+   → consistency_score = 40
+   → time_score = 25
+   → base_score = round(13*0.4 + 40*0.3 + 25*0.3) = 5 + 12 + 7.5 = 25
+   → goal_modifier = -15
+   → final_score = max(0, 25 - 15) = 10
+   → BUT podium + runs_per_week<3.5 → max cap = 50 (no impact here since 10 < 50)
+   → final = 10 → "High risk"
+
+---
+
+## ACCEPTANCE CRITERIA (UPDATED)
+
+- All three new fields render and validate
+- Old "weekly mileage" field is completely removed
+- Scoring tests above pass
+- Goal modifier applies correctly
+- Edge cases (runs=0, podium guardrail) trigger as specified
+- URL params and Supabase payload include all new fields
+- Mobile form still fits within one viewport on 375px width

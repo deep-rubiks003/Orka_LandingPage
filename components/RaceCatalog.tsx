@@ -187,7 +187,7 @@ export default function RaceCatalog({ races }: { races: RaceFrontmatter[] }) {
     d ? new Date(d).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric" }) : "";
 
   return (
-    <section className="relative z-20 min-h-screen w-full pt-20 lg:pt-24 pb-16 bg-[#0a1118]/95 border-t border-white/5">
+    <section className="relative z-20 min-h-screen w-full pt-20 lg:pt-24 pb-16 bg-[#0d1520] border-t border-white/5">
       <div className="px-6 lg:px-12">
         {/* Heading + count */}
         <div className="mb-6">

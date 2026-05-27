@@ -11,7 +11,19 @@ export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [headerOpacity, setHeaderOpacity] = useState(1);
   const [toolsOpen, setToolsOpen] = useState(false);
-  const isRacePage = pathname.startsWith("/races");
+
+  // Scroll to #races-section on navigating back to home page with hash
+  useEffect(() => {
+    if (pathname === "/" && typeof window !== "undefined" && window.location.hash === "#races-section") {
+      const id = setTimeout(() => {
+        const el = document.getElementById("races-section");
+        if (el) {
+          el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }, 400);
+      return () => clearTimeout(id);
+    }
+  }, [pathname]);
 
   // Close tools dropdown on click outside
   useEffect(() => {
@@ -33,7 +45,7 @@ export default function Header() {
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     } else {
       e.preventDefault();
-      router.push("/races#races-section");
+      router.push("/#races-section");
     }
     setMenuOpen(false);
   }
@@ -50,7 +62,7 @@ export default function Header() {
 
   // Handle fading out header on scroll
   useEffect(() => {
-    if (pathname === "/races" || pathname === "/predictor") return;
+    if (pathname === "/predictor") return;
     const handleScroll = () => {
       // Fade out completely by the time user scrolls 300px
       const scrollPos = window.scrollY;
@@ -63,7 +75,7 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [pathname]);
 
-  const opacity = pathname === "/races" || pathname === "/predictor" ? 1 : headerOpacity;
+  const opacity = pathname === "/predictor" ? 1 : headerOpacity;
 
   return (
     <header
@@ -78,79 +90,70 @@ export default function Header() {
       <div className="flex-1 flex items-center pointer-events-auto leading-none">
         <Link
           href="/"
-          className="bg-white text-black px-4 py-2 rounded-full text-sm font-semibold transition-all shadow-lg flex items-center gap-2 border border-transparent hover:bg-white hover:text-black hover:scale-[1.02] active:scale-[0.98]"
+          className="text-white hover:scale-[1.03] active:scale-[0.97] transition-all flex items-center gap-2"
+          aria-label="Orka Run Home"
         >
           <Image
             src="/logo.png"
             alt="Orka Run Logo"
-            width={24}
-            height={24}
-            className="h-5 w-5 lg:h-6 lg:w-6 object-contain"
+            width={48}
+            height={48}
+            className="h-10 w-10 lg:h-12 lg:w-12 object-contain"
             priority
           />
-          Orka Run
+          <span className="font-rajdhani text-lg lg:text-xl font-bold tracking-wider uppercase text-white leading-none">
+            Orka Run
+          </span>
         </Link>
       </div>
 
       {/* Center section: Desktop Nav */}
       <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-8 text-lg font-medium text-white pointer-events-auto leading-none py-4">
-        {isRacePage ? (
-          <Link
-            href="/"
-            className="group/home relative hover:text-white transition-colors flex items-center gap-1 z-10"
+        <Link
+          href="/#races-section"
+          onClick={handleRacesClick}
+          className="group/races relative hover:text-white transition-colors flex items-center gap-1 z-10"
+        >
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px] bg-[#75abc3] rounded-full blur-[20px] opacity-0 group-hover/races:opacity-50 transition-opacity duration-400 pointer-events-none" />
+          <span className="relative z-10 font-rajdhani font-semibold tracking-wide">Races</span>
+        </Link>
+        <div id="tools-nav-item" className="relative group/tools flex items-center">
+          <button
+            type="button"
+            onClick={() => setToolsOpen(!toolsOpen)}
+            className="hover:text-white transition-colors flex items-center gap-1 z-10 text-white/80 cursor-pointer font-medium text-lg leading-none py-4"
           >
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px] bg-[#75abc3] rounded-full blur-[20px] opacity-0 group-hover/home:opacity-50 transition-opacity duration-400 pointer-events-none" />
-            <span className="relative z-10">Home</span>
-          </Link>
-        ) : (
-          <>
-            <Link
-              href="/races"
-              onClick={handleRacesClick}
-              className="group/races relative hover:text-white transition-colors flex items-center gap-1 z-10"
-            >
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px] bg-[#75abc3] rounded-full blur-[20px] opacity-0 group-hover/races:opacity-50 transition-opacity duration-400 pointer-events-none" />
-              <span className="relative z-10">Races</span>
-            </Link>
-            <div id="tools-nav-item" className="relative group/tools flex items-center">
-              <button
-                type="button"
-                onClick={() => setToolsOpen(!toolsOpen)}
-                className="hover:text-white transition-colors flex items-center gap-1 z-10 text-white/80 cursor-pointer font-medium text-lg leading-none py-4"
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px] bg-[#75abc3] rounded-full blur-[20px] opacity-0 group-hover/tools:opacity-50 transition-opacity duration-400 pointer-events-none" />
+            <span className="relative z-10 font-rajdhani font-semibold tracking-wide">Tools</span>
+            <svg className={`w-4 h-4 transition-transform duration-200 ${toolsOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          {toolsOpen && (
+            <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 bg-black/90 backdrop-blur-2xl border border-white/15 rounded-2xl shadow-2xl py-2 flex flex-col pointer-events-auto">
+              <Link
+                href="/predictor"
+                onClick={() => setToolsOpen(false)}
+                className="px-4 py-3 text-white text-sm font-semibold hover:bg-white/10 transition rounded-xl mx-1"
               >
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px] bg-[#75abc3] rounded-full blur-[20px] opacity-0 group-hover/tools:opacity-50 transition-opacity duration-400 pointer-events-none" />
-                <span className="relative z-10">Tools</span>
-                <svg className={`w-4 h-4 transition-transform duration-200 ${toolsOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              {toolsOpen && (
-                <div className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-56 bg-black/90 backdrop-blur-2xl border border-white/15 rounded-2xl shadow-2xl py-2 flex flex-col pointer-events-auto">
-                  <Link
-                    href="/predictor"
-                    onClick={() => setToolsOpen(false)}
-                    className="px-4 py-3 text-white text-sm font-semibold hover:bg-white/10 transition rounded-xl mx-1"
-                  >
-                    Race Time Predictor
-                  </Link>
-                  <Link
-                    href="/readiness"
-                    onClick={() => setToolsOpen(false)}
-                    className="px-4 py-3 text-white text-sm font-semibold hover:bg-white/10 transition rounded-xl mx-1"
-                  >
-                    Race Readiness Score
-                  </Link>
-                </div>
-              )}
+                Race Time Predictor
+              </Link>
+              <Link
+                href="/readiness"
+                onClick={() => setToolsOpen(false)}
+                className="px-4 py-3 text-white text-sm font-semibold hover:bg-white/10 transition rounded-xl mx-1"
+              >
+                Race Readiness Score
+              </Link>
             </div>
-          </>
-        )}
+          )}
+        </div>
       </nav>
 
       {/* Right section: Desktop CTA */}
       <div className="flex-1 hidden lg:flex justify-end pointer-events-auto">
         <button className="bg-white text-brand-main px-5 py-2 rounded-full text-sm font-semibold hover:bg-brand-main hover:text-white transition shadow-lg flex items-center gap-2 border border-transparent">
-          Get App
+          <span className="font-rajdhani font-bold tracking-wide">Get App</span>
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
           </svg>
@@ -188,39 +191,27 @@ export default function Header() {
           />
           {/* Dropdown menu — centered horizontally on the page */}
           <div className="lg:hidden fixed top-[76px] left-1/2 -translate-x-1/2 w-56 z-[60] bg-black/85 backdrop-blur-2xl border border-white/15 rounded-2xl shadow-2xl py-2 flex flex-col pointer-events-auto">
-            {isRacePage ? (
-              <Link
-                href="/"
-                onClick={() => setMenuOpen(false)}
-                className="px-5 py-3 text-white text-base font-semibold text-center hover:bg-white/10 transition"
-              >
-                Home
-              </Link>
-            ) : (
-              <>
-                <Link
-                  href="/races"
-                  onClick={() => setMenuOpen(false)}
-                  className="px-5 py-3 text-white text-base font-semibold text-center hover:bg-white/10 transition"
-                >
-                  Races
-                </Link>
-                <Link
-                  href="/predictor"
-                  onClick={() => setMenuOpen(false)}
-                  className="px-5 py-3 text-white text-sm font-semibold text-center hover:bg-white/10 transition border-t border-white/5"
-                >
-                  ⏱️ Race Predictor
-                </Link>
-                <Link
-                  href="/readiness"
-                  onClick={() => setMenuOpen(false)}
-                  className="px-5 py-3 text-white text-sm font-semibold text-center hover:bg-white/10 transition"
-                >
-                  📊 Readiness Score
-                </Link>
-              </>
-            )}
+            <Link
+              href="/#races-section"
+              onClick={handleRacesClick}
+              className="px-5 py-3 text-white text-base font-semibold text-center hover:bg-white/10 transition"
+            >
+              Races
+            </Link>
+            <Link
+              href="/predictor"
+              onClick={() => setMenuOpen(false)}
+              className="px-5 py-3 text-white text-sm font-semibold text-center hover:bg-white/10 transition border-t border-white/5"
+            >
+              ⏱️ Race Predictor
+            </Link>
+            <Link
+              href="/readiness"
+              onClick={() => setMenuOpen(false)}
+              className="px-5 py-3 text-white text-sm font-semibold text-center hover:bg-white/10 transition"
+            >
+              📊 Readiness Score
+            </Link>
             <div className="px-3 pt-2 pb-1">
               <button
                 type="button"
