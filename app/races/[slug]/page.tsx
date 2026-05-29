@@ -6,7 +6,6 @@ import ReactMarkdown from "react-markdown";
 import BackButton from "@/components/BackButton";
 
 import Header from "@/components/Header";
-import EligibilityButton from "@/components/EligibilityButton";
 import ShareButton from "@/components/ShareButton";
 import {
   getAllRaceSlugs,
@@ -32,7 +31,7 @@ export async function generateMetadata({
     fm.seo?.title ?? `${fm.name} — Course, Distances & Training | Orka Run`;
   const description =
     fm.seo?.description ??
-    `Everything about the ${fm.name}: course, distances (${fm.distances.join("/")}K), terrain (${fm.terrain}), and how to train for it.`;
+    `Everything about the ${fm.name}: course, distances (${fm.distances.join("/")}K), and how to train for it.`;
   const url = `${SITE_URL}/races/${slug}`;
   return {
     title,
@@ -81,8 +80,8 @@ export default async function RaceDetailPage({
   return (
     <>
       <Header />
-      <main className="h-screen w-full flex flex-col pt-14 lg:pt-16 px-6 lg:px-12 pb-6 text-white overflow-hidden box-border">
-        <div className="w-full flex-1 flex flex-col min-h-0 bg-brand-bg/20 backdrop-blur-xl border border-white/15 rounded-3xl shadow-2xl p-5 sm:p-8 lg:p-8 mb-4">
+      <main className="h-screen w-full flex flex-col pt-14 lg:pt-16 px-6 lg:px-12 pb-6 text-white overflow-hidden box-border bg-[#0d1520]">
+        <div className="w-full flex-1 flex flex-col min-h-0 bg-white/[0.03] border border-white/10 rounded-3xl shadow-2xl p-5 sm:p-8 lg:p-8 mb-4">
           <div className="flex-shrink-0">
             <BackButton />
           </div>
@@ -91,68 +90,70 @@ export default async function RaceDetailPage({
           <div className="flex-1 flex flex-col lg:flex-row gap-6 lg:gap-10 min-h-0 mt-4 overflow-y-auto lg:overflow-y-visible">
 
             {/* Left Column: Basic Info & Stats */}
-            <div className="flex flex-col gap-4 lg:w-[38%] flex-shrink-0">
+            <div className="flex flex-col gap-5 lg:w-[38%] flex-shrink-0">
               <div>
-                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight mb-2 leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-2 leading-[1.05] text-balance">
                   {fm.name}
                 </h1>
-                <p className="text-xs lg:text-sm text-white/80">
+                <p className="text-sm text-white/70">
                   {locationLabel} • {dateLabel}
                 </p>
               </div>
 
-              {/* Share & Eligibility Actions */}
-              <div className="flex items-center gap-3">
-                <ShareButton title={fm.name} url={`/races/${slug}`} />
-                <EligibilityButton />
+              {/* Primary actions */}
+              <div className="flex flex-col gap-3">
+                <Link
+                  href="/tracker"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-brand-main text-white px-6 py-3.5 rounded-full text-sm lg:text-base font-bold hover:bg-white hover:text-brand-main transition shadow-xl"
+                >
+                  <svg className="w-[18px] h-[18px] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  Train for this Race
+                </Link>
+
+                <div className="flex items-stretch gap-3">
+                  {fm.registrationUrl && (
+                    <a
+                      href={fm.registrationUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 inline-flex items-center justify-center gap-1.5 bg-white/10 text-white px-5 py-3 rounded-full text-sm lg:text-base font-semibold border border-white/20 hover:bg-white/20 transition whitespace-nowrap"
+                    >
+                      Official Registration →
+                    </a>
+                  )}
+                  <ShareButton title={fm.name} url={`/races/${slug}`} />
+                </div>
               </div>
 
               {/* Stats Box */}
-              <dl className="grid grid-cols-2 gap-4 bg-white/5 backdrop-blur-md rounded-2xl p-4 border border-white/10">
+              <dl className="grid grid-cols-2 gap-x-4 gap-y-5 bg-white/5 rounded-2xl p-5 border border-white/10">
                 <div>
-                  <dt className="text-[10px] uppercase text-white/60 tracking-wider mb-0.5">
+                  <dt className="text-[10px] uppercase text-white/50 tracking-wider mb-1 font-semibold">
                     Distances
                   </dt>
-                  <dd className="text-sm lg:text-base font-semibold leading-tight">
+                  <dd className="text-base font-bold leading-tight">
                     {fm.distances.map((d) => `${d}K`).join(" / ")}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[10px] uppercase text-white/60 tracking-wider mb-0.5">
-                    Terrain
-                  </dt>
-                  <dd className="text-sm lg:text-base font-semibold leading-tight">{fm.terrain}</dd>
-                </div>
-                {fm.elevationGainM != null && (
-                  <div>
-                    <dt className="text-[10px] uppercase text-white/60 tracking-wider mb-0.5">
-                      Elevation Gain
-                    </dt>
-                    <dd className="text-sm lg:text-base font-semibold leading-tight">{fm.elevationGainM} m</dd>
-                  </div>
-                )}
-                <div>
-                  <dt className="text-[10px] uppercase text-white/60 tracking-wider mb-0.5">
+                  <dt className="text-[10px] uppercase text-white/50 tracking-wider mb-1 font-semibold">
                     Location
                   </dt>
-                  <dd className="text-sm lg:text-base font-semibold leading-tight">
+                  <dd className="text-base font-bold leading-tight">
                     {fm.state ? `${fm.city}, ${fm.state}` : countryLabel(fm.country)}
                   </dd>
                 </div>
+                {fm.elevationGainM != null && (
+                  <div>
+                    <dt className="text-[10px] uppercase text-white/50 tracking-wider mb-1 font-semibold">
+                      Elevation Gain
+                    </dt>
+                    <dd className="text-base font-bold leading-tight">{fm.elevationGainM} m</dd>
+                  </div>
+                )}
               </dl>
-
-              {fm.registrationUrl && (
-                <div>
-                  <a
-                    href={fm.registrationUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 bg-brand-main text-white px-5 py-2.5 rounded-full text-xs lg:text-sm font-semibold hover:bg-white hover:text-brand-main transition"
-                  >
-                    Official Registration →
-                  </a>
-                </div>
-              )}
             </div>
 
             {/* Right Column: Markdown details & Other races */}

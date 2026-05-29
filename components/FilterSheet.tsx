@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export type TerrainBucket = "road" | "trail" | "mixed";
+
 
 interface FilterSheetProps {
   open: boolean;
@@ -17,9 +17,7 @@ interface FilterSheetProps {
   setDistances: (s: Set<number>) => void;
   distanceOptions: ReadonlyArray<number>;
 
-  terrains: Set<TerrainBucket>;
-  setTerrains: (s: Set<TerrainBucket>) => void;
-  terrainOptions: ReadonlyArray<{ value: TerrainBucket; label: string }>;
+
 
   dateFrom: string;
   dateTill: string;
@@ -49,9 +47,7 @@ export default function FilterSheet({
   distances,
   setDistances,
   distanceOptions,
-  terrains,
-  setTerrains,
-  terrainOptions,
+
   dateFrom,
   dateTill,
   setDateFrom,
@@ -140,36 +136,36 @@ export default function FilterSheet({
         <div className="overflow-y-auto px-6 py-5 flex-1">
           {/* Location */}
           {countryOptions.length > 0 && (
-          <section className="mb-6">
-            <h4 className="text-white/60 text-xs font-semibold uppercase tracking-[0.2em] mb-3">
-              Location
-            </h4>
-            <div className="grid grid-cols-1 gap-1">
-              {countryOptions.map((c) => {
-                const selected = countries.has(c.value);
-                return (
-                  <button
-                    key={c.value}
-                    type="button"
-                    onClick={() => setCountries(toggle(countries, c.value))}
-                    className="w-full flex items-center gap-3 px-1 py-3 text-base text-white hover:bg-white/5 rounded-lg transition text-left"
-                  >
-                    <span
-                      className={`w-5 h-5 rounded flex-shrink-0 border flex items-center justify-center transition-colors ${selected ? "bg-brand-main border-brand-main" : "border-white/30"
-                        }`}
+            <section className="mb-6">
+              <h4 className="text-white/60 text-xs font-semibold uppercase tracking-[0.2em] mb-3">
+                Location
+              </h4>
+              <div className="grid grid-cols-1 gap-1">
+                {countryOptions.map((c) => {
+                  const selected = countries.has(c.value);
+                  return (
+                    <button
+                      key={c.value}
+                      type="button"
+                      onClick={() => setCountries(toggle(countries, c.value))}
+                      className="w-full flex items-center gap-3 px-1 py-3 text-base text-white hover:bg-white/5 rounded-lg transition text-left"
                     >
-                      {selected && (
-                        <svg className="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
-                        </svg>
-                      )}
-                    </span>
-                    {c.label}
-                  </button>
-                );
-              })}
-            </div>
-          </section>
+                      <span
+                        className={`w-5 h-5 rounded flex-shrink-0 border flex items-center justify-center transition-colors ${selected ? "bg-brand-main border-brand-main" : "border-white/30"
+                          }`}
+                      >
+                        {selected && (
+                          <svg className="w-3.5 h-3.5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
+                          </svg>
+                        )}
+                      </span>
+                      {c.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
           )}
 
           {/* Distance */}
@@ -186,8 +182,8 @@ export default function FilterSheet({
                     type="button"
                     onClick={() => setDistances(toggle(distances, d))}
                     className={`px-4 py-2.5 rounded-full text-sm font-semibold border transition-colors ${selected
-                        ? "bg-white text-brand-main border-white"
-                        : "bg-white/5 text-white border-white/20 hover:bg-white/10"
+                      ? "bg-white text-brand-main border-white"
+                      : "bg-white/5 text-white border-white/20 hover:bg-white/10"
                       }`}
                   >
                     {d === 90 ? "90K+" : `${d}K`}
@@ -197,30 +193,7 @@ export default function FilterSheet({
             </div>
           </section>
 
-          {/* Terrain */}
-          <section className="mb-6">
-            <h4 className="text-white/60 text-xs font-semibold uppercase tracking-[0.2em] mb-3">
-              Terrain
-            </h4>
-            <div className="flex flex-wrap gap-2">
-              {terrainOptions.map((t) => {
-                const selected = terrains.has(t.value);
-                return (
-                  <button
-                    key={t.value}
-                    type="button"
-                    onClick={() => setTerrains(toggle(terrains, t.value))}
-                    className={`px-4 py-2.5 rounded-full text-sm font-semibold border transition-colors ${selected
-                        ? "bg-white text-brand-main border-white"
-                        : "bg-white/5 text-white border-white/20 hover:bg-white/10"
-                      }`}
-                  >
-                    {t.label}
-                  </button>
-                );
-              })}
-            </div>
-          </section>
+
 
           {/* Date */}
           <section className="mb-2">

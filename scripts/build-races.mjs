@@ -1,9 +1,6 @@
 // Converts data/races.csv -> content/races.json
 // Run with: npm run build:races
 // Output shape matches what lib/races.ts returns: [{ frontmatter, body }]
-//
-// Source columns (note the empty spacer columns):
-//   Sno., race_name, , race_date, , location, , race_types_distances
 
 import fs from "node:fs";
 import path from "node:path";
@@ -17,7 +14,7 @@ const SEARCH_OUT_PATH = path.join(ROOT, "public", "races-search.json");
 
 const MILES_TO_KM = 1.609344;
 
-/* ── quote-aware CSV parser (handles commas inside "quoted" fields) ── */
+/* ── quote-aware CSV parser ── */
 function parseCsv(text) {
   const rows = [];
   let row = [];
@@ -52,12 +49,11 @@ function parseCsv(text) {
       row = [];
       field = "";
     } else if (c === "\r") {
-      // ignore; newline handled by \n
+      // ignore
     } else {
       field += c;
     }
   }
-  // trailing field/row
   if (field.length > 0 || row.length > 0) {
     row.push(field);
     rows.push(row);
@@ -70,7 +66,7 @@ function slugify(s) {
   return s
     .toLowerCase()
     .normalize("NFKD")
-    .replace(/[̀-ͯ]/g, "") // strip accents
+    .replace(/[\u0300-\u036f]/g, "") // strip accents
     .replace(/&/g, " and ")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "")
@@ -88,9 +84,7 @@ function uniqueSlug(base, seen) {
   return `${slug}-${n}`;
 }
 
-/* ── distance parsing ──
-   tokens look like "26.2M", "13.1M run", "5K", "50K", "10H", "26.2M relay".
-   M = miles -> km, K = km, H = timed hours (not a distance). */
+/* ── distance parsing ── */
 function parseDistances(raw) {
   const distances = new Set();
   const timedHours = new Set();
@@ -117,16 +111,15 @@ function parseDistances(raw) {
   };
 }
 
+/* ── date parsing ── */
 function parseDate(raw, name) {
   let str = (raw || "").trim();
   if (!str) return null;
 
-  // Handle Griffith Park Trail Races TBD date (actual Spring edition is March 28, 2026)
   if (str === "????" && name && name.toLowerCase().includes("griffith park")) {
     return new Date(Date.UTC(2026, 2, 28)).toISOString();
   }
 
-  // Handle ISO date format (YYYY-MM-DD)
   if (/^\d{4}-\d{2}-\d{2}$/.test(str)) {
     const d = new Date(str);
     if (!Number.isNaN(d.getTime())) {
@@ -134,7 +127,6 @@ function parseDate(raw, name) {
     }
   }
 
-  // Handle Excel serial numbers (e.g. 46229, 46249, 46257)
   if (/^\d+$/.test(str)) {
     const serial = parseInt(str, 10);
     const ms = (serial - 25569) * 86400 * 1000;
@@ -144,9 +136,8 @@ function parseDate(raw, name) {
     }
   }
 
-  // Handle date ranges (e.g. "22 Aug - 23 Aug", "31 May - 30 May", "31-May", "07-Jun")
   if (str.includes("-")) {
-    const parts = str.split("-").map(p => p.trim());
+    const parts = str.split("-").map((p) => p.trim());
     let partToParse = parts[0];
 
     const dayOnlyMatch = partToParse.match(/^\d+$/);
@@ -167,7 +158,6 @@ function parseDate(raw, name) {
     }
   }
 
-  // Standard date parsing: append 2026 if month/day exists but no year is present
   if (/[a-zA-Z]/.test(str) && !/\b20\d{2}\b/.test(str)) {
     str = `${str}, 2026`;
   }
@@ -175,22 +165,57 @@ function parseDate(raw, name) {
   const d = new Date(str);
   if (Number.isNaN(d.getTime())) return null;
 
-  return new Date(
-    Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()),
-  ).toISOString();
+  return new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())).toISOString();
 }
 
-function deriveCategories(distances, terrain) {
+function deriveCategories(distances) {
   const cats = new Set();
   if (distances.includes(42)) cats.add("marathon");
   if (distances.includes(21)) cats.add("half");
-  if (terrain === "Trail") cats.add("trail");
-  if (cats.size === 0) cats.add("marathon"); // fallback for ultras / odd distances
+  if (cats.size === 0) cats.add("marathon"); // fallback
   return [...cats];
 }
 
+function formatBody(body) {
+  if (!body) return "";
+  return body
+    .split(/\r?\n/)
+    .map((line) => {
+      // Headers starting with ?? or ???
+      const headingMatch = line.match(/^(\?+)\s*(.*)/);
+      if (headingMatch) {
+        const title = headingMatch[2].trim();
+        let emoji = "";
+        const t = title.toLowerCase();
+        if (t.includes("why run")) emoji = "🏃 ";
+        else if (t.includes("distances") || t.includes("events")) emoji = "🏁 ";
+        else if (t.includes("details")) emoji = "📅 ";
+        else if (t.includes("tips")) emoji = "💡 ";
+        else if (t.includes("highlights") || t.includes("course")) emoji = "🗺️ ";
+        
+        const cleanTitle = title.replace(/:$/, "");
+        return `## ${emoji}${cleanTitle}`;
+      }
+
+      // Bullet points
+      if (/^[•\u2022\uFFFD\-]\s*/.test(line)) {
+        return line.replace(/^[•\u2022\uFFFD\-]\s*/, "- ");
+      }
+
+      return line;
+    })
+    .join("\n");
+}
+
 /* ── main ── */
-const csv = fs.readFileSync(CSV_PATH, "utf8");
+if (!fs.existsSync(CSV_PATH)) {
+  console.error(`CSV file not found at ${CSV_PATH}`);
+  process.exit(1);
+}
+
+const csvBuffer = fs.readFileSync(CSV_PATH);
+const decoder = new TextDecoder("windows-1252");
+const csv = decoder.decode(csvBuffer);
 const rows = parseCsv(csv);
 const header = rows.shift(); // discard header row
 void header;
@@ -200,19 +225,13 @@ const races = [];
 let skipped = 0;
 
 for (const cols of rows) {
-  // Columns by index (empty spacer columns at 2, 4, 6):
-  // 0 Sno, 1 race_name, 3 race_date, 5 location, 7 race_types_distances, ... 15 registration_url
   const name = (cols[1] || "").trim();
-  const dateRaw = (cols[3] || "").trim();
-  const location = (cols[5] || "").trim();
-  const distancesRaw = (cols[7] || "").trim();
-  const registrationUrl = (cols[15] || "").trim();
-
   if (!name) {
     skipped++;
     continue;
   }
 
+  const dateRaw = (cols[3] || "").trim();
   const date = parseDate(dateRaw, name);
   if (!date) {
     console.warn(`skip "${name}": unparseable date "${dateRaw}"`);
@@ -220,11 +239,21 @@ for (const cols of rows) {
     continue;
   }
 
-  // Detect country based on registration link and city indicators (hardcoded "US" fallback)
-  const country = (registrationUrl.includes("indiarunning.com") || 
-                   (!location.includes(",") && /mumbai|indore|pune|delhi|bangalore|bengaluru|hyderabad|chennai|kolkata|goa|india/i.test(location))) ? "IN" : "US";
+  const countryRaw = (cols[4] || "").trim();
+  let country = "US";
+  if (/india/i.test(countryRaw) || countryRaw.toUpperCase() === "IN") {
+    country = "IN";
+  } else if (/australia/i.test(countryRaw) || countryRaw.toUpperCase() === "AU") {
+    country = "AU";
+  } else if (/united kingdom|uk|great britain|gb/i.test(countryRaw)) {
+    country = "UK";
+  } else if (/new zealand|nz/i.test(countryRaw)) {
+    country = "NZ";
+  } else if (/united states|usa|us/i.test(countryRaw)) {
+    country = "US";
+  }
 
-  // location "Roland, AR" -> city "Roland", state "AR"
+  const location = (cols[5] || "").trim();
   let city = location;
   let state = "";
   if (country === "US") {
@@ -235,9 +264,13 @@ for (const cols of rows) {
     }
   }
 
+  const rawBody = (cols[6] || "").trim();
+  const body = formatBody(rawBody);
+  const distancesRaw = (cols[7] || "").trim();
+  const registrationUrl = (cols[12] || "").trim();
+
   const { distances, timedHours } = parseDistances(distancesRaw);
-  const terrain = /trail/i.test(distancesRaw) ? "Trail" : "Road";
-  const categories = deriveCategories(distances, terrain);
+  const categories = deriveCategories(distances);
   const slug = uniqueSlug(slugify(name), seenSlugs);
 
   const frontmatter = {
@@ -247,15 +280,13 @@ for (const cols of rows) {
     country,
     date,
     distances,
-    terrain,
-    heroImage: "/races/default.jpg",
     categories,
   };
   if (state) frontmatter.state = state;
   if (timedHours.length) frontmatter.timedHours = timedHours;
   if (registrationUrl) frontmatter.registrationUrl = registrationUrl;
 
-  races.push({ frontmatter, body: "" });
+  races.push({ frontmatter, body });
 }
 
 races.sort(
@@ -264,10 +295,11 @@ races.sort(
     new Date(b.frontmatter.date).getTime(),
 );
 
+fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
 fs.writeFileSync(OUT_PATH, JSON.stringify(races, null, 2) + "\n", "utf8");
 
-// Save minified frontmatters for dynamic client-side search index
-const searchRaces = races.map(r => r.frontmatter);
+const searchRaces = races.map((r) => r.frontmatter);
+fs.mkdirSync(path.dirname(SEARCH_OUT_PATH), { recursive: true });
 fs.writeFileSync(SEARCH_OUT_PATH, JSON.stringify(searchRaces) + "\n", "utf8");
 
 console.log(`Wrote ${races.length} races -> ${path.relative(ROOT, OUT_PATH)}`);

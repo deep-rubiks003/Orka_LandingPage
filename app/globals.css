@@ -150,3 +150,26 @@ body {
 .predict-fade {
   animation: predict-fade 0.2s ease-out both;
 }
+
+/* ── Share menu: quick scale/fade entrance ── */
+@keyframes share-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.share-menu-in {
+  animation: share-menu-in 0.16s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .share-menu-in {
+    animation: none;
+  }
+}

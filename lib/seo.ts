@@ -56,10 +56,10 @@ export function buildSportsEventJsonLd(race: Race) {
     description: frontmatter.seo?.description,
     offers: frontmatter.registrationUrl
       ? {
-          "@type": "Offer",
-          url: frontmatter.registrationUrl,
-          availability: "https://schema.org/InStock",
-        }
+        "@type": "Offer",
+        url: frontmatter.registrationUrl,
+        availability: "https://schema.org/InStock",
+      }
       : undefined,
   };
 }
